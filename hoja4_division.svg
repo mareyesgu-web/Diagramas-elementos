@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1050" viewBox="0 0 1500 1050" font-family="Arial, sans-serif">
+  <style>
+    .chip{fill:#fff;stroke:#c0392b;stroke-width:2.5}
+    .chiplbl{fill:#c0392b;font-size:13px;font-weight:700;text-anchor:middle}
+    .notch{fill:none;stroke:#c0392b;stroke-width:2}
+    .pinleg2{stroke:#16a34a;stroke-width:2}
+    .pinnum{fill:#c0392b;font-size:10px;font-weight:700}
+    .pinname{fill:#111;font-size:10px;font-weight:600}
+    .pinnameR{fill:#111;font-size:10px;font-weight:600;text-anchor:end}
+    .tag{fill:#1d4ed8;font-size:10px;font-weight:700}
+    .tagR{fill:#1d4ed8;font-size:10px;font-weight:700;text-anchor:end}
+    .lbl{fill:#111;font-size:11px}
+    .lblb{fill:#111;font-size:13px;font-weight:700}
+    .ttl{fill:#c0392b;font-size:18px;font-weight:700}
+    .frame{fill:none;stroke:#c0392b;stroke-width:2}
+  </style>
+
+  <rect x="0" y="0" width="1500" height="1050" fill="#ffffff"/>
+  <rect x="20" y="20" width="1460" height="1010" class="frame"/>
+  <text x="40" y="50" class="ttl">HOJA 4 — Bloque DIVISION A÷B (cociente) · U8 74LS08 · U9 74LS04 · U10 74LS32 · U11,U12 74LS11</text>
+  <text x="40" y="70" class="lbl">Red combinacional. Estilo etiquetas: une las patillas con el mismo nombre. N0,N1 vienen del U9 (compartido con la RESTA).</text>
+
+  <!-- ====== U9 74LS04 (N0,N1) - recordatorio, ya alimentado en hoja2 ====== -->
+  <g>
+    <rect x="80" y="150" width="150" height="160" class="chip"/>
+    <text x="155" y="138" class="chiplbl">U9 04 (NOT) *</text>
+    <path d="M145 150 a10 10 0 0 0 20 0" class="notch"/>
+    <line x1="40" y1="190" x2="80" y2="190" class="pinleg2"/><text x="52" y="184" class="pinnum">1</text><text x="86" y="194" class="pinname">1A</text><text x="34" y="194" class="tagR">B0</text>
+    <line x1="40" y1="250" x2="80" y2="250" class="pinleg2"/><text x="52" y="244" class="pinnum">3</text><text x="86" y="254" class="pinname">2A</text><text x="34" y="254" class="tagR">B1</text>
+    <line x1="230" y1="190" x2="270" y2="190" class="pinleg2"/><text x="252" y="184" class="pinnum">2</text><text x="224" y="194" class="pinnameR">1Y</text><text x="276" y="194" class="tag">N0</text>
+    <line x1="230" y1="250" x2="270" y2="250" class="pinleg2"/><text x="252" y="244" class="pinnum">4</text><text x="224" y="254" class="pinnameR">2Y</text><text x="276" y="254" class="tag">N1</text>
+    <text x="90" y="295" class="lbl">* mismo chip de la Hoja 2</text>
+  </g>
+
+  <!-- ====== U8 74LS08 (BZERO) ====== -->
+  <g>
+    <rect x="400" y="150" width="160" height="130" class="chip"/>
+    <text x="480" y="138" class="chiplbl">U8 08 (AND)</text>
+    <path d="M470 150 a10 10 0 0 0 20 0" class="notch"/>
+    <line x1="360" y1="190" x2="400" y2="190" class="pinleg2"/><text x="372" y="184" class="pinnum">1</text><text x="406" y="194" class="pinname">1A</text><text x="354" y="194" class="tagR">N1</text>
+    <line x1="360" y1="230" x2="400" y2="230" class="pinleg2"/><text x="372" y="224" class="pinnum">2</text><text x="406" y="234" class="pinname">1B</text><text x="354" y="234" class="tagR">N0</text>
+    <line x1="560" y1="210" x2="600" y2="210" class="pinleg2"/><text x="568" y="204" class="pinnum">3</text><text x="554" y="214" class="pinnameR">1Y</text><text x="606" y="214" class="tag">BZERO</text>
+    <text x="410" y="270" class="lbl">BZERO = N1·N0 (B=00)</text>
+  </g>
+
+  <!-- ====== U11 74LS11 (Q1, T2) ====== -->
+  <g>
+    <rect x="400" y="340" width="160" height="230" class="chip"/>
+    <text x="480" y="328" class="chiplbl">U11 7411 (AND-3)</text>
+    <path d="M470 340 a10 10 0 0 0 20 0" class="notch"/>
+    <!-- gate1: 1A(1),1B(2),1C(13)->1Y(12) ; gate2: 2A(3),2B(4),2C(5)->2Y(6) -->
+    <line x1="360" y1="375" x2="400" y2="375" class="pinleg2"/><text x="372" y="369" class="pinnum">1</text><text x="406" y="379" class="pinname">1A</text><text x="354" y="379" class="tagR">A1</text>
+    <line x1="360" y1="405" x2="400" y2="405" class="pinleg2"/><text x="372" y="399" class="pinnum">2</text><text x="406" y="409" class="pinname">1B</text><text x="354" y="409" class="tagR">N1</text>
+    <line x1="360" y1="435" x2="400" y2="435" class="pinleg2"/><text x="372" y="429" class="pinnum">13</text><text x="406" y="439" class="pinname">1C</text><text x="354" y="439" class="tagR">B0</text>
+    <line x1="360" y1="485" x2="400" y2="485" class="pinleg2"/><text x="372" y="479" class="pinnum">3</text><text x="406" y="489" class="pinname">2A</text><text x="354" y="489" class="tagR">A0</text>
+    <line x1="360" y1="515" x2="400" y2="515" class="pinleg2"/><text x="372" y="509" class="pinnum">4</text><text x="406" y="519" class="pinname">2B</text><text x="354" y="519" class="tagR">B0</text>
+    <line x1="360" y1="545" x2="400" y2="545" class="pinleg2"/><text x="372" y="539" class="pinnum">5</text><text x="406" y="549" class="pinname">2C</text><text x="354" y="549" class="tagR">T1</text>
+    <line x1="560" y1="405" x2="600" y2="405" class="pinleg2"/><text x="568" y="399" class="pinnum">12</text><text x="554" y="409" class="pinnameR">1Y</text><text x="606" y="409" class="tag">Q1</text>
+    <line x1="560" y1="515" x2="600" y2="515" class="pinleg2"/><text x="568" y="509" class="pinnum">6</text><text x="554" y="519" class="pinnameR">2Y</text><text x="606" y="519" class="tag">T2</text>
+    <text x="405" y="565" class="lbl" font-size="9">Q1=A1·N1·B0 · T2=A0·B0·T1</text>
+  </g>
+
+  <!-- ====== U12 74LS11 (T3, ERROR) ====== -->
+  <g>
+    <rect x="400" y="630" width="160" height="230" class="chip"/>
+    <text x="480" y="618" class="chiplbl">U12 7411 (AND-3)</text>
+    <path d="M470 630 a10 10 0 0 0 20 0" class="notch"/>
+    <line x1="360" y1="665" x2="400" y2="665" class="pinleg2"/><text x="372" y="659" class="pinnum">1</text><text x="406" y="669" class="pinname">1A</text><text x="354" y="669" class="tagR">A1</text>
+    <line x1="360" y1="695" x2="400" y2="695" class="pinleg2"/><text x="372" y="689" class="pinnum">2</text><text x="406" y="699" class="pinname">1B</text><text x="354" y="699" class="tagR">B1</text>
+    <line x1="360" y1="725" x2="400" y2="725" class="pinleg2"/><text x="372" y="719" class="pinnum">13</text><text x="406" y="729" class="pinname">1C</text><text x="354" y="729" class="tagR">N0</text>
+    <line x1="360" y1="775" x2="400" y2="775" class="pinleg2"/><text x="372" y="769" class="pinnum">3</text><text x="406" y="779" class="pinname">2A</text><text x="354" y="779" class="tagR">S1</text>
+    <line x1="360" y1="805" x2="400" y2="805" class="pinleg2"/><text x="372" y="799" class="pinnum">4</text><text x="406" y="809" class="pinname">2B</text><text x="354" y="809" class="tagR">S0</text>
+    <line x1="360" y1="835" x2="400" y2="835" class="pinleg2"/><text x="372" y="829" class="pinnum">5</text><text x="406" y="839" class="pinname">2C</text><text x="354" y="839" class="tagR">BZERO</text>
+    <line x1="560" y1="695" x2="600" y2="695" class="pinleg2"/><text x="568" y="689" class="pinnum">12</text><text x="554" y="699" class="pinnameR">1Y</text><text x="606" y="699" class="tag">T3</text>
+    <line x1="560" y1="805" x2="600" y2="805" class="pinleg2"/><text x="568" y="799" class="pinnum">6</text><text x="554" y="809" class="pinnameR">2Y</text><text x="606" y="809" class="tag">ERROR</text>
+    <text x="405" y="855" class="lbl" font-size="9">T3=A1·B1·N0 · ERROR=S1·S0·BZERO</text>
+  </g>
+
+  <!-- ====== U10 74LS32 (T1, Q0) ====== -->
+  <g>
+    <rect x="760" y="340" width="160" height="230" class="chip"/>
+    <text x="840" y="328" class="chiplbl">U10 7432 (OR)</text>
+    <path d="M830 340 a10 10 0 0 0 20 0" class="notch"/>
+    <line x1="720" y1="380" x2="760" y2="380" class="pinleg2"/><text x="732" y="374" class="pinnum">1</text><text x="766" y="384" class="pinname">1A</text><text x="714" y="384" class="tagR">N1</text>
+    <line x1="720" y1="415" x2="760" y2="415" class="pinleg2"/><text x="732" y="409" class="pinnum">2</text><text x="766" y="419" class="pinname">1B</text><text x="714" y="419" class="tagR">A1</text>
+    <line x1="720" y1="490" x2="760" y2="490" class="pinleg2"/><text x="732" y="484" class="pinnum">4</text><text x="766" y="494" class="pinname">2A</text><text x="714" y="494" class="tagR">T2</text>
+    <line x1="720" y1="525" x2="760" y2="525" class="pinleg2"/><text x="732" y="519" class="pinnum">5</text><text x="766" y="529" class="pinname">2B</text><text x="714" y="529" class="tagR">T3</text>
+    <line x1="920" y1="397" x2="960" y2="397" class="pinleg2"/><text x="928" y="391" class="pinnum">3</text><text x="914" y="401" class="pinnameR">1Y</text><text x="966" y="401" class="tag">T1</text>
+    <line x1="920" y1="507" x2="960" y2="507" class="pinleg2"/><text x="928" y="501" class="pinnum">6</text><text x="914" y="511" class="pinnameR">2Y</text><text x="966" y="511" class="tag">Q0</text>
+    <text x="765" y="555" class="lbl" font-size="9">T1=N1+A1 · Q0=T2+T3</text>
+  </g>
+
+  <!-- ====== Entradas S1,S0 recordatorio ====== -->
+  <text x="80" y="360" class="tag">A0,A1,B0,B1 → de switches (Hoja1)</text>
+  <text x="80" y="380" class="tag" fill="#b45309">S1,S0 → de switches (Hoja1)</text>
+
+  <!-- ===== SALIDAS + NOTAS ===== -->
+  <g>
+    <rect x="1010" y="150" width="440" height="230" rx="6" fill="#eef2ff" stroke="#1d4ed8"/>
+    <text x="1025" y="176" class="lblb" fill="#1d4ed8">SALIDAS (a HOJA 5 — MUX U14 entrada B)</text>
+    <text x="1025" y="204" class="lbl">DIV[3:0] = [0, 0, Q1, Q0]</text>
+    <text x="1025" y="228" class="lbl">Q0 (U10 pin6)  → U14 pin 3</text>
+    <text x="1025" y="250" class="lbl">Q1 (U11 pin12) → U14 pin 6</text>
+    <text x="1025" y="272" class="lbl">DIV2 = GND     → U14 pin 10</text>
+    <text x="1025" y="294" class="lbl">DIV3 = GND     → U14 pin 13</text>
+    <text x="1025" y="326" class="lbl" fill="#dc2626">ERROR (U12 pin6) → HOJA 6: inversor U9 → ERROR_N</text>
+    <text x="1025" y="350" class="lbl" fill="#dc2626">ERROR_N → BI/RBO del 74LS47 (apaga display) + LED error</text>
+  </g>
+
+  <g>
+    <rect x="1010" y="410" width="440" height="200" rx="6" fill="#fffbeb" stroke="#ca8a04"/>
+    <text x="1025" y="436" class="lblb" fill="#a16207">Resumen de senales internas</text>
+    <text x="1025" y="462" class="lbl">N0=NOT B0 · N1=NOT B1   (U9)</text>
+    <text x="1025" y="484" class="lbl">Q1 = A1·N1·B0   (U11 compuerta 1)</text>
+    <text x="1025" y="506" class="lbl">T1 = N1 + A1    (U10 compuerta 1)</text>
+    <text x="1025" y="528" class="lbl">T2 = A0·B0·T1   (U11 compuerta 2)</text>
+    <text x="1025" y="550" class="lbl">T3 = A1·B1·N0   (U12 compuerta 1)</text>
+    <text x="1025" y="572" class="lbl">Q0 = T2 + T3    (U10 compuerta 2)</text>
+    <text x="1025" y="594" class="lbl">BZERO = N1·N0 (U8) · ERROR = S1·S0·BZERO (U12 c2)</text>
+  </g>
+
+  <g>
+    <rect x="1010" y="640" width="440" height="140" rx="6" fill="#f0fdf4" stroke="#16a34a"/>
+    <text x="1025" y="666" class="lblb" fill="#15803d">Alimentacion</text>
+    <text x="1025" y="692" class="lbl">U8 (08), U10 (32), U11, U12 (11), U9 (04): pin 14 → +5V · pin 7 → GND.</text>
+    <text x="1025" y="714" class="lbl">100nF entre 14 y 7 junto a cada chip.</text>
+    <text x="1025" y="736" class="lbl">Entradas sobrantes de U11/U12 (compuerta 3 sin usar) → a GND.</text>
+    <text x="1025" y="758" class="lbl">Patilla 2C de U11 (pin5) recibe T1; cuidar ese cruce al cablear.</text>
+  </g>
+</svg>

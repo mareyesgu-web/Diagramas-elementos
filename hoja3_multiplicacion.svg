@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1050" viewBox="0 0 1500 1050" font-family="Arial, sans-serif">
+  <style>
+    .chip{fill:#fff;stroke:#c0392b;stroke-width:2.5}
+    .chiplbl{fill:#c0392b;font-size:14px;font-weight:700;text-anchor:middle}
+    .notch{fill:none;stroke:#c0392b;stroke-width:2}
+    .pinleg{stroke:#c0392b;stroke-width:2}
+    .pinleg2{stroke:#16a34a;stroke-width:2}
+    .pinnum{fill:#c0392b;font-size:10px;font-weight:700}
+    .pinname{fill:#111;font-size:10px;font-weight:600}
+    .pinnameR{fill:#111;font-size:10px;font-weight:600;text-anchor:end}
+    .wire{stroke:#16a34a;stroke-width:1.8;fill:none}
+    .tag{fill:#1d4ed8;font-size:11px;font-weight:700}
+    .tagR{fill:#1d4ed8;font-size:11px;font-weight:700;text-anchor:end}
+    .tagv{fill:#dc2626;font-size:10px;font-weight:700}
+    .tagg{fill:#111;font-size:10px;font-weight:700}
+    .lbl{fill:#111;font-size:11px}
+    .lblb{fill:#111;font-size:13px;font-weight:700}
+    .ttl{fill:#c0392b;font-size:18px;font-weight:700}
+    .frame{fill:none;stroke:#c0392b;stroke-width:2}
+  </style>
+  <defs><g id="dot"><circle r="5" fill="#16a34a"/></g></defs>
+
+  <rect x="0" y="0" width="1500" height="1050" fill="#ffffff"/>
+  <rect x="20" y="20" width="1460" height="1010" class="frame"/>
+  <text x="40" y="50" class="ttl">HOJA 3 — Bloque MULTIPLICACION A×B · U6,U7 74LS08 (AND) · U5 74LS86 (XOR)</text>
+  <text x="40" y="70" class="lbl">Productos parciales con AND, sumas con XOR. Estilo hibrido: cables dibujados + etiquetas solo para +5V/GND.  ● = conexion.</text>
+
+  <!-- entradas que llegan -->
+  <text x="40" y="100" class="tag">De HOJA 1 (switches): A0, A1, B0, B1.</text>
+
+  <!-- ================= U6 74LS08 AND (productos parciales) ================= -->
+  <g>
+    <rect x="120" y="170" width="170" height="380" class="chip"/>
+    <text x="205" y="158" class="chiplbl">U6 74LS08 (AND)</text>
+    <path d="M195 170 a10 10 0 0 0 20 0" class="notch"/>
+    <!-- gate1: 1A(1),1B(2)->1Y(3) ; gate2: 2A(4),2B(5)->2Y(6) ; gate3: 3A(9),3B(10)->3Y(8) ; gate4: 4A(12),4B(13)->4Y(11) -->
+    <line x1="80" y1="205" x2="120" y2="205" class="pinleg2"/><text x="92" y="199" class="pinnum">1</text><text x="126" y="209" class="pinname">1A</text>
+    <line x1="80" y1="240" x2="120" y2="240" class="pinleg2"/><text x="92" y="234" class="pinnum">2</text><text x="126" y="244" class="pinname">1B</text>
+    <line x1="80" y1="290" x2="120" y2="290" class="pinleg2"/><text x="92" y="284" class="pinnum">4</text><text x="126" y="294" class="pinname">2A</text>
+    <line x1="80" y1="325" x2="120" y2="325" class="pinleg2"/><text x="92" y="319" class="pinnum">5</text><text x="126" y="329" class="pinname">2B</text>
+    <line x1="80" y1="375" x2="120" y2="375" class="pinleg2"/><text x="92" y="369" class="pinnum">9</text><text x="126" y="379" class="pinname">3A</text>
+    <line x1="80" y1="410" x2="120" y2="410" class="pinleg2"/><text x="92" y="404" class="pinnum">10</text><text x="126" y="414" class="pinname">3B</text>
+    <line x1="80" y1="460" x2="120" y2="460" class="pinleg2"/><text x="92" y="454" class="pinnum">12</text><text x="126" y="464" class="pinname">4A</text>
+    <line x1="80" y1="495" x2="120" y2="495" class="pinleg2"/><text x="92" y="489" class="pinnum">13</text><text x="126" y="499" class="pinname">4B</text>
+    <!-- outputs -->
+    <line x1="290" y1="222" x2="330" y2="222" class="pinleg2"/><text x="298" y="216" class="pinnum">3</text><text x="284" y="226" class="pinnameR">1Y</text>
+    <line x1="290" y1="307" x2="330" y2="307" class="pinleg2"/><text x="298" y="301" class="pinnum">6</text><text x="284" y="311" class="pinnameR">2Y</text>
+    <line x1="290" y1="392" x2="330" y2="392" class="pinleg2"/><text x="298" y="386" class="pinnum">8</text><text x="284" y="396" class="pinnameR">3Y</text>
+    <line x1="290" y1="477" x2="330" y2="477" class="pinleg2"/><text x="298" y="471" class="pinnum">11</text><text x="284" y="481" class="pinnameR">4Y</text>
+    <!-- input tags -->
+    <text x="74" y="209" class="tagR">A0</text><text x="74" y="244" class="tagR">B0</text>
+    <text x="74" y="294" class="tagR">A1</text><text x="74" y="329" class="tagR">B0</text>
+    <text x="74" y="379" class="tagR">A0</text><text x="74" y="414" class="tagR">B1</text>
+    <text x="74" y="464" class="tagR">A1</text><text x="74" y="499" class="tagR">B1</text>
+    <!-- output tags -->
+    <text x="336" y="226" class="tag">T0 (=P0)</text>
+    <text x="336" y="311" class="tag">X</text>
+    <text x="336" y="396" class="tag">Y</text>
+    <text x="336" y="481" class="tag">Z</text>
+    <text x="140" y="528" class="tagv">14=+5V</text><text x="230" y="528" class="tagg">7=GND</text>
+  </g>
+
+  <!-- ================= U5 74LS86 XOR (P1, P2) ================= -->
+  <g>
+    <rect x="560" y="200" width="170" height="260" class="chip"/>
+    <text x="645" y="188" class="chiplbl">U5 74LS86 (XOR)</text>
+    <path d="M635 200 a10 10 0 0 0 20 0" class="notch"/>
+    <line x1="520" y1="235" x2="560" y2="235" class="pinleg2"/><text x="532" y="229" class="pinnum">1</text><text x="566" y="239" class="pinname">1A</text>
+    <line x1="520" y1="270" x2="560" y2="270" class="pinleg2"/><text x="532" y="264" class="pinnum">2</text><text x="566" y="274" class="pinname">1B</text>
+    <line x1="520" y1="390" x2="560" y2="390" class="pinleg2"/><text x="532" y="384" class="pinnum">4</text><text x="566" y="394" class="pinname">2A</text>
+    <line x1="520" y1="425" x2="560" y2="425" class="pinleg2"/><text x="532" y="419" class="pinnum">5</text><text x="566" y="429" class="pinname">2B</text>
+    <line x1="730" y1="252" x2="770" y2="252" class="pinleg2"/><text x="738" y="246" class="pinnum">3</text><text x="724" y="256" class="pinnameR">1Y</text>
+    <line x1="730" y1="407" x2="770" y2="407" class="pinleg2"/><text x="738" y="401" class="pinnum">6</text><text x="724" y="411" class="pinnameR">2Y</text>
+    <text x="776" y="256" class="tag">P1</text>
+    <text x="776" y="411" class="tag">P2</text>
+    <text x="580" y="450" class="tagv">14=+5V</text><text x="670" y="450" class="tagg">7=GND</text>
+  </g>
+
+  <!-- ================= U7 74LS08 AND (C1, P3) ================= -->
+  <g>
+    <rect x="560" y="560" width="170" height="220" class="chip"/>
+    <text x="645" y="548" class="chiplbl">U7 74LS08 (AND)</text>
+    <path d="M635 560 a10 10 0 0 0 20 0" class="notch"/>
+    <line x1="520" y1="595" x2="560" y2="595" class="pinleg2"/><text x="532" y="589" class="pinnum">1</text><text x="566" y="599" class="pinname">1A</text>
+    <line x1="520" y1="630" x2="560" y2="630" class="pinleg2"/><text x="532" y="624" class="pinnum">2</text><text x="566" y="634" class="pinname">1B</text>
+    <line x1="520" y1="700" x2="560" y2="700" class="pinleg2"/><text x="532" y="694" class="pinnum">4</text><text x="566" y="704" class="pinname">2A</text>
+    <line x1="520" y1="735" x2="560" y2="735" class="pinleg2"/><text x="532" y="729" class="pinnum">5</text><text x="566" y="739" class="pinname">2B</text>
+    <line x1="730" y1="612" x2="770" y2="612" class="pinleg2"/><text x="738" y="606" class="pinnum">3</text><text x="724" y="616" class="pinnameR">1Y</text>
+    <line x1="730" y1="717" x2="770" y2="717" class="pinleg2"/><text x="738" y="711" class="pinnum">6</text><text x="724" y="721" class="pinnameR">2Y</text>
+    <text x="776" y="616" class="tag">C1</text>
+    <text x="776" y="721" class="tag">P3</text>
+    <text x="580" y="770" class="tagv">14=+5V</text><text x="670" y="770" class="tagg">7=GND</text>
+  </g>
+
+  <!-- ===== Cables dibujados entre U6 -> U5/U7 ===== -->
+  <!-- X (U6 2Y,x330 y307) -> U5 1A(1B?) : P1 = X XOR Y -> 1A=X,1B=Y ; C1 = X AND Y -> U7 1A=X,1B=Y -->
+  <path class="wire" d="M330 307 L 400 307 L 400 235 L 520 235"/><use href="#dot" x="400" y="307"/><text x="410" y="229" class="tag">X→U5 1A</text>
+  <path class="wire" d="M400 307 L 400 595 L 520 595"/><text x="410" y="590" class="tag">X→U7 1A</text>
+  <!-- Y (U6 3Y,x330 y392) -> U5 1B(270) and U7 1B(630) -->
+  <path class="wire" d="M330 392 L 430 392 L 430 270 L 520 270"/><use href="#dot" x="430" y="392"/><text x="440" y="264" class="tag">Y→U5 1B</text>
+  <path class="wire" d="M430 392 L 430 630 L 520 630"/><text x="440" y="624" class="tag">Y→U7 1B</text>
+  <!-- Z (U6 4Y,x330 y477) -> U5 2A(390) and U7 2A(700) -->
+  <path class="wire" d="M330 477 L 460 477 L 460 390 L 520 390"/><use href="#dot" x="460" y="477"/><text x="470" y="384" class="tag">Z→U5 2A</text>
+  <path class="wire" d="M460 477 L 460 700 L 520 700"/><text x="470" y="694" class="tag">Z→U7 2A</text>
+  <!-- C1 (U7 1Y,x770 y612) -> U5 2B(425) -->
+  <path class="wire" d="M770 612 L 820 612 L 820 500 L 500 500 L 500 425 L 520 425"/><use href="#dot" x="770" y="612"/><text x="520" y="494" class="tag">C1→U5 2B</text>
+  <!-- Z also to U7 2B? P3 = Z AND C1 -> U7 2A=Z, 2B=C1 -->
+  <path class="wire" d="M770 612 L 840 612 L 840 735 L 520 735"/><text x="430" y="729" class="tag">C1→U7 2B</text>
+
+  <!-- ===== salidas MULT ===== -->
+  <g>
+    <rect x="950" y="200" width="470" height="240" rx="6" fill="#eef2ff" stroke="#1d4ed8"/>
+    <text x="965" y="226" class="lblb" fill="#1d4ed8">SALIDAS MULT[3:0] = [P3,P2,P1,P0]  (van a HOJA 5 — MUX U14 entrada A)</text>
+    <text x="965" y="256" class="lbl">P0 = T0  (U6 pin 3)   → U14 pin 2</text>
+    <text x="965" y="280" class="lbl">P1 = X XOR Y  (U5 pin 3)  → U14 pin 5</text>
+    <text x="965" y="304" class="lbl">P2 = Z XOR C1 (U5 pin 6)  → U14 pin 11</text>
+    <text x="965" y="328" class="lbl">P3 = Z AND C1 (U7 pin 6)  → U14 pin 14</text>
+    <text x="965" y="362" class="lbl" fill="#c0392b">Ecuaciones: T0=A0·B0 · X=A1·B0 · Y=A0·B1 · Z=A1·B1</text>
+    <text x="965" y="386" class="lbl" fill="#c0392b">P1=X⊕Y · C1=X·Y · P2=Z⊕C1 · P3=Z·C1 · Resultado max 3×3=9.</text>
+    <text x="965" y="414" class="lbl">P0 se toma directo de T0 (no necesita compuerta extra).</text>
+  </g>
+
+  <!-- nota alimentacion -->
+  <g>
+    <rect x="950" y="470" width="470" height="120" rx="6" fill="#fffbeb" stroke="#ca8a04"/>
+    <text x="965" y="496" class="lblb" fill="#a16207">Alimentacion de los 3 chips</text>
+    <text x="965" y="522" class="lbl">U5, U6, U7 (todos 14 patillas): pin 14 → +5V ; pin 7 → GND.</text>
+    <text x="965" y="546" class="lbl">Condensador 100nF entre pin14 y pin7 junto a cada chip.</text>
+    <text x="965" y="570" class="lbl">Entradas de compuertas no usadas (si sobran) → fijar a GND.</text>
+  </g>
+</svg>
