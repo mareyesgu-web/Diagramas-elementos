@@ -1,183 +1,174 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" font-family="Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1050" viewBox="0 0 1500 1050" font-family="Arial, sans-serif">
   <style>
-    .chip{fill:#fff;stroke:#c0392b;stroke-width:2}
-    .chiplbl{fill:#c0392b;font-size:14px;font-weight:700;text-anchor:middle}
-    .pinbox{fill:#fff;stroke:#c0392b;stroke-width:1}
-    .pinnum{fill:#c0392b;font-size:9px;text-anchor:middle}
-    .pinname{fill:#111;font-size:10px}
-    .pinnameR{fill:#111;font-size:10px;text-anchor:end}
-    .wire{stroke:#16a34a;stroke-width:1.6;fill:none}
-    .wv{stroke:#dc2626;stroke-width:2;fill:none}
-    .wg{stroke:#111;stroke-width:2;fill:none}
+    .chip{fill:#fff;stroke:#c0392b;stroke-width:2.5}
+    .chiplbl{fill:#c0392b;font-size:15px;font-weight:700;text-anchor:middle}
+    .notch{fill:none;stroke:#c0392b;stroke-width:2}
+    .pinleg{stroke:#c0392b;stroke-width:2}
+    .pinnum{fill:#c0392b;font-size:11px;font-weight:700}
+    .pinname{fill:#111;font-size:11px;font-weight:600}
+    .pinnameR{fill:#111;font-size:11px;font-weight:600;text-anchor:end}
+    .wire{stroke:#16a34a;stroke-width:1.8;fill:none}
+    .wv{stroke:#dc2626;stroke-width:2.2;fill:none}
+    .wg{stroke:#111;stroke-width:2.2;fill:none}
     .lbl{fill:#111;font-size:12px}
-    .lblb{fill:#111;font-size:12px;font-weight:700}
-    .net{fill:#1d4ed8;font-size:11px;font-weight:700}
-    .ttl{fill:#c0392b;font-size:18px;font-weight:700}
+    .lblb{fill:#111;font-size:13px;font-weight:700}
+    .net{fill:#1d4ed8;font-size:12px;font-weight:700}
+    .netO{fill:#b45309;font-size:12px;font-weight:700}
+    .ttl{fill:#c0392b;font-size:19px;font-weight:700}
     .frame{fill:none;stroke:#c0392b;stroke-width:2}
-    .node{fill:#16a34a}
   </style>
+  <defs><g id="dot"><circle r="5" fill="#16a34a"/></g></defs>
 
-  <rect x="0" y="0" width="1400" height="1000" fill="#ffffff"/>
-  <rect x="20" y="20" width="1360" height="960" class="frame"/>
+  <rect x="0" y="0" width="1500" height="1050" fill="#ffffff"/>
+  <rect x="20" y="20" width="1460" height="1010" class="frame"/>
   <text x="40" y="52" class="ttl">HOJA 1 — Entradas (switches) + Bloque SUMA · Calculadora 2 bits 74LS</text>
-  <text x="40" y="72" class="lbl">Verde = señal · Rojo = +5V · Negro = GND · El número pequeño junto a cada patilla es el PIN real del chip.</text>
+  <text x="40" y="72" class="lbl">● punto verde = conexion real entre cables.  Arco sobre una linea = cruce SIN conexion.  Nº rojo junto a la patilla = PIN fisico del chip.</text>
 
-  <!-- ================= RAILS ================= -->
-  <line x1="60" y1="110" x2="1340" y2="110" class="wv"/>
-  <text x="66" y="104" class="lblb" fill="#dc2626">+5V</text>
-  <line x1="60" y1="900" x2="1340" y2="900" class="wg"/>
-  <text x="66" y="918" class="lblb">GND</text>
+  <!-- RAILS -->
+  <line x1="60" y1="115" x2="760" y2="115" class="wv"/><text x="66" y="108" class="lblb" fill="#dc2626">+5V</text>
+  <line x1="60" y1="970" x2="1440" y2="970" class="wg"/><text x="66" y="990" class="lblb">GND</text>
 
-  <!-- ================= SWITCHES ================= -->
-  <text x="150" y="150" class="lblb">INTERRUPTORES (cada uno: +5V arriba, señal al medio, 10k a GND)</text>
+  <!-- SWITCHES -->
+  <text x="150" y="150" class="lblb">INTERRUPTORES (arriba +5V · nodo senal · 10k a GND)</text>
 
-  <!-- helper: 6 switches A1 A0 B1 B0 S1 S0 -->
-  <!-- SW A1 -->
+  <!-- SW-A1 x=120 : signal goes down to channel at y=640 -->
   <g>
-    <!-- +5 feed -->
-    <line x1="120" y1="110" x2="120" y2="180" class="wv"/>
-    <!-- switch body -->
-    <rect x="105" y="180" width="30" height="40" fill="#fff" stroke="#c0392b"/>
-    <line x1="120" y1="180" x2="120" y2="188" class="wire"/>
-    <circle cx="120" cy="192" r="3" class="node"/>
-    <line x1="120" y1="200" x2="132" y2="210" class="wire"/>
-    <circle cx="120" cy="214" r="3" class="node"/>
-    <!-- node out -->
-    <line x1="120" y1="220" x2="120" y2="250" class="wire"/>
-    <circle cx="120" cy="250" r="3.5" class="node"/>
-    <!-- pulldown -->
-    <line x1="120" y1="250" x2="120" y2="290" class="wire"/>
-    <rect x="112" y="290" width="16" height="34" fill="#fff" stroke="#111"/>
-    <text x="120" y="312" fill="#111" font-size="8" text-anchor="middle">10k</text>
-    <line x1="120" y1="324" x2="120" y2="900" class="wg"/>
-    <text x="120" y="244" class="net" text-anchor="middle">A1</text>
-    <text x="120" y="172" class="lbl" text-anchor="middle">SW-A1</text>
+    <line x1="120" y1="115" x2="120" y2="185" class="wv"/>
+    <rect x="105" y="185" width="30" height="42" fill="#fff" stroke="#c0392b"/>
+    <line x1="120" y1="185" x2="120" y2="194" class="wire"/><use href="#dot" x="120" y="196"/>
+    <line x1="120" y1="204" x2="132" y2="217" class="wire"/><use href="#dot" x="120" y="221"/>
+    <line x1="120" y1="227" x2="120" y2="640" class="wire"/>
+    <use href="#dot" x="120" y="258"/><line x1="120" y1="258" x2="160" y2="258" class="wire"/>
+    <line x1="160" y1="258" x2="160" y2="290" class="wire"/><rect x="152" y="290" width="16" height="34" fill="#fff" stroke="#111"/><text x="160" y="312" font-size="8" text-anchor="middle">10k</text>
+    <line x1="160" y1="324" x2="160" y2="970" class="wg"/>
+    <text x="120" y="250" class="net" text-anchor="middle">A1</text><text x="120" y="178" class="lbl" text-anchor="middle">SW-A1</text>
   </g>
-  <!-- SW A0 -->
+  <!-- SW-A0 x=230 : to y=620 -->
   <g>
-    <line x1="210" y1="110" x2="210" y2="180" class="wv"/>
-    <rect x="195" y="180" width="30" height="40" fill="#fff" stroke="#c0392b"/>
-    <line x1="210" y1="180" x2="210" y2="188" class="wire"/><circle cx="210" cy="192" r="3" class="node"/>
-    <line x1="210" y1="200" x2="222" y2="210" class="wire"/><circle cx="210" cy="214" r="3" class="node"/>
-    <line x1="210" y1="220" x2="210" y2="250" class="wire"/><circle cx="210" cy="250" r="3.5" class="node"/>
-    <line x1="210" y1="250" x2="210" y2="290" class="wire"/>
-    <rect x="202" y="290" width="16" height="34" fill="#fff" stroke="#111"/><text x="210" y="312" font-size="8" text-anchor="middle">10k</text>
-    <line x1="210" y1="324" x2="210" y2="900" class="wg"/>
-    <text x="210" y="244" class="net" text-anchor="middle">A0</text><text x="210" y="172" class="lbl" text-anchor="middle">SW-A0</text>
+    <line x1="230" y1="115" x2="230" y2="185" class="wv"/>
+    <rect x="215" y="185" width="30" height="42" fill="#fff" stroke="#c0392b"/>
+    <line x1="230" y1="185" x2="230" y2="194" class="wire"/><use href="#dot" x="230" y="196"/>
+    <line x1="230" y1="204" x2="242" y2="217" class="wire"/><use href="#dot" x="230" y="221"/>
+    <line x1="230" y1="227" x2="230" y2="620" class="wire"/>
+    <use href="#dot" x="230" y="258"/><line x1="230" y1="258" x2="270" y2="258" class="wire"/>
+    <line x1="270" y1="258" x2="270" y2="290" class="wire"/><rect x="262" y="290" width="16" height="34" fill="#fff" stroke="#111"/><text x="270" y="312" font-size="8" text-anchor="middle">10k</text>
+    <line x1="270" y1="324" x2="270" y2="970" class="wg"/>
+    <text x="230" y="250" class="net" text-anchor="middle">A0</text><text x="230" y="178" class="lbl" text-anchor="middle">SW-A0</text>
   </g>
-  <!-- SW B1 -->
+  <!-- SW-B1 x=340 : to y=660 -->
   <g>
-    <line x1="300" y1="110" x2="300" y2="180" class="wv"/>
-    <rect x="285" y="180" width="30" height="40" fill="#fff" stroke="#c0392b"/>
-    <line x1="300" y1="180" x2="300" y2="188" class="wire"/><circle cx="300" cy="192" r="3" class="node"/>
-    <line x1="300" y1="200" x2="312" y2="210" class="wire"/><circle cx="300" cy="214" r="3" class="node"/>
-    <line x1="300" y1="220" x2="300" y2="250" class="wire"/><circle cx="300" cy="250" r="3.5" class="node"/>
-    <line x1="300" y1="250" x2="300" y2="290" class="wire"/>
-    <rect x="292" y="290" width="16" height="34" fill="#fff" stroke="#111"/><text x="300" y="312" font-size="8" text-anchor="middle">10k</text>
-    <line x1="300" y1="324" x2="300" y2="900" class="wg"/>
-    <text x="300" y="244" class="net" text-anchor="middle">B1</text><text x="300" y="172" class="lbl" text-anchor="middle">SW-B1</text>
+    <line x1="340" y1="115" x2="340" y2="185" class="wv"/>
+    <rect x="325" y="185" width="30" height="42" fill="#fff" stroke="#c0392b"/>
+    <line x1="340" y1="185" x2="340" y2="194" class="wire"/><use href="#dot" x="340" y="196"/>
+    <line x1="340" y1="204" x2="352" y2="217" class="wire"/><use href="#dot" x="340" y="221"/>
+    <line x1="340" y1="227" x2="340" y2="660" class="wire"/>
+    <use href="#dot" x="340" y="258"/><line x1="340" y1="258" x2="380" y2="258" class="wire"/>
+    <line x1="380" y1="258" x2="380" y2="290" class="wire"/><rect x="372" y="290" width="16" height="34" fill="#fff" stroke="#111"/><text x="380" y="312" font-size="8" text-anchor="middle">10k</text>
+    <line x1="380" y1="324" x2="380" y2="970" class="wg"/>
+    <text x="340" y="250" class="net" text-anchor="middle">B1</text><text x="340" y="178" class="lbl" text-anchor="middle">SW-B1</text>
   </g>
-  <!-- SW B0 -->
+  <!-- SW-B0 x=450 : to y=680 -->
   <g>
-    <line x1="390" y1="110" x2="390" y2="180" class="wv"/>
-    <rect x="375" y="180" width="30" height="40" fill="#fff" stroke="#c0392b"/>
-    <line x1="390" y1="180" x2="390" y2="188" class="wire"/><circle cx="390" cy="192" r="3" class="node"/>
-    <line x1="390" y1="200" x2="402" y2="210" class="wire"/><circle cx="390" cy="214" r="3" class="node"/>
-    <line x1="390" y1="220" x2="390" y2="250" class="wire"/><circle cx="390" cy="250" r="3.5" class="node"/>
-    <line x1="390" y1="250" x2="390" y2="290" class="wire"/>
-    <rect x="382" y="290" width="16" height="34" fill="#fff" stroke="#111"/><text x="390" y="312" font-size="8" text-anchor="middle">10k</text>
-    <line x1="390" y1="324" x2="390" y2="900" class="wg"/>
-    <text x="390" y="244" class="net" text-anchor="middle">B0</text><text x="390" y="172" class="lbl" text-anchor="middle">SW-B0</text>
+    <line x1="450" y1="115" x2="450" y2="185" class="wv"/>
+    <rect x="435" y="185" width="30" height="42" fill="#fff" stroke="#c0392b"/>
+    <line x1="450" y1="185" x2="450" y2="194" class="wire"/><use href="#dot" x="450" y="196"/>
+    <line x1="450" y1="204" x2="462" y2="217" class="wire"/><use href="#dot" x="450" y="221"/>
+    <line x1="450" y1="227" x2="450" y2="680" class="wire"/>
+    <use href="#dot" x="450" y="258"/><line x1="450" y1="258" x2="490" y2="258" class="wire"/>
+    <line x1="490" y1="258" x2="490" y2="290" class="wire"/><rect x="482" y="290" width="16" height="34" fill="#fff" stroke="#111"/><text x="490" y="312" font-size="8" text-anchor="middle">10k</text>
+    <line x1="490" y1="324" x2="490" y2="970" class="wg"/>
+    <text x="450" y="250" class="net" text-anchor="middle">B0</text><text x="450" y="178" class="lbl" text-anchor="middle">SW-B0</text>
   </g>
-  <!-- SW S1 -->
+  <!-- SW-S1 x=560 -> sheet5 -->
   <g>
-    <line x1="480" y1="110" x2="480" y2="180" class="wv"/>
-    <rect x="465" y="180" width="30" height="40" fill="#fff" stroke="#c0392b"/>
-    <line x1="480" y1="180" x2="480" y2="188" class="wire"/><circle cx="480" cy="192" r="3" class="node"/>
-    <line x1="480" y1="200" x2="492" y2="210" class="wire"/><circle cx="480" cy="214" r="3" class="node"/>
-    <line x1="480" y1="220" x2="480" y2="250" class="wire"/><circle cx="480" cy="250" r="3.5" class="node"/>
-    <line x1="480" y1="250" x2="480" y2="290" class="wire"/>
-    <rect x="472" y="290" width="16" height="34" fill="#fff" stroke="#111"/><text x="480" y="312" font-size="8" text-anchor="middle">10k</text>
-    <line x1="480" y1="324" x2="480" y2="900" class="wg"/>
-    <text x="480" y="244" class="net" fill="#b45309" text-anchor="middle">S1</text><text x="480" y="172" class="lbl" text-anchor="middle">SW-S1</text>
+    <line x1="560" y1="115" x2="560" y2="185" class="wv"/>
+    <rect x="545" y="185" width="30" height="42" fill="#fff" stroke="#c0392b"/>
+    <line x1="560" y1="185" x2="560" y2="194" class="wire"/><use href="#dot" x="560" y="196"/>
+    <line x1="560" y1="204" x2="572" y2="217" class="wire"/><use href="#dot" x="560" y="221"/>
+    <line x1="560" y1="227" x2="560" y2="400" class="wire"/>
+    <use href="#dot" x="560" y="258"/><line x1="560" y1="258" x2="600" y2="258" class="wire"/>
+    <line x1="600" y1="258" x2="600" y2="290" class="wire"/><rect x="592" y="290" width="16" height="34" fill="#fff" stroke="#111"/><text x="600" y="312" font-size="8" text-anchor="middle">10k</text>
+    <line x1="600" y1="324" x2="600" y2="970" class="wg"/>
+    <text x="560" y="250" class="netO" text-anchor="middle">S1</text><text x="560" y="178" class="lbl" text-anchor="middle">SW-S1</text>
+    <line x1="560" y1="400" x2="650" y2="400" class="wire"/><text x="655" y="404" class="netO">S1 → HOJA 5 (MUX U15 sel p1)</text>
   </g>
-  <!-- SW S0 -->
+  <!-- SW-S0 x=670 -> sheet5 -->
   <g>
-    <line x1="570" y1="110" x2="570" y2="180" class="wv"/>
-    <rect x="555" y="180" width="30" height="40" fill="#fff" stroke="#c0392b"/>
-    <line x1="570" y1="180" x2="570" y2="188" class="wire"/><circle cx="570" cy="192" r="3" class="node"/>
-    <line x1="570" y1="200" x2="582" y2="210" class="wire"/><circle cx="570" cy="214" r="3" class="node"/>
-    <line x1="570" y1="220" x2="570" y2="250" class="wire"/><circle cx="570" cy="250" r="3.5" class="node"/>
-    <line x1="570" y1="250" x2="570" y2="290" class="wire"/>
-    <rect x="562" y="290" width="16" height="34" fill="#fff" stroke="#111"/><text x="570" y="312" font-size="8" text-anchor="middle">10k</text>
-    <line x1="570" y1="324" x2="570" y2="900" class="wg"/>
-    <text x="570" y="244" class="net" fill="#b45309" text-anchor="middle">S0</text><text x="570" y="172" class="lbl" text-anchor="middle">SW-S0</text>
+    <line x1="670" y1="115" x2="670" y2="185" class="wv"/>
+    <rect x="655" y="185" width="30" height="42" fill="#fff" stroke="#c0392b"/>
+    <line x1="670" y1="185" x2="670" y2="194" class="wire"/><use href="#dot" x="670" y="196"/>
+    <line x1="670" y1="204" x2="682" y2="217" class="wire"/><use href="#dot" x="670" y="221"/>
+    <line x1="670" y1="227" x2="670" y2="440" class="wire"/>
+    <use href="#dot" x="670" y="258"/><line x1="670" y1="258" x2="710" y2="258" class="wire"/>
+    <line x1="710" y1="258" x2="710" y2="290" class="wire"/><rect x="702" y="290" width="16" height="34" fill="#fff" stroke="#111"/><text x="710" y="312" font-size="8" text-anchor="middle">10k</text>
+    <line x1="710" y1="324" x2="710" y2="970" class="wg"/>
+    <text x="670" y="250" class="netO" text-anchor="middle">S0</text><text x="670" y="178" class="lbl" text-anchor="middle">SW-S0</text>
+    <line x1="670" y1="440" x2="760" y2="440" class="wire"/><text x="765" y="444" class="netO">S0 → HOJA 5 (MUX U13,U14 sel p1)</text>
   </g>
 
-  <text x="110" y="360" class="lbl">A1,A0,B1,B0 → van a SUMA, RESTA, MULT, DIV (hojas 2–4).  S1,S0 → solo a MUX/indicadores (hoja 5).</text>
-
-  <!-- ================= U1 74LS283 (SUMA) ================= -->
-  <!-- chip body -->
+  <!-- U1 74LS283 physical pinout -->
   <g>
-    <rect x="820" y="430" width="200" height="340" class="chip"/>
-    <text x="920" y="420" class="chiplbl">U1 — 74LS283 (SUMA)</text>
-    <!-- left pins: name + number -->
-    <!-- We lay out the 16 pins; left col top->down 1..8? Use logical layout for wiring clarity -->
-    <!-- LEFT side: inputs -->
-    <g class="pinname">
-      <!-- A1 pin10 -->
-      <line x1="800" y1="470" x2="820" y2="470" class="wire"/><text x="825" y="474">A1 (p10)</text><text x="805" y="464" class="pinnum">10</text>
-      <line x1="800" y1="500" x2="820" y2="500" class="wire"/><text x="825" y="504">A2 (p12)</text><text x="805" y="494" class="pinnum">12</text>
-      <line x1="800" y1="530" x2="820" y2="530" class="wire"/><text x="825" y="534">B1 (p7)</text><text x="805" y="524" class="pinnum">7</text>
-      <line x1="800" y1="560" x2="820" y2="560" class="wire"/><text x="825" y="564">B2 (p11)</text><text x="805" y="554" class="pinnum">11</text>
-      <line x1="800" y1="600" x2="820" y2="600" class="wire"/><text x="825" y="604">A3 (p14)</text><text x="805" y="594" class="pinnum">14</text>
-      <line x1="800" y1="625" x2="820" y2="625" class="wire"/><text x="825" y="629">A4 (p3)</text><text x="805" y="619" class="pinnum">3</text>
-      <line x1="800" y1="650" x2="820" y2="650" class="wire"/><text x="825" y="654">B3 (p15)</text><text x="805" y="644" class="pinnum">15</text>
-      <line x1="800" y1="675" x2="820" y2="675" class="wire"/><text x="825" y="679">B4 (p1)</text><text x="805" y="669" class="pinnum">1</text>
-      <line x1="800" y1="705" x2="820" y2="705" class="wire"/><text x="825" y="709">C0 (p6)</text><text x="805" y="699" class="pinnum">6</text>
-    </g>
-    <!-- RIGHT side: outputs -->
-    <g class="pinnameR">
-      <line x1="1020" y1="470" x2="1040" y2="470" class="wire"/><text x="1015" y="474">(p9) Σ1</text><text x="1035" y="464" class="pinnum">9</text>
-      <line x1="1020" y1="500" x2="1040" y2="500" class="wire"/><text x="1015" y="504">(p13) Σ2</text><text x="1035" y="494" class="pinnum">13</text>
-      <line x1="1020" y1="530" x2="1040" y2="530" class="wire"/><text x="1015" y="534">(p2) Σ3</text><text x="1035" y="524" class="pinnum">2</text>
-      <line x1="1020" y1="560" x2="1040" y2="560" class="wire"/><text x="1015" y="564">(p4) Σ4 n/c</text><text x="1035" y="554" class="pinnum">4</text>
-      <line x1="1020" y1="700" x2="1040" y2="700" class="wire"/><text x="1015" y="704">(p5) C4 n/c</text><text x="1035" y="694" class="pinnum">5</text>
-    </g>
-    <!-- power pins -->
-    <line x1="920" y1="430" x2="920" y2="110" class="wv"/><text x="924" y="446" class="pinnum">16 VCC</text>
-    <line x1="960" y1="770" x2="960" y2="900" class="wg"/><text x="936" y="786" class="pinnum">8 GND</text>
+    <rect x="1050" y="470" width="190" height="400" class="chip"/>
+    <text x="1145" y="458" class="chiplbl">U1 — 74LS283 (SUMA)</text>
+    <path d="M1135 470 a10 10 0 0 0 20 0" class="notch"/>
+    <!-- LEFT 1..8 -->
+    <line x1="1010" y1="500" x2="1050" y2="500" class="pinleg"/><text x="1056" y="504" class="pinname">B4</text><text x="1022" y="494" class="pinnum">1</text>
+    <line x1="1010" y1="545" x2="1050" y2="545" class="pinleg"/><text x="1056" y="549" class="pinname">Σ3</text><text x="1022" y="539" class="pinnum">2</text>
+    <line x1="1010" y1="590" x2="1050" y2="590" class="pinleg"/><text x="1056" y="594" class="pinname">A4</text><text x="1022" y="584" class="pinnum">3</text>
+    <line x1="1010" y1="635" x2="1050" y2="635" class="pinleg"/><text x="1056" y="639" class="pinname">Σ4</text><text x="1022" y="629" class="pinnum">4</text>
+    <line x1="1010" y1="680" x2="1050" y2="680" class="pinleg"/><text x="1056" y="684" class="pinname">C4</text><text x="1022" y="674" class="pinnum">5</text>
+    <line x1="1010" y1="725" x2="1050" y2="725" class="pinleg"/><text x="1056" y="729" class="pinname">C0</text><text x="1022" y="719" class="pinnum">6</text>
+    <line x1="1010" y1="770" x2="1050" y2="770" class="pinleg"/><text x="1056" y="774" class="pinname">B1</text><text x="1022" y="764" class="pinnum">7</text>
+    <line x1="1010" y1="815" x2="1050" y2="815" class="pinleg"/><text x="1056" y="819" class="pinname">GND</text><text x="1022" y="809" class="pinnum">8</text>
+    <!-- RIGHT 16..9 -->
+    <line x1="1240" y1="500" x2="1280" y2="500" class="pinleg"/><text x="1234" y="504" class="pinnameR">VCC</text><text x="1258" y="494" class="pinnum">16</text>
+    <line x1="1240" y1="545" x2="1280" y2="545" class="pinleg"/><text x="1234" y="549" class="pinnameR">B3</text><text x="1258" y="539" class="pinnum">15</text>
+    <line x1="1240" y1="590" x2="1280" y2="590" class="pinleg"/><text x="1234" y="594" class="pinnameR">A3</text><text x="1258" y="584" class="pinnum">14</text>
+    <line x1="1240" y1="635" x2="1280" y2="635" class="pinleg"/><text x="1234" y="639" class="pinnameR">Σ2</text><text x="1258" y="629" class="pinnum">13</text>
+    <line x1="1240" y1="680" x2="1280" y2="680" class="pinleg"/><text x="1234" y="684" class="pinnameR">A2</text><text x="1258" y="674" class="pinnum">12</text>
+    <line x1="1240" y1="725" x2="1280" y2="725" class="pinleg"/><text x="1234" y="729" class="pinnameR">B2</text><text x="1258" y="719" class="pinnum">11</text>
+    <line x1="1240" y1="770" x2="1280" y2="770" class="pinleg"/><text x="1234" y="774" class="pinnameR">Σ1</text><text x="1258" y="764" class="pinnum">10</text>
+    <line x1="1240" y1="815" x2="1280" y2="815" class="pinleg"/><text x="1234" y="819" class="pinnameR">A1</text><text x="1262" y="809" class="pinnum">9</text>
   </g>
 
-  <!-- ===== Wiring switches -> U1 ===== -->
-  <!-- A0 -> A1(p10) : from A0 node x=210 y=250 go right/down to U1 left pin y=470 -->
-  <path class="wire" d="M210 250 L 210 400 L 760 400 L 760 470 L 800 470"/>
-  <text x="620" y="394" class="net">A0 → A1(p10)</text>
-  <!-- A1 -> A2(p12) -->
-  <path class="wire" d="M120 250 L 120 415 L 745 415 L 745 500 L 800 500"/>
-  <text x="520" y="409" class="net">A1 → A2(p12)</text>
-  <!-- B0 -> B1(p7) -->
-  <path class="wire" d="M390 250 L 390 430 L 730 430 L 730 530 L 800 530"/>
-  <text x="560" y="424" class="net">B0 → B1(p7)</text>
-  <!-- B1 -> B2(p11) -->
-  <path class="wire" d="M300 250 L 300 445 L 715 445 L 715 560 L 800 560"/>
-  <text x="520" y="439" class="net">B1 → B2(p11)</text>
+  <!-- VCC pin16 -> rail -->
+  <line x1="1280" y1="500" x2="1310" y2="500" class="wv"/><line x1="1310" y1="500" x2="1310" y2="115" class="wv"/>
+  <line x1="760" y1="115" x2="1310" y2="115" class="wv"/><use href="#dot" x="1310" y="115"/>
+  <text x="1316" y="320" class="lbl" fill="#dc2626">VCC(16)→+5V</text>
+  <!-- GND pin8 -> rail (left side down) -->
+  <line x1="1010" y1="815" x2="985" y2="815" class="wg"/><line x1="985" y1="815" x2="985" y2="970" class="wg"/><use href="#dot" x="985" y="970"/>
+  <text x="930" y="900" class="lbl">GND(8)</text>
 
-  <!-- tie-downs A3,A4,B3,B4,C0 -> GND -->
-  <path class="wg" d="M800 600 L 700 600 L 700 900"/>
-  <path class="wg" d="M800 625 L 690 625 L 690 900"/>
-  <path class="wg" d="M800 650 L 680 650 L 680 900"/>
-  <path class="wg" d="M800 675 L 670 675 L 670 900"/>
-  <path class="wg" d="M800 705 L 660 705 L 660 900"/>
-  <text x="705" y="596" class="lbl">A3,A4,B3,B4,C0 → GND</text>
+  <!-- ===== SIGNAL ROUTES (one clean path each) ===== -->
+  <!-- mapping (design): chip A1(p9)=A0 · chip A2(p12)=A1 · chip B1(p7)=B0 · chip B2(p11)=B1 -->
+  <!-- A0(x230,down640) -> chip A1 pin9 (right side, y815). route along bottom channel y=905 -->
+  <path class="wire" d="M230 620 L 230 905 L 1335 905 L 1335 815 L 1280 815"/>
+  <use href="#dot" x="230" y="620"/>
+  <text x="560" y="899" class="net">A0 → A1 del chip (pin 9)</text>
+  <!-- A1(x120,down640) -> chip A2 pin12 (right, y680). channel y=620-ish; route right high then down -->
+  <path class="wire" d="M120 640 L 1360 640 L 1360 680 L 1280 680"/>
+  <use href="#dot" x="120" y="640"/>
+  <text x="620" y="634" class="net">A1 → A2 del chip (pin 12)</text>
+  <!-- B0(x450,down680) -> chip B1 pin7 (left, y770). channel y=680 then into left pin -->
+  <path class="wire" d="M450 680 L 975 680 L 975 770 L 1010 770"/>
+  <use href="#dot" x="450" y="680"/>
+  <text x="640" y="674" class="net">B0 → B1 del chip (pin 7)</text>
+  <!-- B1(x340,down660) -> chip B2 pin11 (right, y725). route right then down -->
+  <path class="wire" d="M340 660 L 1385 660 L 1385 725 L 1280 725"/>
+  <use href="#dot" x="340" y="660"/>
+  <text x="720" y="654" class="net">B1 → B2 del chip (pin 11)</text>
 
-  <!-- outputs to bus block on right -->
-  <g>
-    <rect x="1120" y="455" width="150" height="110" fill="#eef2ff" stroke="#1d4ed8"/>
-    <text x="1195" y="448" class="net" text-anchor="middle">A la HOJA 5 (MUX U13-A)</text>
-    <path class="wire" d="M1040 470 L 1120 475"/><text x="1125" y="478" class="net">SUM0</text>
-    <path class="wire" d="M1040 500 L 1120 500"/><text x="1125" y="503" class="net">SUM1</text>
-    <path class="wire" d="M1040 530 L 1120 525"/><text x="1125" y="528" class="net">SUM2</text>
-    <line x1="1120" y1="550" x2="1140" y2="550" class="wg"/><text x="1145" y="553" class="net">SUM3=GND</text>
-  </g>
+  <!-- TIE TO GND: A3(p14,right y590), A4(p3,left y590), B3(p15,right y545), B4(p1,left y500), C0(p6,left y725) -->
+  <path class="wg" d="M1010 590 L 935 590 L 935 970"/><use href="#dot" x="935" y="970"/><text x="845" y="585" class="lbl">A4(3)→GND</text>
+  <path class="wg" d="M1010 500 L 915 500 L 915 970"/><use href="#dot" x="915" y="970"/><text x="845" y="496" class="lbl">B4(1)→GND</text>
+  <path class="wg" d="M1010 725 L 955 725 L 955 970"/><use href="#dot" x="955" y="970"/><text x="845" y="745" class="lbl">C0(6)→GND</text>
+  <path class="wg" d="M1280 590 L 1410 590 L 1410 970"/><use href="#dot" x="1410" y="970"/><text x="1316" y="585" class="lbl">A3(14)→GND</text>
+  <path class="wg" d="M1280 545 L 1430 545 L 1430 970"/><use href="#dot" x="1430" y="970"/><text x="1316" y="540" class="lbl">B3(15)→GND</text>
+
+  <!-- OUTPUTS -->
+  <path class="wire" d="M1280 635 L 1320 635 L 1320 400 L 1420 400"/><use href="#dot" x="1320" y="635"/><text x="1330" y="396" class="net">Σ2=SUM1 → HOJA5 U13 p5</text>
+  <path class="wire" d="M1280 770 L 1300 770 L 1300 440 L 1420 440"/><use href="#dot" x="1300" y="770"/><text x="1330" y="436" class="net">Σ1=SUM0 → HOJA5 U13 p2</text>
+  <path class="wire" d="M1010 545 L 770 545 L 770 420 L 740 420"/><text x="760" y="414" class="net" text-anchor="end">Σ3=SUM2 → HOJA5 U13 p11</text>
+  <text x="845" y="640" class="lbl">Σ4(4) y C4(5): no se usan → se dejan sin conectar</text>
+  <text x="440" y="470" class="lbl">A1,A0,B1,B0 → tambien van a RESTA, MULT, DIV (hojas 2-4).</text>
 </svg>
