@@ -1,1320 +1,915 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="5200" height="3400" viewBox="0 0 5200 3400" font-family="Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="4200" height="3200" viewBox="0 0 4200 3200" font-family="Arial, sans-serif">
 
 <style>
- .bg{fill:#ffffff}
+ .bg{fill:#fff}
  .frame{fill:none;stroke:#c0392b;stroke-width:3}
  .chip{fill:#fff;stroke:#c0392b;stroke-width:3}
- .chiplbl{fill:#c0392b;font-size:20px;font-weight:700}
+ .chiplbl{fill:#c0392b;font-size:18px;font-weight:700}
  .notch{fill:none;stroke:#c0392b;stroke-width:2.5}
- .pinleg{stroke:#c0392b;stroke-width:2.5}
- .pinnum{fill:#c0392b;font-size:15px;font-weight:700}
- .pinname{fill:#111;font-size:15px;font-weight:600}
- .w{stroke:#16a34a;stroke-width:2.2;fill:none}
- .ttl{fill:#c0392b;font-size:40px;font-weight:700}
- .sub{fill:#111;font-size:22px}
- .note{fill:#475569;font-size:18px}
+ .pinnum{fill:#c0392b;font-size:13px;font-weight:700}
+ .pinname{fill:#111;font-size:13px;font-weight:600}
+ .boardlbl{fill:#0f172a;font-size:24px;font-weight:800}
+ .port{fill:#1d4ed8;font-size:17px;font-weight:700}
+ .ttl{fill:#c0392b;font-size:36px;font-weight:700}
+ .sub{fill:#111;font-size:20px}
 </style>
 
-<rect x="0" y="0" width="5200" height="3400" class="bg"/>
-<rect x="20" y="20" width="5160" height="3360" class="frame"/>
-<text x="60" y="90" class="ttl">HOJA MAESTRA — Calculadora 2 bits (74LS) — 16 CI, cableado completo</text>
-<text x="60" y="130" class="sub">Vectorial: haz zoom sin perder nitidez. Lineas verdes = conexiones. ● = nodo. Abajo: canales de ruteo por red (nombre a la izquierda de cada canal).</text>
-<text x="60" y="162" class="note">Pinout fisico DIP real. VCC y GND de cada chip van a los rieles de +5V/GND (no dibujados aqui para no saturar; ver hojas individuales).</text>
-<rect x="900" y="260" width="230" height="408" class="chip"/>
-<text x="1015.0" y="246" class="chiplbl" text-anchor="middle">U1 — 74LS283 SUMA</text>
-<path d="M1001.0 260 a14 14 0 0 0 28 0" class="notch"/>
-<line x1="860" y1="294" x2="900" y2="294" class="pinleg"/>
-<text x="866" y="288" class="pinnum" text-anchor="start">1</text>
-<text x="908" y="299" class="pinname" text-anchor="start">B4</text>
-<line x1="860" y1="340" x2="900" y2="340" class="pinleg"/>
-<text x="866" y="334" class="pinnum" text-anchor="start">2</text>
-<text x="908" y="345" class="pinname" text-anchor="start">S3</text>
-<line x1="860" y1="386" x2="900" y2="386" class="pinleg"/>
-<text x="866" y="380" class="pinnum" text-anchor="start">3</text>
-<text x="908" y="391" class="pinname" text-anchor="start">A4</text>
-<line x1="860" y1="432" x2="900" y2="432" class="pinleg"/>
-<text x="866" y="426" class="pinnum" text-anchor="start">4</text>
-<text x="908" y="437" class="pinname" text-anchor="start">S4</text>
-<line x1="860" y1="478" x2="900" y2="478" class="pinleg"/>
-<text x="866" y="472" class="pinnum" text-anchor="start">5</text>
-<text x="908" y="483" class="pinname" text-anchor="start">C4</text>
-<line x1="860" y1="524" x2="900" y2="524" class="pinleg"/>
-<text x="866" y="518" class="pinnum" text-anchor="start">6</text>
-<text x="908" y="529" class="pinname" text-anchor="start">C0</text>
-<line x1="860" y1="570" x2="900" y2="570" class="pinleg"/>
-<text x="866" y="564" class="pinnum" text-anchor="start">7</text>
-<text x="908" y="575" class="pinname" text-anchor="start">B1=B0</text>
-<line x1="860" y1="616" x2="900" y2="616" class="pinleg"/>
-<text x="866" y="610" class="pinnum" text-anchor="start">8</text>
-<text x="908" y="621" class="pinname" text-anchor="start">GND</text>
-<line x1="1130" y1="294" x2="1170" y2="294" class="pinleg"/>
-<text x="1164" y="288" class="pinnum" text-anchor="end">16</text>
-<text x="1122" y="299" class="pinname" text-anchor="end">VCC</text>
-<line x1="1130" y1="340" x2="1170" y2="340" class="pinleg"/>
-<text x="1164" y="334" class="pinnum" text-anchor="end">15</text>
-<text x="1122" y="345" class="pinname" text-anchor="end">B3</text>
-<line x1="1130" y1="386" x2="1170" y2="386" class="pinleg"/>
-<text x="1164" y="380" class="pinnum" text-anchor="end">14</text>
-<text x="1122" y="391" class="pinname" text-anchor="end">A3</text>
-<line x1="1130" y1="432" x2="1170" y2="432" class="pinleg"/>
-<text x="1164" y="426" class="pinnum" text-anchor="end">13</text>
-<text x="1122" y="437" class="pinname" text-anchor="end">S2=SUM1</text>
-<line x1="1130" y1="478" x2="1170" y2="478" class="pinleg"/>
-<text x="1164" y="472" class="pinnum" text-anchor="end">12</text>
-<text x="1122" y="483" class="pinname" text-anchor="end">A2=A1</text>
-<line x1="1130" y1="524" x2="1170" y2="524" class="pinleg"/>
-<text x="1164" y="518" class="pinnum" text-anchor="end">11</text>
-<text x="1122" y="529" class="pinname" text-anchor="end">B2=B1</text>
-<line x1="1130" y1="570" x2="1170" y2="570" class="pinleg"/>
-<text x="1164" y="564" class="pinnum" text-anchor="end">10</text>
-<text x="1122" y="575" class="pinname" text-anchor="end">S1=SUM0</text>
-<line x1="1130" y1="616" x2="1170" y2="616" class="pinleg"/>
-<text x="1164" y="610" class="pinnum" text-anchor="end">9</text>
-<text x="1122" y="621" class="pinname" text-anchor="end">A1=A0</text>
-<rect x="900" y="900" width="230" height="408" class="chip"/>
-<text x="1015.0" y="886" class="chiplbl" text-anchor="middle">U2 — 74LS283 RESTA-1</text>
-<path d="M1001.0 900 a14 14 0 0 0 28 0" class="notch"/>
-<line x1="860" y1="934" x2="900" y2="934" class="pinleg"/>
-<text x="866" y="928" class="pinnum" text-anchor="start">1</text>
-<text x="908" y="939" class="pinname" text-anchor="start">B4</text>
-<line x1="860" y1="980" x2="900" y2="980" class="pinleg"/>
-<text x="866" y="974" class="pinnum" text-anchor="start">2</text>
-<text x="908" y="985" class="pinname" text-anchor="start">S3</text>
-<line x1="860" y1="1026" x2="900" y2="1026" class="pinleg"/>
-<text x="866" y="1020" class="pinnum" text-anchor="start">3</text>
-<text x="908" y="1031" class="pinname" text-anchor="start">A4</text>
-<line x1="860" y1="1072" x2="900" y2="1072" class="pinleg"/>
-<text x="866" y="1066" class="pinnum" text-anchor="start">4</text>
-<text x="908" y="1077" class="pinname" text-anchor="start">S4</text>
-<line x1="860" y1="1118" x2="900" y2="1118" class="pinleg"/>
-<text x="866" y="1112" class="pinnum" text-anchor="start">5</text>
-<text x="908" y="1123" class="pinname" text-anchor="start">C4</text>
-<line x1="860" y1="1164" x2="900" y2="1164" class="pinleg"/>
-<text x="866" y="1158" class="pinnum" text-anchor="start">6</text>
-<text x="908" y="1169" class="pinname" text-anchor="start">C0</text>
-<line x1="860" y1="1210" x2="900" y2="1210" class="pinleg"/>
-<text x="866" y="1204" class="pinnum" text-anchor="start">7</text>
-<text x="908" y="1215" class="pinname" text-anchor="start">B1=N0</text>
-<line x1="860" y1="1256" x2="900" y2="1256" class="pinleg"/>
-<text x="866" y="1250" class="pinnum" text-anchor="start">8</text>
-<text x="908" y="1261" class="pinname" text-anchor="start">GND</text>
-<line x1="1130" y1="934" x2="1170" y2="934" class="pinleg"/>
-<text x="1164" y="928" class="pinnum" text-anchor="end">16</text>
-<text x="1122" y="939" class="pinname" text-anchor="end">VCC</text>
-<line x1="1130" y1="980" x2="1170" y2="980" class="pinleg"/>
-<text x="1164" y="974" class="pinnum" text-anchor="end">15</text>
-<text x="1122" y="985" class="pinname" text-anchor="end">B3</text>
-<line x1="1130" y1="1026" x2="1170" y2="1026" class="pinleg"/>
-<text x="1164" y="1020" class="pinnum" text-anchor="end">14</text>
-<text x="1122" y="1031" class="pinname" text-anchor="end">A3</text>
-<line x1="1130" y1="1072" x2="1170" y2="1072" class="pinleg"/>
-<text x="1164" y="1066" class="pinnum" text-anchor="end">13</text>
-<text x="1122" y="1077" class="pinname" text-anchor="end">S2=D1</text>
-<line x1="1130" y1="1118" x2="1170" y2="1118" class="pinleg"/>
-<text x="1164" y="1112" class="pinnum" text-anchor="end">12</text>
-<text x="1122" y="1123" class="pinname" text-anchor="end">A2=A1</text>
-<line x1="1130" y1="1164" x2="1170" y2="1164" class="pinleg"/>
-<text x="1164" y="1158" class="pinnum" text-anchor="end">11</text>
-<text x="1122" y="1169" class="pinname" text-anchor="end">B2=N1</text>
-<line x1="1130" y1="1210" x2="1170" y2="1210" class="pinleg"/>
-<text x="1164" y="1204" class="pinnum" text-anchor="end">10</text>
-<text x="1122" y="1215" class="pinname" text-anchor="end">S1=D0</text>
-<line x1="1130" y1="1256" x2="1170" y2="1256" class="pinleg"/>
-<text x="1164" y="1250" class="pinnum" text-anchor="end">9</text>
-<text x="1122" y="1261" class="pinname" text-anchor="end">A1=A0</text>
-<rect x="1700" y="900" width="230" height="408" class="chip"/>
-<text x="1815.0" y="886" class="chiplbl" text-anchor="middle">U4 — 74LS86 XOR(resta)</text>
-<path d="M1801.0 900 a14 14 0 0 0 28 0" class="notch"/>
-<line x1="1660" y1="934" x2="1700" y2="934" class="pinleg"/>
-<text x="1666" y="928" class="pinnum" text-anchor="start">1</text>
-<text x="1708" y="939" class="pinname" text-anchor="start">D0</text>
-<line x1="1660" y1="980" x2="1700" y2="980" class="pinleg"/>
-<text x="1666" y="974" class="pinnum" text-anchor="start">2</text>
-<text x="1708" y="985" class="pinname" text-anchor="start">NEG</text>
-<line x1="1660" y1="1026" x2="1700" y2="1026" class="pinleg"/>
-<text x="1666" y="1020" class="pinnum" text-anchor="start">4</text>
-<text x="1708" y="1031" class="pinname" text-anchor="start">D1</text>
-<line x1="1660" y1="1072" x2="1700" y2="1072" class="pinleg"/>
-<text x="1666" y="1066" class="pinnum" text-anchor="start">5</text>
-<text x="1708" y="1077" class="pinname" text-anchor="start">NEG</text>
-<line x1="1660" y1="1118" x2="1700" y2="1118" class="pinleg"/>
-<text x="1666" y="1112" class="pinnum" text-anchor="start">9</text>
-<text x="1708" y="1123" class="pinname" text-anchor="start">D2</text>
-<line x1="1660" y1="1164" x2="1700" y2="1164" class="pinleg"/>
-<text x="1666" y="1158" class="pinnum" text-anchor="start">10</text>
-<text x="1708" y="1169" class="pinname" text-anchor="start">NEG</text>
-<line x1="1660" y1="1210" x2="1700" y2="1210" class="pinleg"/>
-<text x="1666" y="1204" class="pinnum" text-anchor="start">12</text>
-<text x="1708" y="1215" class="pinname" text-anchor="start">D3</text>
-<line x1="1660" y1="1256" x2="1700" y2="1256" class="pinleg"/>
-<text x="1666" y="1250" class="pinnum" text-anchor="start">13</text>
-<text x="1708" y="1261" class="pinname" text-anchor="start">NEG</text>
-<line x1="1930" y1="934" x2="1970" y2="934" class="pinleg"/>
-<text x="1964" y="928" class="pinnum" text-anchor="end">3</text>
-<text x="1922" y="939" class="pinname" text-anchor="end">1Y=X0</text>
-<line x1="1930" y1="980" x2="1970" y2="980" class="pinleg"/>
-<text x="1964" y="974" class="pinnum" text-anchor="end">6</text>
-<text x="1922" y="985" class="pinname" text-anchor="end">2Y=X1</text>
-<line x1="1930" y1="1026" x2="1970" y2="1026" class="pinleg"/>
-<text x="1964" y="1020" class="pinnum" text-anchor="end">8</text>
-<text x="1922" y="1031" class="pinname" text-anchor="end">3Y=X2</text>
-<line x1="1930" y1="1072" x2="1970" y2="1072" class="pinleg"/>
-<text x="1964" y="1066" class="pinnum" text-anchor="end">11</text>
-<text x="1922" y="1077" class="pinname" text-anchor="end">4Y=X3</text>
-<line x1="1930" y1="1118" x2="1970" y2="1118" class="pinleg"/>
-<text x="1964" y="1112" class="pinnum" text-anchor="end">14</text>
-<text x="1922" y="1123" class="pinname" text-anchor="end">VCC</text>
-<line x1="1930" y1="1164" x2="1970" y2="1164" class="pinleg"/>
-<text x="1964" y="1158" class="pinnum" text-anchor="end">7</text>
-<text x="1922" y="1169" class="pinname" text-anchor="end">GND</text>
-<rect x="2500" y="900" width="230" height="408" class="chip"/>
-<text x="2615.0" y="886" class="chiplbl" text-anchor="middle">U3 — 74LS283 RESTA-2</text>
-<path d="M2601.0 900 a14 14 0 0 0 28 0" class="notch"/>
-<line x1="2460" y1="934" x2="2500" y2="934" class="pinleg"/>
-<text x="2466" y="928" class="pinnum" text-anchor="start">1</text>
-<text x="2508" y="939" class="pinname" text-anchor="start">B4</text>
-<line x1="2460" y1="980" x2="2500" y2="980" class="pinleg"/>
-<text x="2466" y="974" class="pinnum" text-anchor="start">2</text>
-<text x="2508" y="985" class="pinname" text-anchor="start">S3</text>
-<line x1="2460" y1="1026" x2="2500" y2="1026" class="pinleg"/>
-<text x="2466" y="1020" class="pinnum" text-anchor="start">3</text>
-<text x="2508" y="1031" class="pinname" text-anchor="start">A4</text>
-<line x1="2460" y1="1072" x2="2500" y2="1072" class="pinleg"/>
-<text x="2466" y="1066" class="pinnum" text-anchor="start">4</text>
-<text x="2508" y="1077" class="pinname" text-anchor="start">S4</text>
-<line x1="2460" y1="1118" x2="2500" y2="1118" class="pinleg"/>
-<text x="2466" y="1112" class="pinnum" text-anchor="start">5</text>
-<text x="2508" y="1123" class="pinname" text-anchor="start">C4</text>
-<line x1="2460" y1="1164" x2="2500" y2="1164" class="pinleg"/>
-<text x="2466" y="1158" class="pinnum" text-anchor="start">6</text>
-<text x="2508" y="1169" class="pinname" text-anchor="start">C0=NEG</text>
-<line x1="2460" y1="1210" x2="2500" y2="1210" class="pinleg"/>
-<text x="2466" y="1204" class="pinnum" text-anchor="start">7</text>
-<text x="2508" y="1215" class="pinname" text-anchor="start">B1</text>
-<line x1="2460" y1="1256" x2="2500" y2="1256" class="pinleg"/>
-<text x="2466" y="1250" class="pinnum" text-anchor="start">8</text>
-<text x="2508" y="1261" class="pinname" text-anchor="start">GND</text>
-<line x1="2730" y1="934" x2="2770" y2="934" class="pinleg"/>
-<text x="2764" y="928" class="pinnum" text-anchor="end">16</text>
-<text x="2722" y="939" class="pinname" text-anchor="end">VCC</text>
-<line x1="2730" y1="980" x2="2770" y2="980" class="pinleg"/>
-<text x="2764" y="974" class="pinnum" text-anchor="end">15</text>
-<text x="2722" y="985" class="pinname" text-anchor="end">B3</text>
-<line x1="2730" y1="1026" x2="2770" y2="1026" class="pinleg"/>
-<text x="2764" y="1020" class="pinnum" text-anchor="end">14</text>
-<text x="2722" y="1031" class="pinname" text-anchor="end">A3=X2</text>
-<line x1="2730" y1="1072" x2="2770" y2="1072" class="pinleg"/>
-<text x="2764" y="1066" class="pinnum" text-anchor="end">13</text>
-<text x="2722" y="1077" class="pinname" text-anchor="end">S2=MAG1</text>
-<line x1="2730" y1="1118" x2="2770" y2="1118" class="pinleg"/>
-<text x="2764" y="1112" class="pinnum" text-anchor="end">12</text>
-<text x="2722" y="1123" class="pinname" text-anchor="end">A2=X1</text>
-<line x1="2730" y1="1164" x2="2770" y2="1164" class="pinleg"/>
-<text x="2764" y="1158" class="pinnum" text-anchor="end">11</text>
-<text x="2722" y="1169" class="pinname" text-anchor="end">B2</text>
-<line x1="2730" y1="1210" x2="2770" y2="1210" class="pinleg"/>
-<text x="2764" y="1204" class="pinnum" text-anchor="end">10</text>
-<text x="2722" y="1215" class="pinname" text-anchor="end">S1=MAG0</text>
-<line x1="2730" y1="1256" x2="2770" y2="1256" class="pinleg"/>
-<text x="2764" y="1250" class="pinnum" text-anchor="end">9</text>
-<text x="2722" y="1261" class="pinname" text-anchor="end">A1=X0</text>
-<rect x="350" y="1650" width="230" height="408" class="chip"/>
-<text x="465.0" y="1636" class="chiplbl" text-anchor="middle">U9 — 74LS04 NOT</text>
-<path d="M451.0 1650 a14 14 0 0 0 28 0" class="notch"/>
-<line x1="310" y1="1684" x2="350" y2="1684" class="pinleg"/>
-<text x="316" y="1678" class="pinnum" text-anchor="start">1</text>
-<text x="358" y="1689" class="pinname" text-anchor="start">B0</text>
-<line x1="310" y1="1730" x2="350" y2="1730" class="pinleg"/>
-<text x="316" y="1724" class="pinnum" text-anchor="start">3</text>
-<text x="358" y="1735" class="pinname" text-anchor="start">B1</text>
-<line x1="310" y1="1776" x2="350" y2="1776" class="pinleg"/>
-<text x="316" y="1770" class="pinnum" text-anchor="start">5</text>
-<text x="358" y="1781" class="pinname" text-anchor="start">C4(U2)</text>
-<line x1="310" y1="1822" x2="350" y2="1822" class="pinleg"/>
-<text x="316" y="1816" class="pinnum" text-anchor="start">9</text>
-<text x="358" y="1827" class="pinname" text-anchor="start">4A</text>
-<line x1="310" y1="1868" x2="350" y2="1868" class="pinleg"/>
-<text x="316" y="1862" class="pinnum" text-anchor="start">11</text>
-<text x="358" y="1873" class="pinname" text-anchor="start">5A</text>
-<line x1="310" y1="1914" x2="350" y2="1914" class="pinleg"/>
-<text x="316" y="1908" class="pinnum" text-anchor="start">13</text>
-<text x="358" y="1919" class="pinname" text-anchor="start">6A</text>
-<line x1="580" y1="1684" x2="620" y2="1684" class="pinleg"/>
-<text x="614" y="1678" class="pinnum" text-anchor="end">2</text>
-<text x="572" y="1689" class="pinname" text-anchor="end">N0</text>
-<line x1="580" y1="1730" x2="620" y2="1730" class="pinleg"/>
-<text x="614" y="1724" class="pinnum" text-anchor="end">4</text>
-<text x="572" y="1735" class="pinname" text-anchor="end">N1</text>
-<line x1="580" y1="1776" x2="620" y2="1776" class="pinleg"/>
-<text x="614" y="1770" class="pinnum" text-anchor="end">6</text>
-<text x="572" y="1781" class="pinname" text-anchor="end">NEG</text>
-<line x1="580" y1="1822" x2="620" y2="1822" class="pinleg"/>
-<text x="614" y="1816" class="pinnum" text-anchor="end">8</text>
-<text x="572" y="1827" class="pinname" text-anchor="end">4Y</text>
-<line x1="580" y1="1868" x2="620" y2="1868" class="pinleg"/>
-<text x="614" y="1862" class="pinnum" text-anchor="end">10</text>
-<text x="572" y="1873" class="pinname" text-anchor="end">5Y</text>
-<line x1="580" y1="1914" x2="620" y2="1914" class="pinleg"/>
-<text x="614" y="1908" class="pinnum" text-anchor="end">12</text>
-<text x="572" y="1919" class="pinname" text-anchor="end">6Y</text>
-<line x1="580" y1="1960" x2="620" y2="1960" class="pinleg"/>
-<text x="614" y="1954" class="pinnum" text-anchor="end">14</text>
-<text x="572" y="1965" class="pinname" text-anchor="end">VCC</text>
-<line x1="580" y1="2006" x2="620" y2="2006" class="pinleg"/>
-<text x="614" y="2000" class="pinnum" text-anchor="end">7</text>
-<text x="572" y="2011" class="pinname" text-anchor="end">GND</text>
-<rect x="2500" y="260" width="230" height="408" class="chip"/>
-<text x="2615.0" y="246" class="chiplbl" text-anchor="middle">U6 — 74LS08 AND(mult)</text>
-<path d="M2601.0 260 a14 14 0 0 0 28 0" class="notch"/>
-<line x1="2460" y1="294" x2="2500" y2="294" class="pinleg"/>
-<text x="2466" y="288" class="pinnum" text-anchor="start">1</text>
-<text x="2508" y="299" class="pinname" text-anchor="start">A0</text>
-<line x1="2460" y1="340" x2="2500" y2="340" class="pinleg"/>
-<text x="2466" y="334" class="pinnum" text-anchor="start">2</text>
-<text x="2508" y="345" class="pinname" text-anchor="start">B0</text>
-<line x1="2460" y1="386" x2="2500" y2="386" class="pinleg"/>
-<text x="2466" y="380" class="pinnum" text-anchor="start">4</text>
-<text x="2508" y="391" class="pinname" text-anchor="start">A1</text>
-<line x1="2460" y1="432" x2="2500" y2="432" class="pinleg"/>
-<text x="2466" y="426" class="pinnum" text-anchor="start">5</text>
-<text x="2508" y="437" class="pinname" text-anchor="start">B0</text>
-<line x1="2460" y1="478" x2="2500" y2="478" class="pinleg"/>
-<text x="2466" y="472" class="pinnum" text-anchor="start">9</text>
-<text x="2508" y="483" class="pinname" text-anchor="start">A0</text>
-<line x1="2460" y1="524" x2="2500" y2="524" class="pinleg"/>
-<text x="2466" y="518" class="pinnum" text-anchor="start">10</text>
-<text x="2508" y="529" class="pinname" text-anchor="start">B1</text>
-<line x1="2460" y1="570" x2="2500" y2="570" class="pinleg"/>
-<text x="2466" y="564" class="pinnum" text-anchor="start">12</text>
-<text x="2508" y="575" class="pinname" text-anchor="start">A1</text>
-<line x1="2460" y1="616" x2="2500" y2="616" class="pinleg"/>
-<text x="2466" y="610" class="pinnum" text-anchor="start">13</text>
-<text x="2508" y="621" class="pinname" text-anchor="start">B1</text>
-<line x1="2730" y1="294" x2="2770" y2="294" class="pinleg"/>
-<text x="2764" y="288" class="pinnum" text-anchor="end">3</text>
-<text x="2722" y="299" class="pinname" text-anchor="end">T0=P0</text>
-<line x1="2730" y1="340" x2="2770" y2="340" class="pinleg"/>
-<text x="2764" y="334" class="pinnum" text-anchor="end">6</text>
-<text x="2722" y="345" class="pinname" text-anchor="end">X</text>
-<line x1="2730" y1="386" x2="2770" y2="386" class="pinleg"/>
-<text x="2764" y="380" class="pinnum" text-anchor="end">8</text>
-<text x="2722" y="391" class="pinname" text-anchor="end">Y</text>
-<line x1="2730" y1="432" x2="2770" y2="432" class="pinleg"/>
-<text x="2764" y="426" class="pinnum" text-anchor="end">11</text>
-<text x="2722" y="437" class="pinname" text-anchor="end">Z</text>
-<line x1="2730" y1="478" x2="2770" y2="478" class="pinleg"/>
-<text x="2764" y="472" class="pinnum" text-anchor="end">14</text>
-<text x="2722" y="483" class="pinname" text-anchor="end">VCC</text>
-<line x1="2730" y1="524" x2="2770" y2="524" class="pinleg"/>
-<text x="2764" y="518" class="pinnum" text-anchor="end">7</text>
-<text x="2722" y="529" class="pinname" text-anchor="end">GND</text>
-<rect x="3100" y="260" width="230" height="408" class="chip"/>
-<text x="3215.0" y="246" class="chiplbl" text-anchor="middle">U5 — 74LS86 XOR(mult)</text>
-<path d="M3201.0 260 a14 14 0 0 0 28 0" class="notch"/>
-<line x1="3060" y1="294" x2="3100" y2="294" class="pinleg"/>
-<text x="3066" y="288" class="pinnum" text-anchor="start">1</text>
-<text x="3108" y="299" class="pinname" text-anchor="start">X</text>
-<line x1="3060" y1="340" x2="3100" y2="340" class="pinleg"/>
-<text x="3066" y="334" class="pinnum" text-anchor="start">2</text>
-<text x="3108" y="345" class="pinname" text-anchor="start">Y</text>
-<line x1="3060" y1="386" x2="3100" y2="386" class="pinleg"/>
-<text x="3066" y="380" class="pinnum" text-anchor="start">4</text>
-<text x="3108" y="391" class="pinname" text-anchor="start">Z</text>
-<line x1="3060" y1="432" x2="3100" y2="432" class="pinleg"/>
-<text x="3066" y="426" class="pinnum" text-anchor="start">5</text>
-<text x="3108" y="437" class="pinname" text-anchor="start">C1</text>
-<line x1="3060" y1="478" x2="3100" y2="478" class="pinleg"/>
-<text x="3066" y="472" class="pinnum" text-anchor="start">9</text>
-<text x="3108" y="483" class="pinname" text-anchor="start">3A</text>
-<line x1="3060" y1="524" x2="3100" y2="524" class="pinleg"/>
-<text x="3066" y="518" class="pinnum" text-anchor="start">10</text>
-<text x="3108" y="529" class="pinname" text-anchor="start">3B</text>
-<line x1="3060" y1="570" x2="3100" y2="570" class="pinleg"/>
-<text x="3066" y="564" class="pinnum" text-anchor="start">12</text>
-<text x="3108" y="575" class="pinname" text-anchor="start">4A</text>
-<line x1="3060" y1="616" x2="3100" y2="616" class="pinleg"/>
-<text x="3066" y="610" class="pinnum" text-anchor="start">13</text>
-<text x="3108" y="621" class="pinname" text-anchor="start">4B</text>
-<line x1="3330" y1="294" x2="3370" y2="294" class="pinleg"/>
-<text x="3364" y="288" class="pinnum" text-anchor="end">3</text>
-<text x="3322" y="299" class="pinname" text-anchor="end">1Y=P1</text>
-<line x1="3330" y1="340" x2="3370" y2="340" class="pinleg"/>
-<text x="3364" y="334" class="pinnum" text-anchor="end">6</text>
-<text x="3322" y="345" class="pinname" text-anchor="end">2Y=P2</text>
-<line x1="3330" y1="386" x2="3370" y2="386" class="pinleg"/>
-<text x="3364" y="380" class="pinnum" text-anchor="end">8</text>
-<text x="3322" y="391" class="pinname" text-anchor="end">3Y</text>
-<line x1="3330" y1="432" x2="3370" y2="432" class="pinleg"/>
-<text x="3364" y="426" class="pinnum" text-anchor="end">11</text>
-<text x="3322" y="437" class="pinname" text-anchor="end">4Y</text>
-<line x1="3330" y1="478" x2="3370" y2="478" class="pinleg"/>
-<text x="3364" y="472" class="pinnum" text-anchor="end">14</text>
-<text x="3322" y="483" class="pinname" text-anchor="end">VCC</text>
-<line x1="3330" y1="524" x2="3370" y2="524" class="pinleg"/>
-<text x="3364" y="518" class="pinnum" text-anchor="end">7</text>
-<text x="3322" y="529" class="pinname" text-anchor="end">GND</text>
-<rect x="3100" y="560" width="230" height="408" class="chip"/>
-<text x="3215.0" y="546" class="chiplbl" text-anchor="middle">U7 — 74LS08 AND(mult2)</text>
-<path d="M3201.0 560 a14 14 0 0 0 28 0" class="notch"/>
-<line x1="3060" y1="594" x2="3100" y2="594" class="pinleg"/>
-<text x="3066" y="588" class="pinnum" text-anchor="start">1</text>
-<text x="3108" y="599" class="pinname" text-anchor="start">X</text>
-<line x1="3060" y1="640" x2="3100" y2="640" class="pinleg"/>
-<text x="3066" y="634" class="pinnum" text-anchor="start">2</text>
-<text x="3108" y="645" class="pinname" text-anchor="start">Y</text>
-<line x1="3060" y1="686" x2="3100" y2="686" class="pinleg"/>
-<text x="3066" y="680" class="pinnum" text-anchor="start">4</text>
-<text x="3108" y="691" class="pinname" text-anchor="start">Z</text>
-<line x1="3060" y1="732" x2="3100" y2="732" class="pinleg"/>
-<text x="3066" y="726" class="pinnum" text-anchor="start">5</text>
-<text x="3108" y="737" class="pinname" text-anchor="start">C1</text>
-<line x1="3060" y1="778" x2="3100" y2="778" class="pinleg"/>
-<text x="3066" y="772" class="pinnum" text-anchor="start">9</text>
-<text x="3108" y="783" class="pinname" text-anchor="start">3A</text>
-<line x1="3060" y1="824" x2="3100" y2="824" class="pinleg"/>
-<text x="3066" y="818" class="pinnum" text-anchor="start">10</text>
-<text x="3108" y="829" class="pinname" text-anchor="start">3B</text>
-<line x1="3060" y1="870" x2="3100" y2="870" class="pinleg"/>
-<text x="3066" y="864" class="pinnum" text-anchor="start">12</text>
-<text x="3108" y="875" class="pinname" text-anchor="start">4A</text>
-<line x1="3060" y1="916" x2="3100" y2="916" class="pinleg"/>
-<text x="3066" y="910" class="pinnum" text-anchor="start">13</text>
-<text x="3108" y="921" class="pinname" text-anchor="start">4B</text>
-<line x1="3330" y1="594" x2="3370" y2="594" class="pinleg"/>
-<text x="3364" y="588" class="pinnum" text-anchor="end">3</text>
-<text x="3322" y="599" class="pinname" text-anchor="end">1Y=C1</text>
-<line x1="3330" y1="640" x2="3370" y2="640" class="pinleg"/>
-<text x="3364" y="634" class="pinnum" text-anchor="end">6</text>
-<text x="3322" y="645" class="pinname" text-anchor="end">2Y=P3</text>
-<line x1="3330" y1="686" x2="3370" y2="686" class="pinleg"/>
-<text x="3364" y="680" class="pinnum" text-anchor="end">8</text>
-<text x="3322" y="691" class="pinname" text-anchor="end">3Y</text>
-<line x1="3330" y1="732" x2="3370" y2="732" class="pinleg"/>
-<text x="3364" y="726" class="pinnum" text-anchor="end">11</text>
-<text x="3322" y="737" class="pinname" text-anchor="end">4Y</text>
-<line x1="3330" y1="778" x2="3370" y2="778" class="pinleg"/>
-<text x="3364" y="772" class="pinnum" text-anchor="end">14</text>
-<text x="3322" y="783" class="pinname" text-anchor="end">VCC</text>
-<line x1="3330" y1="824" x2="3370" y2="824" class="pinleg"/>
-<text x="3364" y="818" class="pinnum" text-anchor="end">7</text>
-<text x="3322" y="829" class="pinname" text-anchor="end">GND</text>
-<rect x="2500" y="1700" width="230" height="408" class="chip"/>
-<text x="2615.0" y="1686" class="chiplbl" text-anchor="middle">U11 — 74LS11 AND3(div)</text>
-<path d="M2601.0 1700 a14 14 0 0 0 28 0" class="notch"/>
-<line x1="2460" y1="1734" x2="2500" y2="1734" class="pinleg"/>
-<text x="2466" y="1728" class="pinnum" text-anchor="start">1</text>
-<text x="2508" y="1739" class="pinname" text-anchor="start">A1</text>
-<line x1="2460" y1="1780" x2="2500" y2="1780" class="pinleg"/>
-<text x="2466" y="1774" class="pinnum" text-anchor="start">2</text>
-<text x="2508" y="1785" class="pinname" text-anchor="start">N1</text>
-<line x1="2460" y1="1826" x2="2500" y2="1826" class="pinleg"/>
-<text x="2466" y="1820" class="pinnum" text-anchor="start">13</text>
-<text x="2508" y="1831" class="pinname" text-anchor="start">B0</text>
-<line x1="2460" y1="1872" x2="2500" y2="1872" class="pinleg"/>
-<text x="2466" y="1866" class="pinnum" text-anchor="start">3</text>
-<text x="2508" y="1877" class="pinname" text-anchor="start">A0</text>
-<line x1="2460" y1="1918" x2="2500" y2="1918" class="pinleg"/>
-<text x="2466" y="1912" class="pinnum" text-anchor="start">4</text>
-<text x="2508" y="1923" class="pinname" text-anchor="start">B0</text>
-<line x1="2460" y1="1964" x2="2500" y2="1964" class="pinleg"/>
-<text x="2466" y="1958" class="pinnum" text-anchor="start">5</text>
-<text x="2508" y="1969" class="pinname" text-anchor="start">T1</text>
-<line x1="2730" y1="1734" x2="2770" y2="1734" class="pinleg"/>
-<text x="2764" y="1728" class="pinnum" text-anchor="end">12</text>
-<text x="2722" y="1739" class="pinname" text-anchor="end">1Y=Q1</text>
-<line x1="2730" y1="1780" x2="2770" y2="1780" class="pinleg"/>
-<text x="2764" y="1774" class="pinnum" text-anchor="end">6</text>
-<text x="2722" y="1785" class="pinname" text-anchor="end">2Y=T2</text>
-<line x1="2730" y1="1826" x2="2770" y2="1826" class="pinleg"/>
-<text x="2764" y="1820" class="pinnum" text-anchor="end">8</text>
-<text x="2722" y="1831" class="pinname" text-anchor="end">3Y</text>
-<line x1="2730" y1="1872" x2="2770" y2="1872" class="pinleg"/>
-<text x="2764" y="1866" class="pinnum" text-anchor="end">9</text>
-<text x="2722" y="1877" class="pinname" text-anchor="end">3A</text>
-<line x1="2730" y1="1918" x2="2770" y2="1918" class="pinleg"/>
-<text x="2764" y="1912" class="pinnum" text-anchor="end">10</text>
-<text x="2722" y="1923" class="pinname" text-anchor="end">3B</text>
-<line x1="2730" y1="1964" x2="2770" y2="1964" class="pinleg"/>
-<text x="2764" y="1958" class="pinnum" text-anchor="end">11</text>
-<text x="2722" y="1969" class="pinname" text-anchor="end">3C</text>
-<line x1="2730" y1="2010" x2="2770" y2="2010" class="pinleg"/>
-<text x="2764" y="2004" class="pinnum" text-anchor="end">14</text>
-<text x="2722" y="2015" class="pinname" text-anchor="end">VCC</text>
-<line x1="2730" y1="2056" x2="2770" y2="2056" class="pinleg"/>
-<text x="2764" y="2050" class="pinnum" text-anchor="end">7</text>
-<text x="2722" y="2061" class="pinname" text-anchor="end">GND</text>
-<rect x="2500" y="2150" width="230" height="408" class="chip"/>
-<text x="2615.0" y="2136" class="chiplbl" text-anchor="middle">U12 — 74LS11 AND3(div2)</text>
-<path d="M2601.0 2150 a14 14 0 0 0 28 0" class="notch"/>
-<line x1="2460" y1="2184" x2="2500" y2="2184" class="pinleg"/>
-<text x="2466" y="2178" class="pinnum" text-anchor="start">1</text>
-<text x="2508" y="2189" class="pinname" text-anchor="start">A1</text>
-<line x1="2460" y1="2230" x2="2500" y2="2230" class="pinleg"/>
-<text x="2466" y="2224" class="pinnum" text-anchor="start">2</text>
-<text x="2508" y="2235" class="pinname" text-anchor="start">B1</text>
-<line x1="2460" y1="2276" x2="2500" y2="2276" class="pinleg"/>
-<text x="2466" y="2270" class="pinnum" text-anchor="start">13</text>
-<text x="2508" y="2281" class="pinname" text-anchor="start">N0</text>
-<line x1="2460" y1="2322" x2="2500" y2="2322" class="pinleg"/>
-<text x="2466" y="2316" class="pinnum" text-anchor="start">3</text>
-<text x="2508" y="2327" class="pinname" text-anchor="start">S1</text>
-<line x1="2460" y1="2368" x2="2500" y2="2368" class="pinleg"/>
-<text x="2466" y="2362" class="pinnum" text-anchor="start">4</text>
-<text x="2508" y="2373" class="pinname" text-anchor="start">S0</text>
-<line x1="2460" y1="2414" x2="2500" y2="2414" class="pinleg"/>
-<text x="2466" y="2408" class="pinnum" text-anchor="start">5</text>
-<text x="2508" y="2419" class="pinname" text-anchor="start">BZERO</text>
-<line x1="2730" y1="2184" x2="2770" y2="2184" class="pinleg"/>
-<text x="2764" y="2178" class="pinnum" text-anchor="end">12</text>
-<text x="2722" y="2189" class="pinname" text-anchor="end">1Y=T3</text>
-<line x1="2730" y1="2230" x2="2770" y2="2230" class="pinleg"/>
-<text x="2764" y="2224" class="pinnum" text-anchor="end">6</text>
-<text x="2722" y="2235" class="pinname" text-anchor="end">2Y=ERROR</text>
-<line x1="2730" y1="2276" x2="2770" y2="2276" class="pinleg"/>
-<text x="2764" y="2270" class="pinnum" text-anchor="end">8</text>
-<text x="2722" y="2281" class="pinname" text-anchor="end">3Y</text>
-<line x1="2730" y1="2322" x2="2770" y2="2322" class="pinleg"/>
-<text x="2764" y="2316" class="pinnum" text-anchor="end">9</text>
-<text x="2722" y="2327" class="pinname" text-anchor="end">3A</text>
-<line x1="2730" y1="2368" x2="2770" y2="2368" class="pinleg"/>
-<text x="2764" y="2362" class="pinnum" text-anchor="end">10</text>
-<text x="2722" y="2373" class="pinname" text-anchor="end">3B</text>
-<line x1="2730" y1="2414" x2="2770" y2="2414" class="pinleg"/>
-<text x="2764" y="2408" class="pinnum" text-anchor="end">11</text>
-<text x="2722" y="2419" class="pinname" text-anchor="end">3C</text>
-<line x1="2730" y1="2460" x2="2770" y2="2460" class="pinleg"/>
-<text x="2764" y="2454" class="pinnum" text-anchor="end">14</text>
-<text x="2722" y="2465" class="pinname" text-anchor="end">VCC</text>
-<line x1="2730" y1="2506" x2="2770" y2="2506" class="pinleg"/>
-<text x="2764" y="2500" class="pinnum" text-anchor="end">7</text>
-<text x="2722" y="2511" class="pinname" text-anchor="end">GND</text>
-<rect x="3100" y="1700" width="230" height="408" class="chip"/>
-<text x="3215.0" y="1686" class="chiplbl" text-anchor="middle">U10 — 74LS32 OR(div)</text>
-<path d="M3201.0 1700 a14 14 0 0 0 28 0" class="notch"/>
-<line x1="3060" y1="1734" x2="3100" y2="1734" class="pinleg"/>
-<text x="3066" y="1728" class="pinnum" text-anchor="start">1</text>
-<text x="3108" y="1739" class="pinname" text-anchor="start">N1</text>
-<line x1="3060" y1="1780" x2="3100" y2="1780" class="pinleg"/>
-<text x="3066" y="1774" class="pinnum" text-anchor="start">2</text>
-<text x="3108" y="1785" class="pinname" text-anchor="start">A1</text>
-<line x1="3060" y1="1826" x2="3100" y2="1826" class="pinleg"/>
-<text x="3066" y="1820" class="pinnum" text-anchor="start">4</text>
-<text x="3108" y="1831" class="pinname" text-anchor="start">T2</text>
-<line x1="3060" y1="1872" x2="3100" y2="1872" class="pinleg"/>
-<text x="3066" y="1866" class="pinnum" text-anchor="start">5</text>
-<text x="3108" y="1877" class="pinname" text-anchor="start">T3</text>
-<line x1="3060" y1="1918" x2="3100" y2="1918" class="pinleg"/>
-<text x="3066" y="1912" class="pinnum" text-anchor="start">9</text>
-<text x="3108" y="1923" class="pinname" text-anchor="start">3A</text>
-<line x1="3060" y1="1964" x2="3100" y2="1964" class="pinleg"/>
-<text x="3066" y="1958" class="pinnum" text-anchor="start">10</text>
-<text x="3108" y="1969" class="pinname" text-anchor="start">3B</text>
-<line x1="3060" y1="2010" x2="3100" y2="2010" class="pinleg"/>
-<text x="3066" y="2004" class="pinnum" text-anchor="start">12</text>
-<text x="3108" y="2015" class="pinname" text-anchor="start">4A</text>
-<line x1="3060" y1="2056" x2="3100" y2="2056" class="pinleg"/>
-<text x="3066" y="2050" class="pinnum" text-anchor="start">13</text>
-<text x="3108" y="2061" class="pinname" text-anchor="start">4B</text>
-<line x1="3330" y1="1734" x2="3370" y2="1734" class="pinleg"/>
-<text x="3364" y="1728" class="pinnum" text-anchor="end">3</text>
-<text x="3322" y="1739" class="pinname" text-anchor="end">1Y=T1</text>
-<line x1="3330" y1="1780" x2="3370" y2="1780" class="pinleg"/>
-<text x="3364" y="1774" class="pinnum" text-anchor="end">6</text>
-<text x="3322" y="1785" class="pinname" text-anchor="end">2Y=Q0</text>
-<line x1="3330" y1="1826" x2="3370" y2="1826" class="pinleg"/>
-<text x="3364" y="1820" class="pinnum" text-anchor="end">8</text>
-<text x="3322" y="1831" class="pinname" text-anchor="end">3Y</text>
-<line x1="3330" y1="1872" x2="3370" y2="1872" class="pinleg"/>
-<text x="3364" y="1866" class="pinnum" text-anchor="end">11</text>
-<text x="3322" y="1877" class="pinname" text-anchor="end">4Y</text>
-<line x1="3330" y1="1918" x2="3370" y2="1918" class="pinleg"/>
-<text x="3364" y="1912" class="pinnum" text-anchor="end">14</text>
-<text x="3322" y="1923" class="pinname" text-anchor="end">VCC</text>
-<line x1="3330" y1="1964" x2="3370" y2="1964" class="pinleg"/>
-<text x="3364" y="1958" class="pinnum" text-anchor="end">7</text>
-<text x="3322" y="1969" class="pinname" text-anchor="end">GND</text>
-<rect x="3100" y="2050" width="230" height="408" class="chip"/>
-<text x="3215.0" y="2036" class="chiplbl" text-anchor="middle">U8 — 74LS08 AND(bzero)</text>
-<path d="M3201.0 2050 a14 14 0 0 0 28 0" class="notch"/>
-<line x1="3060" y1="2084" x2="3100" y2="2084" class="pinleg"/>
-<text x="3066" y="2078" class="pinnum" text-anchor="start">1</text>
-<text x="3108" y="2089" class="pinname" text-anchor="start">N1</text>
-<line x1="3060" y1="2130" x2="3100" y2="2130" class="pinleg"/>
-<text x="3066" y="2124" class="pinnum" text-anchor="start">2</text>
-<text x="3108" y="2135" class="pinname" text-anchor="start">N0</text>
-<line x1="3060" y1="2176" x2="3100" y2="2176" class="pinleg"/>
-<text x="3066" y="2170" class="pinnum" text-anchor="start">4</text>
-<text x="3108" y="2181" class="pinname" text-anchor="start">2A</text>
-<line x1="3060" y1="2222" x2="3100" y2="2222" class="pinleg"/>
-<text x="3066" y="2216" class="pinnum" text-anchor="start">5</text>
-<text x="3108" y="2227" class="pinname" text-anchor="start">2B</text>
-<line x1="3060" y1="2268" x2="3100" y2="2268" class="pinleg"/>
-<text x="3066" y="2262" class="pinnum" text-anchor="start">9</text>
-<text x="3108" y="2273" class="pinname" text-anchor="start">3A</text>
-<line x1="3060" y1="2314" x2="3100" y2="2314" class="pinleg"/>
-<text x="3066" y="2308" class="pinnum" text-anchor="start">10</text>
-<text x="3108" y="2319" class="pinname" text-anchor="start">3B</text>
-<line x1="3060" y1="2360" x2="3100" y2="2360" class="pinleg"/>
-<text x="3066" y="2354" class="pinnum" text-anchor="start">12</text>
-<text x="3108" y="2365" class="pinname" text-anchor="start">4A</text>
-<line x1="3060" y1="2406" x2="3100" y2="2406" class="pinleg"/>
-<text x="3066" y="2400" class="pinnum" text-anchor="start">13</text>
-<text x="3108" y="2411" class="pinname" text-anchor="start">4B</text>
-<line x1="3330" y1="2084" x2="3370" y2="2084" class="pinleg"/>
-<text x="3364" y="2078" class="pinnum" text-anchor="end">3</text>
-<text x="3322" y="2089" class="pinname" text-anchor="end">1Y=BZERO</text>
-<line x1="3330" y1="2130" x2="3370" y2="2130" class="pinleg"/>
-<text x="3364" y="2124" class="pinnum" text-anchor="end">6</text>
-<text x="3322" y="2135" class="pinname" text-anchor="end">2Y</text>
-<line x1="3330" y1="2176" x2="3370" y2="2176" class="pinleg"/>
-<text x="3364" y="2170" class="pinnum" text-anchor="end">8</text>
-<text x="3322" y="2181" class="pinname" text-anchor="end">3Y</text>
-<line x1="3330" y1="2222" x2="3370" y2="2222" class="pinleg"/>
-<text x="3364" y="2216" class="pinnum" text-anchor="end">11</text>
-<text x="3322" y="2227" class="pinname" text-anchor="end">4Y</text>
-<line x1="3330" y1="2268" x2="3370" y2="2268" class="pinleg"/>
-<text x="3364" y="2262" class="pinnum" text-anchor="end">14</text>
-<text x="3322" y="2273" class="pinname" text-anchor="end">VCC</text>
-<line x1="3330" y1="2314" x2="3370" y2="2314" class="pinleg"/>
-<text x="3364" y="2308" class="pinnum" text-anchor="end">7</text>
-<text x="3322" y="2319" class="pinname" text-anchor="end">GND</text>
-<rect x="3700" y="500" width="230" height="408" class="chip"/>
-<text x="3815.0" y="486" class="chiplbl" text-anchor="middle">U13 — 74LS157 SUMA/RESTA</text>
-<path d="M3801.0 500 a14 14 0 0 0 28 0" class="notch"/>
-<line x1="3660" y1="534" x2="3700" y2="534" class="pinleg"/>
-<text x="3666" y="528" class="pinnum" text-anchor="start">1</text>
-<text x="3708" y="539" class="pinname" text-anchor="start">S=S0</text>
-<line x1="3660" y1="580" x2="3700" y2="580" class="pinleg"/>
-<text x="3666" y="574" class="pinnum" text-anchor="start">2</text>
-<text x="3708" y="585" class="pinname" text-anchor="start">1A=SUM0</text>
-<line x1="3660" y1="626" x2="3700" y2="626" class="pinleg"/>
-<text x="3666" y="620" class="pinnum" text-anchor="start">3</text>
-<text x="3708" y="631" class="pinname" text-anchor="start">1B=MAG0</text>
-<line x1="3660" y1="672" x2="3700" y2="672" class="pinleg"/>
-<text x="3666" y="666" class="pinnum" text-anchor="start">4</text>
-<text x="3708" y="677" class="pinname" text-anchor="start">1Y=SR0</text>
-<line x1="3660" y1="718" x2="3700" y2="718" class="pinleg"/>
-<text x="3666" y="712" class="pinnum" text-anchor="start">5</text>
-<text x="3708" y="723" class="pinname" text-anchor="start">2A=SUM1</text>
-<line x1="3660" y1="764" x2="3700" y2="764" class="pinleg"/>
-<text x="3666" y="758" class="pinnum" text-anchor="start">6</text>
-<text x="3708" y="769" class="pinname" text-anchor="start">2B=MAG1</text>
-<line x1="3660" y1="810" x2="3700" y2="810" class="pinleg"/>
-<text x="3666" y="804" class="pinnum" text-anchor="start">7</text>
-<text x="3708" y="815" class="pinname" text-anchor="start">2Y=SR1</text>
-<line x1="3660" y1="856" x2="3700" y2="856" class="pinleg"/>
-<text x="3666" y="850" class="pinnum" text-anchor="start">8</text>
-<text x="3708" y="861" class="pinname" text-anchor="start">GND</text>
-<line x1="3930" y1="534" x2="3970" y2="534" class="pinleg"/>
-<text x="3964" y="528" class="pinnum" text-anchor="end">16</text>
-<text x="3922" y="539" class="pinname" text-anchor="end">VCC</text>
-<line x1="3930" y1="580" x2="3970" y2="580" class="pinleg"/>
-<text x="3964" y="574" class="pinnum" text-anchor="end">15</text>
-<text x="3922" y="585" class="pinname" text-anchor="end">/G=GND</text>
-<line x1="3930" y1="626" x2="3970" y2="626" class="pinleg"/>
-<text x="3964" y="620" class="pinnum" text-anchor="end">14</text>
-<text x="3922" y="631" class="pinname" text-anchor="end">4A=0</text>
-<line x1="3930" y1="672" x2="3970" y2="672" class="pinleg"/>
-<text x="3964" y="666" class="pinnum" text-anchor="end">13</text>
-<text x="3922" y="677" class="pinname" text-anchor="end">4B=MAG3</text>
-<line x1="3930" y1="718" x2="3970" y2="718" class="pinleg"/>
-<text x="3964" y="712" class="pinnum" text-anchor="end">12</text>
-<text x="3922" y="723" class="pinname" text-anchor="end">4Y=SR3</text>
-<line x1="3930" y1="764" x2="3970" y2="764" class="pinleg"/>
-<text x="3964" y="758" class="pinnum" text-anchor="end">11</text>
-<text x="3922" y="769" class="pinname" text-anchor="end">3A=SUM2</text>
-<line x1="3930" y1="810" x2="3970" y2="810" class="pinleg"/>
-<text x="3964" y="804" class="pinnum" text-anchor="end">10</text>
-<text x="3922" y="815" class="pinname" text-anchor="end">3B=MAG2</text>
-<line x1="3930" y1="856" x2="3970" y2="856" class="pinleg"/>
-<text x="3964" y="850" class="pinnum" text-anchor="end">9</text>
-<text x="3922" y="861" class="pinname" text-anchor="end">3Y=SR2</text>
-<rect x="3700" y="1300" width="230" height="408" class="chip"/>
-<text x="3815.0" y="1286" class="chiplbl" text-anchor="middle">U14 — 74LS157 MULT/DIV</text>
-<path d="M3801.0 1300 a14 14 0 0 0 28 0" class="notch"/>
-<line x1="3660" y1="1334" x2="3700" y2="1334" class="pinleg"/>
-<text x="3666" y="1328" class="pinnum" text-anchor="start">1</text>
-<text x="3708" y="1339" class="pinname" text-anchor="start">S=S0</text>
-<line x1="3660" y1="1380" x2="3700" y2="1380" class="pinleg"/>
-<text x="3666" y="1374" class="pinnum" text-anchor="start">2</text>
-<text x="3708" y="1385" class="pinname" text-anchor="start">1A=MUL0</text>
-<line x1="3660" y1="1426" x2="3700" y2="1426" class="pinleg"/>
-<text x="3666" y="1420" class="pinnum" text-anchor="start">3</text>
-<text x="3708" y="1431" class="pinname" text-anchor="start">1B=Q0</text>
-<line x1="3660" y1="1472" x2="3700" y2="1472" class="pinleg"/>
-<text x="3666" y="1466" class="pinnum" text-anchor="start">4</text>
-<text x="3708" y="1477" class="pinname" text-anchor="start">1Y=MD0</text>
-<line x1="3660" y1="1518" x2="3700" y2="1518" class="pinleg"/>
-<text x="3666" y="1512" class="pinnum" text-anchor="start">5</text>
-<text x="3708" y="1523" class="pinname" text-anchor="start">2A=MUL1</text>
-<line x1="3660" y1="1564" x2="3700" y2="1564" class="pinleg"/>
-<text x="3666" y="1558" class="pinnum" text-anchor="start">6</text>
-<text x="3708" y="1569" class="pinname" text-anchor="start">2B=Q1</text>
-<line x1="3660" y1="1610" x2="3700" y2="1610" class="pinleg"/>
-<text x="3666" y="1604" class="pinnum" text-anchor="start">7</text>
-<text x="3708" y="1615" class="pinname" text-anchor="start">2Y=MD1</text>
-<line x1="3660" y1="1656" x2="3700" y2="1656" class="pinleg"/>
-<text x="3666" y="1650" class="pinnum" text-anchor="start">8</text>
-<text x="3708" y="1661" class="pinname" text-anchor="start">GND</text>
-<line x1="3930" y1="1334" x2="3970" y2="1334" class="pinleg"/>
-<text x="3964" y="1328" class="pinnum" text-anchor="end">16</text>
-<text x="3922" y="1339" class="pinname" text-anchor="end">VCC</text>
-<line x1="3930" y1="1380" x2="3970" y2="1380" class="pinleg"/>
-<text x="3964" y="1374" class="pinnum" text-anchor="end">15</text>
-<text x="3922" y="1385" class="pinname" text-anchor="end">/G=GND</text>
-<line x1="3930" y1="1426" x2="3970" y2="1426" class="pinleg"/>
-<text x="3964" y="1420" class="pinnum" text-anchor="end">14</text>
-<text x="3922" y="1431" class="pinname" text-anchor="end">4A=MUL3</text>
-<line x1="3930" y1="1472" x2="3970" y2="1472" class="pinleg"/>
-<text x="3964" y="1466" class="pinnum" text-anchor="end">13</text>
-<text x="3922" y="1477" class="pinname" text-anchor="end">4B=0</text>
-<line x1="3930" y1="1518" x2="3970" y2="1518" class="pinleg"/>
-<text x="3964" y="1512" class="pinnum" text-anchor="end">12</text>
-<text x="3922" y="1523" class="pinname" text-anchor="end">4Y=MD3</text>
-<line x1="3930" y1="1564" x2="3970" y2="1564" class="pinleg"/>
-<text x="3964" y="1558" class="pinnum" text-anchor="end">11</text>
-<text x="3922" y="1569" class="pinname" text-anchor="end">3A=MUL2</text>
-<line x1="3930" y1="1610" x2="3970" y2="1610" class="pinleg"/>
-<text x="3964" y="1604" class="pinnum" text-anchor="end">10</text>
-<text x="3922" y="1615" class="pinname" text-anchor="end">3B=0</text>
-<line x1="3930" y1="1656" x2="3970" y2="1656" class="pinleg"/>
-<text x="3964" y="1650" class="pinnum" text-anchor="end">9</text>
-<text x="3922" y="1661" class="pinname" text-anchor="end">3Y=MD2</text>
-<rect x="4300" y="900" width="230" height="408" class="chip"/>
-<text x="4415.0" y="886" class="chiplbl" text-anchor="middle">U15 — 74LS157 FINAL</text>
-<path d="M4401.0 900 a14 14 0 0 0 28 0" class="notch"/>
-<line x1="4260" y1="934" x2="4300" y2="934" class="pinleg"/>
-<text x="4266" y="928" class="pinnum" text-anchor="start">1</text>
-<text x="4308" y="939" class="pinname" text-anchor="start">S=S1</text>
-<line x1="4260" y1="980" x2="4300" y2="980" class="pinleg"/>
-<text x="4266" y="974" class="pinnum" text-anchor="start">2</text>
-<text x="4308" y="985" class="pinname" text-anchor="start">1A=SR0</text>
-<line x1="4260" y1="1026" x2="4300" y2="1026" class="pinleg"/>
-<text x="4266" y="1020" class="pinnum" text-anchor="start">3</text>
-<text x="4308" y="1031" class="pinname" text-anchor="start">1B=MD0</text>
-<line x1="4260" y1="1072" x2="4300" y2="1072" class="pinleg"/>
-<text x="4266" y="1066" class="pinnum" text-anchor="start">4</text>
-<text x="4308" y="1077" class="pinname" text-anchor="start">1Y=R0</text>
-<line x1="4260" y1="1118" x2="4300" y2="1118" class="pinleg"/>
-<text x="4266" y="1112" class="pinnum" text-anchor="start">5</text>
-<text x="4308" y="1123" class="pinname" text-anchor="start">2A=SR1</text>
-<line x1="4260" y1="1164" x2="4300" y2="1164" class="pinleg"/>
-<text x="4266" y="1158" class="pinnum" text-anchor="start">6</text>
-<text x="4308" y="1169" class="pinname" text-anchor="start">2B=MD1</text>
-<line x1="4260" y1="1210" x2="4300" y2="1210" class="pinleg"/>
-<text x="4266" y="1204" class="pinnum" text-anchor="start">7</text>
-<text x="4308" y="1215" class="pinname" text-anchor="start">2Y=R1</text>
-<line x1="4260" y1="1256" x2="4300" y2="1256" class="pinleg"/>
-<text x="4266" y="1250" class="pinnum" text-anchor="start">8</text>
-<text x="4308" y="1261" class="pinname" text-anchor="start">GND</text>
-<line x1="4530" y1="934" x2="4570" y2="934" class="pinleg"/>
-<text x="4564" y="928" class="pinnum" text-anchor="end">16</text>
-<text x="4522" y="939" class="pinname" text-anchor="end">VCC</text>
-<line x1="4530" y1="980" x2="4570" y2="980" class="pinleg"/>
-<text x="4564" y="974" class="pinnum" text-anchor="end">15</text>
-<text x="4522" y="985" class="pinname" text-anchor="end">/G=GND</text>
-<line x1="4530" y1="1026" x2="4570" y2="1026" class="pinleg"/>
-<text x="4564" y="1020" class="pinnum" text-anchor="end">14</text>
-<text x="4522" y="1031" class="pinname" text-anchor="end">4A=SR3</text>
-<line x1="4530" y1="1072" x2="4570" y2="1072" class="pinleg"/>
-<text x="4564" y="1066" class="pinnum" text-anchor="end">13</text>
-<text x="4522" y="1077" class="pinname" text-anchor="end">4B=MD3</text>
-<line x1="4530" y1="1118" x2="4570" y2="1118" class="pinleg"/>
-<text x="4564" y="1112" class="pinnum" text-anchor="end">12</text>
-<text x="4522" y="1123" class="pinname" text-anchor="end">4Y=R3</text>
-<line x1="4530" y1="1164" x2="4570" y2="1164" class="pinleg"/>
-<text x="4564" y="1158" class="pinnum" text-anchor="end">11</text>
-<text x="4522" y="1169" class="pinname" text-anchor="end">3A=SR2</text>
-<line x1="4530" y1="1210" x2="4570" y2="1210" class="pinleg"/>
-<text x="4564" y="1204" class="pinnum" text-anchor="end">10</text>
-<text x="4522" y="1215" class="pinname" text-anchor="end">3B=MD2</text>
-<line x1="4530" y1="1256" x2="4570" y2="1256" class="pinleg"/>
-<text x="4564" y="1250" class="pinnum" text-anchor="end">9</text>
-<text x="4522" y="1261" class="pinname" text-anchor="end">3Y=R2</text>
-<rect x="4300" y="1700" width="230" height="408" class="chip"/>
-<text x="4415.0" y="1686" class="chiplbl" text-anchor="middle">U16 — 74LS47 DISPLAY</text>
-<path d="M4401.0 1700 a14 14 0 0 0 28 0" class="notch"/>
-<line x1="4260" y1="1734" x2="4300" y2="1734" class="pinleg"/>
-<text x="4266" y="1728" class="pinnum" text-anchor="start">1</text>
-<text x="4308" y="1739" class="pinname" text-anchor="start">B=R1</text>
-<line x1="4260" y1="1780" x2="4300" y2="1780" class="pinleg"/>
-<text x="4266" y="1774" class="pinnum" text-anchor="start">2</text>
-<text x="4308" y="1785" class="pinname" text-anchor="start">C=R2</text>
-<line x1="4260" y1="1826" x2="4300" y2="1826" class="pinleg"/>
-<text x="4266" y="1820" class="pinnum" text-anchor="start">3</text>
-<text x="4308" y="1831" class="pinname" text-anchor="start">LT=+5</text>
-<line x1="4260" y1="1872" x2="4300" y2="1872" class="pinleg"/>
-<text x="4266" y="1866" class="pinnum" text-anchor="start">4</text>
-<text x="4308" y="1877" class="pinname" text-anchor="start">BI=ERR_N</text>
-<line x1="4260" y1="1918" x2="4300" y2="1918" class="pinleg"/>
-<text x="4266" y="1912" class="pinnum" text-anchor="start">5</text>
-<text x="4308" y="1923" class="pinname" text-anchor="start">RBI=+5</text>
-<line x1="4260" y1="1964" x2="4300" y2="1964" class="pinleg"/>
-<text x="4266" y="1958" class="pinnum" text-anchor="start">6</text>
-<text x="4308" y="1969" class="pinname" text-anchor="start">D=R3</text>
-<line x1="4260" y1="2010" x2="4300" y2="2010" class="pinleg"/>
-<text x="4266" y="2004" class="pinnum" text-anchor="start">7</text>
-<text x="4308" y="2015" class="pinname" text-anchor="start">A=R0</text>
-<line x1="4260" y1="2056" x2="4300" y2="2056" class="pinleg"/>
-<text x="4266" y="2050" class="pinnum" text-anchor="start">8</text>
-<text x="4308" y="2061" class="pinname" text-anchor="start">GND</text>
-<line x1="4530" y1="1734" x2="4570" y2="1734" class="pinleg"/>
-<text x="4564" y="1728" class="pinnum" text-anchor="end">16</text>
-<text x="4522" y="1739" class="pinname" text-anchor="end">VCC</text>
-<line x1="4530" y1="1780" x2="4570" y2="1780" class="pinleg"/>
-<text x="4564" y="1774" class="pinnum" text-anchor="end">15</text>
-<text x="4522" y="1785" class="pinname" text-anchor="end">a</text>
-<line x1="4530" y1="1826" x2="4570" y2="1826" class="pinleg"/>
-<text x="4564" y="1820" class="pinnum" text-anchor="end">14</text>
-<text x="4522" y="1831" class="pinname" text-anchor="end">b</text>
-<line x1="4530" y1="1872" x2="4570" y2="1872" class="pinleg"/>
-<text x="4564" y="1866" class="pinnum" text-anchor="end">13</text>
-<text x="4522" y="1877" class="pinname" text-anchor="end">c</text>
-<line x1="4530" y1="1918" x2="4570" y2="1918" class="pinleg"/>
-<text x="4564" y="1912" class="pinnum" text-anchor="end">12</text>
-<text x="4522" y="1923" class="pinname" text-anchor="end">d</text>
-<line x1="4530" y1="1964" x2="4570" y2="1964" class="pinleg"/>
-<text x="4564" y="1958" class="pinnum" text-anchor="end">11</text>
-<text x="4522" y="1969" class="pinname" text-anchor="end">e</text>
-<line x1="4530" y1="2010" x2="4570" y2="2010" class="pinleg"/>
-<text x="4564" y="2004" class="pinnum" text-anchor="end">10</text>
-<text x="4522" y="2015" class="pinname" text-anchor="end">f</text>
-<line x1="4530" y1="2056" x2="4570" y2="2056" class="pinleg"/>
-<text x="4564" y="2050" class="pinnum" text-anchor="end">9</text>
-<text x="4522" y="2061" class="pinname" text-anchor="end">g</text>
-<rect x="220" y="284" width="60" height="32" class="chip"/>
-<text x="190" y="306" class="pinname" text-anchor="end">A0</text>
-<line x1="280" y1="300" x2="300" y2="300" class="w"/>
-<circle cx="300" cy="300" r="7" fill="#16a34a"/>
-<rect x="220" y="344" width="60" height="32" class="chip"/>
-<text x="190" y="366" class="pinname" text-anchor="end">A1</text>
-<line x1="280" y1="360" x2="300" y2="360" class="w"/>
-<circle cx="300" cy="360" r="7" fill="#16a34a"/>
-<rect x="220" y="404" width="60" height="32" class="chip"/>
-<text x="190" y="426" class="pinname" text-anchor="end">B0</text>
-<line x1="280" y1="420" x2="300" y2="420" class="w"/>
-<circle cx="300" cy="420" r="7" fill="#16a34a"/>
-<rect x="220" y="464" width="60" height="32" class="chip"/>
-<text x="190" y="486" class="pinname" text-anchor="end">B1</text>
-<line x1="280" y1="480" x2="300" y2="480" class="w"/>
-<circle cx="300" cy="480" r="7" fill="#16a34a"/>
-<rect x="220" y="544" width="60" height="32" class="chip"/>
-<text x="190" y="566" class="pinname" text-anchor="end">S0</text>
-<line x1="280" y1="560" x2="300" y2="560" class="w"/>
-<circle cx="300" cy="560" r="7" fill="#1d4ed8"/>
-<rect x="220" y="604" width="60" height="32" class="chip"/>
-<text x="190" y="626" class="pinname" text-anchor="end">S1</text>
-<line x1="280" y1="620" x2="300" y2="620" class="w"/>
-<circle cx="300" cy="620" r="7" fill="#1d4ed8"/>
-<text x="150" y="250" class="sub" text-anchor="start">SWITCHES (con +5V y 10k a GND)</text>
-<line x1="1465" y1="294" x2="1465" y2="1872" stroke="#16a34a" stroke-width="2.4"/>
-<line x1="300" y1="300" x2="1465" y2="300" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="300" cy="300" r="6" fill="#16a34a"/>
-<circle cx="1465" cy="300" r="5" fill="#16a34a"/>
-<line x1="1170" y1="616" x2="1465" y2="616" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="1170" cy="616" r="6" fill="#16a34a"/>
-<circle cx="1465" cy="616" r="5" fill="#16a34a"/>
-<line x1="1170" y1="1256" x2="1465" y2="1256" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="1170" cy="1256" r="6" fill="#16a34a"/>
-<circle cx="1465" cy="1256" r="5" fill="#16a34a"/>
-<line x1="2460" y1="294" x2="1465" y2="294" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="2460" cy="294" r="6" fill="#16a34a"/>
-<circle cx="1465" cy="294" r="5" fill="#16a34a"/>
-<line x1="2460" y1="478" x2="1465" y2="478" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="2460" cy="478" r="6" fill="#16a34a"/>
-<circle cx="1465" cy="478" r="5" fill="#16a34a"/>
-<line x1="2460" y1="1872" x2="1465" y2="1872" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="2460" cy="1872" r="6" fill="#16a34a"/>
-<circle cx="1465" cy="1872" r="5" fill="#16a34a"/>
-<text x="1471" y="286" class="pinnum" text-anchor="start">A0</text>
-<line x1="1472" y1="360" x2="1472" y2="2184" stroke="#0ea5e9" stroke-width="2.4"/>
-<line x1="300" y1="360" x2="1472" y2="360" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="300" cy="360" r="6" fill="#0ea5e9"/>
-<circle cx="1472" cy="360" r="5" fill="#0ea5e9"/>
-<line x1="1170" y1="478" x2="1472" y2="478" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="1170" cy="478" r="6" fill="#0ea5e9"/>
-<circle cx="1472" cy="478" r="5" fill="#0ea5e9"/>
-<line x1="1170" y1="1118" x2="1472" y2="1118" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="1170" cy="1118" r="6" fill="#0ea5e9"/>
-<circle cx="1472" cy="1118" r="5" fill="#0ea5e9"/>
-<line x1="2460" y1="386" x2="1472" y2="386" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="2460" cy="386" r="6" fill="#0ea5e9"/>
-<circle cx="1472" cy="386" r="5" fill="#0ea5e9"/>
-<line x1="2460" y1="570" x2="1472" y2="570" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="2460" cy="570" r="6" fill="#0ea5e9"/>
-<circle cx="1472" cy="570" r="5" fill="#0ea5e9"/>
-<line x1="2460" y1="1734" x2="1472" y2="1734" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="2460" cy="1734" r="6" fill="#0ea5e9"/>
-<circle cx="1472" cy="1734" r="5" fill="#0ea5e9"/>
-<line x1="2460" y1="2184" x2="1472" y2="2184" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="2460" cy="2184" r="6" fill="#0ea5e9"/>
-<circle cx="1472" cy="2184" r="5" fill="#0ea5e9"/>
-<line x1="3060" y1="1780" x2="1472" y2="1780" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="3060" cy="1780" r="6" fill="#0ea5e9"/>
-<circle cx="1472" cy="1780" r="5" fill="#0ea5e9"/>
-<text x="1478" y="352" class="pinnum" text-anchor="start">A1</text>
-<line x1="1479" y1="340" x2="1479" y2="1918" stroke="#9333ea" stroke-width="2.4"/>
-<line x1="300" y1="420" x2="1479" y2="420" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="300" cy="420" r="6" fill="#9333ea"/>
-<circle cx="1479" cy="420" r="5" fill="#9333ea"/>
-<line x1="310" y1="1684" x2="1479" y2="1684" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="310" cy="1684" r="6" fill="#9333ea"/>
-<circle cx="1479" cy="1684" r="5" fill="#9333ea"/>
-<line x1="860" y1="570" x2="1479" y2="570" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="860" cy="570" r="6" fill="#9333ea"/>
-<circle cx="1479" cy="570" r="5" fill="#9333ea"/>
-<line x1="2460" y1="340" x2="1479" y2="340" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="2460" cy="340" r="6" fill="#9333ea"/>
-<circle cx="1479" cy="340" r="5" fill="#9333ea"/>
-<line x1="2460" y1="432" x2="1479" y2="432" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="2460" cy="432" r="6" fill="#9333ea"/>
-<circle cx="1479" cy="432" r="5" fill="#9333ea"/>
-<line x1="2460" y1="1826" x2="1479" y2="1826" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="2460" cy="1826" r="6" fill="#9333ea"/>
-<circle cx="1479" cy="1826" r="5" fill="#9333ea"/>
-<line x1="2460" y1="1918" x2="1479" y2="1918" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="2460" cy="1918" r="6" fill="#9333ea"/>
-<circle cx="1479" cy="1918" r="5" fill="#9333ea"/>
-<text x="1485" y="332" class="pinnum" text-anchor="start">B0</text>
-<line x1="1486" y1="480" x2="1486" y2="2230" stroke="#e11d48" stroke-width="2.4"/>
-<line x1="300" y1="480" x2="1486" y2="480" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="300" cy="480" r="6" fill="#e11d48"/>
-<circle cx="1486" cy="480" r="5" fill="#e11d48"/>
-<line x1="310" y1="1730" x2="1486" y2="1730" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="310" cy="1730" r="6" fill="#e11d48"/>
-<circle cx="1486" cy="1730" r="5" fill="#e11d48"/>
-<line x1="1170" y1="524" x2="1486" y2="524" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="1170" cy="524" r="6" fill="#e11d48"/>
-<circle cx="1486" cy="524" r="5" fill="#e11d48"/>
-<line x1="2460" y1="524" x2="1486" y2="524" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="2460" cy="524" r="6" fill="#e11d48"/>
-<circle cx="1486" cy="524" r="5" fill="#e11d48"/>
-<line x1="2460" y1="616" x2="1486" y2="616" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="2460" cy="616" r="6" fill="#e11d48"/>
-<circle cx="1486" cy="616" r="5" fill="#e11d48"/>
-<line x1="2460" y1="2230" x2="1486" y2="2230" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="2460" cy="2230" r="6" fill="#e11d48"/>
-<circle cx="1486" cy="2230" r="5" fill="#e11d48"/>
-<text x="1492" y="472" class="pinnum" text-anchor="start">B1</text>
-<line x1="2265" y1="534" x2="2265" y2="2368" stroke="#059669" stroke-width="2.4"/>
-<line x1="300" y1="560" x2="2265" y2="560" stroke="#059669" stroke-width="2.4"/>
-<circle cx="300" cy="560" r="6" fill="#059669"/>
-<circle cx="2265" cy="560" r="5" fill="#059669"/>
-<line x1="2460" y1="2368" x2="2265" y2="2368" stroke="#059669" stroke-width="2.4"/>
-<circle cx="2460" cy="2368" r="6" fill="#059669"/>
-<circle cx="2265" cy="2368" r="5" fill="#059669"/>
-<line x1="3660" y1="534" x2="2265" y2="534" stroke="#059669" stroke-width="2.4"/>
-<circle cx="3660" cy="534" r="6" fill="#059669"/>
-<circle cx="2265" cy="534" r="5" fill="#059669"/>
-<line x1="3660" y1="1334" x2="2265" y2="1334" stroke="#059669" stroke-width="2.4"/>
-<circle cx="3660" cy="1334" r="6" fill="#059669"/>
-<circle cx="2265" cy="1334" r="5" fill="#059669"/>
-<text x="2271" y="526" class="pinnum" text-anchor="start">S0</text>
-<line x1="2272" y1="620" x2="2272" y2="2322" stroke="#d97706" stroke-width="2.4"/>
-<line x1="300" y1="620" x2="2272" y2="620" stroke="#d97706" stroke-width="2.4"/>
-<circle cx="300" cy="620" r="6" fill="#d97706"/>
-<circle cx="2272" cy="620" r="5" fill="#d97706"/>
-<line x1="2460" y1="2322" x2="2272" y2="2322" stroke="#d97706" stroke-width="2.4"/>
-<circle cx="2460" cy="2322" r="6" fill="#d97706"/>
-<circle cx="2272" cy="2322" r="5" fill="#d97706"/>
-<line x1="4260" y1="934" x2="2272" y2="934" stroke="#d97706" stroke-width="2.4"/>
-<circle cx="4260" cy="934" r="6" fill="#d97706"/>
-<circle cx="2272" cy="934" r="5" fill="#d97706"/>
-<text x="2278" y="612" class="pinnum" text-anchor="start">S1</text>
-<line x1="2279" y1="570" x2="2279" y2="580" stroke="#2563eb" stroke-width="2.4"/>
-<line x1="1170" y1="570" x2="2279" y2="570" stroke="#2563eb" stroke-width="2.4"/>
-<circle cx="1170" cy="570" r="6" fill="#2563eb"/>
-<circle cx="2279" cy="570" r="5" fill="#2563eb"/>
-<line x1="3660" y1="580" x2="2279" y2="580" stroke="#2563eb" stroke-width="2.4"/>
-<circle cx="3660" cy="580" r="6" fill="#2563eb"/>
-<circle cx="2279" cy="580" r="5" fill="#2563eb"/>
-<text x="2285" y="562" class="pinnum" text-anchor="start">SUM0</text>
-<line x1="2286" y1="432" x2="2286" y2="718" stroke="#db2777" stroke-width="2.4"/>
-<line x1="1170" y1="432" x2="2286" y2="432" stroke="#db2777" stroke-width="2.4"/>
-<circle cx="1170" cy="432" r="6" fill="#db2777"/>
-<circle cx="2286" cy="432" r="5" fill="#db2777"/>
-<line x1="3660" y1="718" x2="2286" y2="718" stroke="#db2777" stroke-width="2.4"/>
-<circle cx="3660" cy="718" r="6" fill="#db2777"/>
-<circle cx="2286" cy="718" r="5" fill="#db2777"/>
-<text x="2292" y="424" class="pinnum" text-anchor="start">SUM1</text>
-<line x1="2293" y1="340" x2="2293" y2="764" stroke="#16a34a" stroke-width="2.4"/>
-<line x1="860" y1="340" x2="2293" y2="340" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="860" cy="340" r="6" fill="#16a34a"/>
-<circle cx="2293" cy="340" r="5" fill="#16a34a"/>
-<line x1="3970" y1="764" x2="2293" y2="764" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="3970" cy="764" r="6" fill="#16a34a"/>
-<circle cx="2293" cy="764" r="5" fill="#16a34a"/>
-<text x="2299" y="332" class="pinnum" text-anchor="start">SUM2</text>
-<line x1="1493" y1="1210" x2="1493" y2="2276" stroke="#0ea5e9" stroke-width="2.4"/>
-<line x1="620" y1="1684" x2="1493" y2="1684" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="620" cy="1684" r="6" fill="#0ea5e9"/>
-<circle cx="1493" cy="1684" r="5" fill="#0ea5e9"/>
-<line x1="860" y1="1210" x2="1493" y2="1210" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="860" cy="1210" r="6" fill="#0ea5e9"/>
-<circle cx="1493" cy="1210" r="5" fill="#0ea5e9"/>
-<line x1="2460" y1="2276" x2="1493" y2="2276" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="2460" cy="2276" r="6" fill="#0ea5e9"/>
-<circle cx="1493" cy="2276" r="5" fill="#0ea5e9"/>
-<text x="1499" y="1202" class="pinnum" text-anchor="start">N0</text>
-<line x1="1500" y1="1164" x2="1500" y2="2084" stroke="#9333ea" stroke-width="2.4"/>
-<line x1="620" y1="1730" x2="1500" y2="1730" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="620" cy="1730" r="6" fill="#9333ea"/>
-<circle cx="1500" cy="1730" r="5" fill="#9333ea"/>
-<line x1="1170" y1="1164" x2="1500" y2="1164" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="1170" cy="1164" r="6" fill="#9333ea"/>
-<circle cx="1500" cy="1164" r="5" fill="#9333ea"/>
-<line x1="2460" y1="1780" x2="1500" y2="1780" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="2460" cy="1780" r="6" fill="#9333ea"/>
-<circle cx="1500" cy="1780" r="5" fill="#9333ea"/>
-<line x1="3060" y1="1734" x2="1500" y2="1734" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="3060" cy="1734" r="6" fill="#9333ea"/>
-<circle cx="1500" cy="1734" r="5" fill="#9333ea"/>
-<line x1="3060" y1="2084" x2="1500" y2="2084" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="3060" cy="2084" r="6" fill="#9333ea"/>
-<circle cx="1500" cy="2084" r="5" fill="#9333ea"/>
-<text x="1506" y="1156" class="pinnum" text-anchor="start">N1</text>
-<line x1="685" y1="1118" x2="685" y2="1776" stroke="#e11d48" stroke-width="2.4"/>
-<line x1="310" y1="1776" x2="685" y2="1776" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="310" cy="1776" r="6" fill="#e11d48"/>
-<circle cx="685" cy="1776" r="5" fill="#e11d48"/>
-<line x1="860" y1="1118" x2="685" y2="1118" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="860" cy="1118" r="6" fill="#e11d48"/>
-<circle cx="685" cy="1118" r="5" fill="#e11d48"/>
-<text x="691" y="1110" class="pinnum" text-anchor="start">C4U2</text>
-<line x1="1465" y1="980" x2="1465" y2="1776" stroke="#059669" stroke-width="2.4"/>
-<line x1="620" y1="1776" x2="1465" y2="1776" stroke="#059669" stroke-width="2.4"/>
-<circle cx="620" cy="1776" r="6" fill="#059669"/>
-<circle cx="1465" cy="1776" r="5" fill="#059669"/>
-<line x1="1660" y1="980" x2="1465" y2="980" stroke="#059669" stroke-width="2.4"/>
-<circle cx="1660" cy="980" r="6" fill="#059669"/>
-<circle cx="1465" cy="980" r="5" fill="#059669"/>
-<line x1="1660" y1="1072" x2="1465" y2="1072" stroke="#059669" stroke-width="2.4"/>
-<circle cx="1660" cy="1072" r="6" fill="#059669"/>
-<circle cx="1465" cy="1072" r="5" fill="#059669"/>
-<line x1="1660" y1="1164" x2="1465" y2="1164" stroke="#059669" stroke-width="2.4"/>
-<circle cx="1660" cy="1164" r="6" fill="#059669"/>
-<circle cx="1465" cy="1164" r="5" fill="#059669"/>
-<line x1="1660" y1="1256" x2="1465" y2="1256" stroke="#059669" stroke-width="2.4"/>
-<circle cx="1660" cy="1256" r="6" fill="#059669"/>
-<circle cx="1465" cy="1256" r="5" fill="#059669"/>
-<line x1="2460" y1="1164" x2="1465" y2="1164" stroke="#059669" stroke-width="2.4"/>
-<circle cx="2460" cy="1164" r="6" fill="#059669"/>
-<circle cx="1465" cy="1164" r="5" fill="#059669"/>
-<text x="1471" y="972" class="pinnum" text-anchor="start">NEG</text>
-<line x1="1472" y1="934" x2="1472" y2="1210" stroke="#d97706" stroke-width="2.4"/>
-<line x1="1170" y1="1210" x2="1472" y2="1210" stroke="#d97706" stroke-width="2.4"/>
-<circle cx="1170" cy="1210" r="6" fill="#d97706"/>
-<circle cx="1472" cy="1210" r="5" fill="#d97706"/>
-<line x1="1660" y1="934" x2="1472" y2="934" stroke="#d97706" stroke-width="2.4"/>
-<circle cx="1660" cy="934" r="6" fill="#d97706"/>
-<circle cx="1472" cy="934" r="5" fill="#d97706"/>
-<text x="1478" y="926" class="pinnum" text-anchor="start">D0</text>
-<line x1="1479" y1="1026" x2="1479" y2="1072" stroke="#2563eb" stroke-width="2.4"/>
-<line x1="1170" y1="1072" x2="1479" y2="1072" stroke="#2563eb" stroke-width="2.4"/>
-<circle cx="1170" cy="1072" r="6" fill="#2563eb"/>
-<circle cx="1479" cy="1072" r="5" fill="#2563eb"/>
-<line x1="1660" y1="1026" x2="1479" y2="1026" stroke="#2563eb" stroke-width="2.4"/>
-<circle cx="1660" cy="1026" r="6" fill="#2563eb"/>
-<circle cx="1479" cy="1026" r="5" fill="#2563eb"/>
-<text x="1485" y="1018" class="pinnum" text-anchor="start">D1</text>
-<line x1="1486" y1="980" x2="1486" y2="1118" stroke="#db2777" stroke-width="2.4"/>
-<line x1="860" y1="980" x2="1486" y2="980" stroke="#db2777" stroke-width="2.4"/>
-<circle cx="860" cy="980" r="6" fill="#db2777"/>
-<circle cx="1486" cy="980" r="5" fill="#db2777"/>
-<line x1="1660" y1="1118" x2="1486" y2="1118" stroke="#db2777" stroke-width="2.4"/>
-<circle cx="1660" cy="1118" r="6" fill="#db2777"/>
-<circle cx="1486" cy="1118" r="5" fill="#db2777"/>
-<text x="1492" y="972" class="pinnum" text-anchor="start">D2</text>
-<line x1="1493" y1="1072" x2="1493" y2="1210" stroke="#16a34a" stroke-width="2.4"/>
-<line x1="860" y1="1072" x2="1493" y2="1072" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="860" cy="1072" r="6" fill="#16a34a"/>
-<circle cx="1493" cy="1072" r="5" fill="#16a34a"/>
-<line x1="1660" y1="1210" x2="1493" y2="1210" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="1660" cy="1210" r="6" fill="#16a34a"/>
-<circle cx="1493" cy="1210" r="5" fill="#16a34a"/>
-<text x="1499" y="1064" class="pinnum" text-anchor="start">D3</text>
-<line x1="2300" y1="934" x2="2300" y2="1256" stroke="#0ea5e9" stroke-width="2.4"/>
-<line x1="1970" y1="934" x2="2300" y2="934" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="1970" cy="934" r="6" fill="#0ea5e9"/>
-<circle cx="2300" cy="934" r="5" fill="#0ea5e9"/>
-<line x1="2770" y1="1256" x2="2300" y2="1256" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="2770" cy="1256" r="6" fill="#0ea5e9"/>
-<circle cx="2300" cy="1256" r="5" fill="#0ea5e9"/>
-<text x="2306" y="926" class="pinnum" text-anchor="start">X0</text>
-<line x1="2265" y1="980" x2="2265" y2="1118" stroke="#9333ea" stroke-width="2.4"/>
-<line x1="1970" y1="980" x2="2265" y2="980" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="1970" cy="980" r="6" fill="#9333ea"/>
-<circle cx="2265" cy="980" r="5" fill="#9333ea"/>
-<line x1="2770" y1="1118" x2="2265" y2="1118" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="2770" cy="1118" r="6" fill="#9333ea"/>
-<circle cx="2265" cy="1118" r="5" fill="#9333ea"/>
-<text x="2271" y="972" class="pinnum" text-anchor="start">X1</text>
-<line x1="2272" y1="1026" x2="2272" y2="1026" stroke="#e11d48" stroke-width="2.4"/>
-<line x1="1970" y1="1026" x2="2272" y2="1026" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="1970" cy="1026" r="6" fill="#e11d48"/>
-<circle cx="2272" cy="1026" r="5" fill="#e11d48"/>
-<line x1="2770" y1="1026" x2="2272" y2="1026" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="2770" cy="1026" r="6" fill="#e11d48"/>
-<circle cx="2272" cy="1026" r="5" fill="#e11d48"/>
-<text x="2278" y="1018" class="pinnum" text-anchor="start">X2</text>
-<line x1="2279" y1="1026" x2="2279" y2="1072" stroke="#059669" stroke-width="2.4"/>
-<line x1="1970" y1="1072" x2="2279" y2="1072" stroke="#059669" stroke-width="2.4"/>
-<circle cx="1970" cy="1072" r="6" fill="#059669"/>
-<circle cx="2279" cy="1072" r="5" fill="#059669"/>
-<line x1="2460" y1="1026" x2="2279" y2="1026" stroke="#059669" stroke-width="2.4"/>
-<circle cx="2460" cy="1026" r="6" fill="#059669"/>
-<circle cx="2279" cy="1026" r="5" fill="#059669"/>
-<text x="2285" y="1018" class="pinnum" text-anchor="start">X3</text>
-<line x1="2965" y1="626" x2="2965" y2="1210" stroke="#d97706" stroke-width="2.4"/>
-<line x1="2770" y1="1210" x2="2965" y2="1210" stroke="#d97706" stroke-width="2.4"/>
-<circle cx="2770" cy="1210" r="6" fill="#d97706"/>
-<circle cx="2965" cy="1210" r="5" fill="#d97706"/>
-<line x1="3660" y1="626" x2="2965" y2="626" stroke="#d97706" stroke-width="2.4"/>
-<circle cx="3660" cy="626" r="6" fill="#d97706"/>
-<circle cx="2965" cy="626" r="5" fill="#d97706"/>
-<text x="2971" y="618" class="pinnum" text-anchor="start">MAG0</text>
-<line x1="2972" y1="764" x2="2972" y2="1072" stroke="#2563eb" stroke-width="2.4"/>
-<line x1="2770" y1="1072" x2="2972" y2="1072" stroke="#2563eb" stroke-width="2.4"/>
-<circle cx="2770" cy="1072" r="6" fill="#2563eb"/>
-<circle cx="2972" cy="1072" r="5" fill="#2563eb"/>
-<line x1="3660" y1="764" x2="2972" y2="764" stroke="#2563eb" stroke-width="2.4"/>
-<circle cx="3660" cy="764" r="6" fill="#2563eb"/>
-<circle cx="2972" cy="764" r="5" fill="#2563eb"/>
-<text x="2978" y="756" class="pinnum" text-anchor="start">MAG1</text>
-<line x1="2979" y1="810" x2="2979" y2="980" stroke="#db2777" stroke-width="2.4"/>
-<line x1="2460" y1="980" x2="2979" y2="980" stroke="#db2777" stroke-width="2.4"/>
-<circle cx="2460" cy="980" r="6" fill="#db2777"/>
-<circle cx="2979" cy="980" r="5" fill="#db2777"/>
-<line x1="3970" y1="810" x2="2979" y2="810" stroke="#db2777" stroke-width="2.4"/>
-<circle cx="3970" cy="810" r="6" fill="#db2777"/>
-<circle cx="2979" cy="810" r="5" fill="#db2777"/>
-<text x="2985" y="802" class="pinnum" text-anchor="start">MAG2</text>
-<line x1="2986" y1="672" x2="2986" y2="1072" stroke="#16a34a" stroke-width="2.4"/>
-<line x1="2460" y1="1072" x2="2986" y2="1072" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="2460" cy="1072" r="6" fill="#16a34a"/>
-<circle cx="2986" cy="1072" r="5" fill="#16a34a"/>
-<line x1="3970" y1="672" x2="2986" y2="672" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="3970" cy="672" r="6" fill="#16a34a"/>
-<circle cx="2986" cy="672" r="5" fill="#16a34a"/>
-<text x="2992" y="664" class="pinnum" text-anchor="start">MAG3</text>
-<line x1="2993" y1="294" x2="2993" y2="594" stroke="#0ea5e9" stroke-width="2.4"/>
-<line x1="2770" y1="340" x2="2993" y2="340" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="2770" cy="340" r="6" fill="#0ea5e9"/>
-<circle cx="2993" cy="340" r="5" fill="#0ea5e9"/>
-<line x1="3060" y1="294" x2="2993" y2="294" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="3060" cy="294" r="6" fill="#0ea5e9"/>
-<circle cx="2993" cy="294" r="5" fill="#0ea5e9"/>
-<line x1="3060" y1="594" x2="2993" y2="594" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="3060" cy="594" r="6" fill="#0ea5e9"/>
-<circle cx="2993" cy="594" r="5" fill="#0ea5e9"/>
-<text x="2999" y="286" class="pinnum" text-anchor="start">MX</text>
-<line x1="3000" y1="340" x2="3000" y2="640" stroke="#9333ea" stroke-width="2.4"/>
-<line x1="2770" y1="386" x2="3000" y2="386" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="2770" cy="386" r="6" fill="#9333ea"/>
-<circle cx="3000" cy="386" r="5" fill="#9333ea"/>
-<line x1="3060" y1="340" x2="3000" y2="340" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="3060" cy="340" r="6" fill="#9333ea"/>
-<circle cx="3000" cy="340" r="5" fill="#9333ea"/>
-<line x1="3060" y1="640" x2="3000" y2="640" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="3060" cy="640" r="6" fill="#9333ea"/>
-<circle cx="3000" cy="640" r="5" fill="#9333ea"/>
-<text x="3006" y="332" class="pinnum" text-anchor="start">MY</text>
-<line x1="2965" y1="386" x2="2965" y2="686" stroke="#e11d48" stroke-width="2.4"/>
-<line x1="2770" y1="432" x2="2965" y2="432" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="2770" cy="432" r="6" fill="#e11d48"/>
-<circle cx="2965" cy="432" r="5" fill="#e11d48"/>
-<line x1="3060" y1="386" x2="2965" y2="386" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="3060" cy="386" r="6" fill="#e11d48"/>
-<circle cx="2965" cy="386" r="5" fill="#e11d48"/>
-<line x1="3060" y1="686" x2="2965" y2="686" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="3060" cy="686" r="6" fill="#e11d48"/>
-<circle cx="2965" cy="686" r="5" fill="#e11d48"/>
-<text x="2971" y="378" class="pinnum" text-anchor="start">MZ</text>
-<line x1="2972" y1="432" x2="2972" y2="732" stroke="#059669" stroke-width="2.4"/>
-<line x1="3060" y1="432" x2="2972" y2="432" stroke="#059669" stroke-width="2.4"/>
-<circle cx="3060" cy="432" r="6" fill="#059669"/>
-<circle cx="2972" cy="432" r="5" fill="#059669"/>
-<line x1="3060" y1="732" x2="2972" y2="732" stroke="#059669" stroke-width="2.4"/>
-<circle cx="3060" cy="732" r="6" fill="#059669"/>
-<circle cx="2972" cy="732" r="5" fill="#059669"/>
-<line x1="3370" y1="594" x2="2972" y2="594" stroke="#059669" stroke-width="2.4"/>
-<circle cx="3370" cy="594" r="6" fill="#059669"/>
-<circle cx="2972" cy="594" r="5" fill="#059669"/>
-<text x="2978" y="424" class="pinnum" text-anchor="start">C1</text>
-<line x1="2979" y1="294" x2="2979" y2="1380" stroke="#d97706" stroke-width="2.4"/>
-<line x1="2770" y1="294" x2="2979" y2="294" stroke="#d97706" stroke-width="2.4"/>
-<circle cx="2770" cy="294" r="6" fill="#d97706"/>
-<circle cx="2979" cy="294" r="5" fill="#d97706"/>
-<line x1="3660" y1="1380" x2="2979" y2="1380" stroke="#d97706" stroke-width="2.4"/>
-<circle cx="3660" cy="1380" r="6" fill="#d97706"/>
-<circle cx="2979" cy="1380" r="5" fill="#d97706"/>
-<text x="2985" y="286" class="pinnum" text-anchor="start">P0</text>
-<line x1="3505" y1="294" x2="3505" y2="1518" stroke="#2563eb" stroke-width="2.4"/>
-<line x1="3370" y1="294" x2="3505" y2="294" stroke="#2563eb" stroke-width="2.4"/>
-<circle cx="3370" cy="294" r="6" fill="#2563eb"/>
-<circle cx="3505" cy="294" r="5" fill="#2563eb"/>
-<line x1="3660" y1="1518" x2="3505" y2="1518" stroke="#2563eb" stroke-width="2.4"/>
-<circle cx="3660" cy="1518" r="6" fill="#2563eb"/>
-<circle cx="3505" cy="1518" r="5" fill="#2563eb"/>
-<text x="3511" y="286" class="pinnum" text-anchor="start">P1</text>
-<line x1="3512" y1="340" x2="3512" y2="1564" stroke="#db2777" stroke-width="2.4"/>
-<line x1="3370" y1="340" x2="3512" y2="340" stroke="#db2777" stroke-width="2.4"/>
-<circle cx="3370" cy="340" r="6" fill="#db2777"/>
-<circle cx="3512" cy="340" r="5" fill="#db2777"/>
-<line x1="3970" y1="1564" x2="3512" y2="1564" stroke="#db2777" stroke-width="2.4"/>
-<circle cx="3970" cy="1564" r="6" fill="#db2777"/>
-<circle cx="3512" cy="1564" r="5" fill="#db2777"/>
-<text x="3518" y="332" class="pinnum" text-anchor="start">P2</text>
-<line x1="3519" y1="640" x2="3519" y2="1426" stroke="#16a34a" stroke-width="2.4"/>
-<line x1="3370" y1="640" x2="3519" y2="640" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="3370" cy="640" r="6" fill="#16a34a"/>
-<circle cx="3519" cy="640" r="5" fill="#16a34a"/>
-<line x1="3970" y1="1426" x2="3519" y2="1426" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="3970" cy="1426" r="6" fill="#16a34a"/>
-<circle cx="3519" cy="1426" r="5" fill="#16a34a"/>
-<text x="3525" y="632" class="pinnum" text-anchor="start">P3</text>
-<line x1="2986" y1="1734" x2="2986" y2="1964" stroke="#0ea5e9" stroke-width="2.4"/>
-<line x1="2460" y1="1964" x2="2986" y2="1964" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="2460" cy="1964" r="6" fill="#0ea5e9"/>
-<circle cx="2986" cy="1964" r="5" fill="#0ea5e9"/>
-<line x1="3370" y1="1734" x2="2986" y2="1734" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="3370" cy="1734" r="6" fill="#0ea5e9"/>
-<circle cx="2986" cy="1734" r="5" fill="#0ea5e9"/>
-<text x="2992" y="1726" class="pinnum" text-anchor="start">T1</text>
-<line x1="2993" y1="1780" x2="2993" y2="1826" stroke="#9333ea" stroke-width="2.4"/>
-<line x1="2770" y1="1780" x2="2993" y2="1780" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="2770" cy="1780" r="6" fill="#9333ea"/>
-<circle cx="2993" cy="1780" r="5" fill="#9333ea"/>
-<line x1="3060" y1="1826" x2="2993" y2="1826" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="3060" cy="1826" r="6" fill="#9333ea"/>
-<circle cx="2993" cy="1826" r="5" fill="#9333ea"/>
-<text x="2999" y="1772" class="pinnum" text-anchor="start">T2</text>
-<line x1="3000" y1="1872" x2="3000" y2="2184" stroke="#e11d48" stroke-width="2.4"/>
-<line x1="2770" y1="2184" x2="3000" y2="2184" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="2770" cy="2184" r="6" fill="#e11d48"/>
-<circle cx="3000" cy="2184" r="5" fill="#e11d48"/>
-<line x1="3060" y1="1872" x2="3000" y2="1872" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="3060" cy="1872" r="6" fill="#e11d48"/>
-<circle cx="3000" cy="1872" r="5" fill="#e11d48"/>
-<text x="3006" y="1864" class="pinnum" text-anchor="start">T3</text>
-<line x1="2965" y1="2084" x2="2965" y2="2414" stroke="#059669" stroke-width="2.4"/>
-<line x1="2460" y1="2414" x2="2965" y2="2414" stroke="#059669" stroke-width="2.4"/>
-<circle cx="2460" cy="2414" r="6" fill="#059669"/>
-<circle cx="2965" cy="2414" r="5" fill="#059669"/>
-<line x1="3370" y1="2084" x2="2965" y2="2084" stroke="#059669" stroke-width="2.4"/>
-<circle cx="3370" cy="2084" r="6" fill="#059669"/>
-<circle cx="2965" cy="2084" r="5" fill="#059669"/>
-<text x="2971" y="2076" class="pinnum" text-anchor="start">BZERO</text>
-<line x1="3526" y1="1426" x2="3526" y2="1780" stroke="#d97706" stroke-width="2.4"/>
-<line x1="3370" y1="1780" x2="3526" y2="1780" stroke="#d97706" stroke-width="2.4"/>
-<circle cx="3370" cy="1780" r="6" fill="#d97706"/>
-<circle cx="3526" cy="1780" r="5" fill="#d97706"/>
-<line x1="3660" y1="1426" x2="3526" y2="1426" stroke="#d97706" stroke-width="2.4"/>
-<circle cx="3660" cy="1426" r="6" fill="#d97706"/>
-<circle cx="3526" cy="1426" r="5" fill="#d97706"/>
-<text x="3532" y="1418" class="pinnum" text-anchor="start">Q0</text>
-<line x1="2972" y1="1564" x2="2972" y2="1734" stroke="#2563eb" stroke-width="2.4"/>
-<line x1="2770" y1="1734" x2="2972" y2="1734" stroke="#2563eb" stroke-width="2.4"/>
-<circle cx="2770" cy="1734" r="6" fill="#2563eb"/>
-<circle cx="2972" cy="1734" r="5" fill="#2563eb"/>
-<line x1="3660" y1="1564" x2="2972" y2="1564" stroke="#2563eb" stroke-width="2.4"/>
-<circle cx="3660" cy="1564" r="6" fill="#2563eb"/>
-<circle cx="2972" cy="1564" r="5" fill="#2563eb"/>
-<text x="2978" y="1556" class="pinnum" text-anchor="start">Q1</text>
-<line x1="4105" y1="672" x2="4105" y2="980" stroke="#db2777" stroke-width="2.4"/>
-<line x1="3660" y1="672" x2="4105" y2="672" stroke="#db2777" stroke-width="2.4"/>
-<circle cx="3660" cy="672" r="6" fill="#db2777"/>
-<circle cx="4105" cy="672" r="5" fill="#db2777"/>
-<line x1="4260" y1="980" x2="4105" y2="980" stroke="#db2777" stroke-width="2.4"/>
-<circle cx="4260" cy="980" r="6" fill="#db2777"/>
-<circle cx="4105" cy="980" r="5" fill="#db2777"/>
-<text x="4111" y="664" class="pinnum" text-anchor="start">SR0</text>
-<line x1="4112" y1="810" x2="4112" y2="1118" stroke="#16a34a" stroke-width="2.4"/>
-<line x1="3660" y1="810" x2="4112" y2="810" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="3660" cy="810" r="6" fill="#16a34a"/>
-<circle cx="4112" cy="810" r="5" fill="#16a34a"/>
-<line x1="4260" y1="1118" x2="4112" y2="1118" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="4260" cy="1118" r="6" fill="#16a34a"/>
-<circle cx="4112" cy="1118" r="5" fill="#16a34a"/>
-<text x="4118" y="802" class="pinnum" text-anchor="start">SR1</text>
-<line x1="4119" y1="856" x2="4119" y2="1164" stroke="#0ea5e9" stroke-width="2.4"/>
-<line x1="3970" y1="856" x2="4119" y2="856" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="3970" cy="856" r="6" fill="#0ea5e9"/>
-<circle cx="4119" cy="856" r="5" fill="#0ea5e9"/>
-<line x1="4570" y1="1164" x2="4119" y2="1164" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="4570" cy="1164" r="6" fill="#0ea5e9"/>
-<circle cx="4119" cy="1164" r="5" fill="#0ea5e9"/>
-<text x="4125" y="848" class="pinnum" text-anchor="start">SR2</text>
-<line x1="4126" y1="718" x2="4126" y2="1026" stroke="#9333ea" stroke-width="2.4"/>
-<line x1="3970" y1="718" x2="4126" y2="718" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="3970" cy="718" r="6" fill="#9333ea"/>
-<circle cx="4126" cy="718" r="5" fill="#9333ea"/>
-<line x1="4570" y1="1026" x2="4126" y2="1026" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="4570" cy="1026" r="6" fill="#9333ea"/>
-<circle cx="4126" cy="1026" r="5" fill="#9333ea"/>
-<text x="4132" y="710" class="pinnum" text-anchor="start">SR3</text>
-<line x1="4133" y1="1026" x2="4133" y2="1472" stroke="#e11d48" stroke-width="2.4"/>
-<line x1="3660" y1="1472" x2="4133" y2="1472" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="3660" cy="1472" r="6" fill="#e11d48"/>
-<circle cx="4133" cy="1472" r="5" fill="#e11d48"/>
-<line x1="4260" y1="1026" x2="4133" y2="1026" stroke="#e11d48" stroke-width="2.4"/>
-<circle cx="4260" cy="1026" r="6" fill="#e11d48"/>
-<circle cx="4133" cy="1026" r="5" fill="#e11d48"/>
-<text x="4139" y="1018" class="pinnum" text-anchor="start">MD0</text>
-<line x1="4140" y1="1164" x2="4140" y2="1610" stroke="#059669" stroke-width="2.4"/>
-<line x1="3660" y1="1610" x2="4140" y2="1610" stroke="#059669" stroke-width="2.4"/>
-<circle cx="3660" cy="1610" r="6" fill="#059669"/>
-<circle cx="4140" cy="1610" r="5" fill="#059669"/>
-<line x1="4260" y1="1164" x2="4140" y2="1164" stroke="#059669" stroke-width="2.4"/>
-<circle cx="4260" cy="1164" r="6" fill="#059669"/>
-<circle cx="4140" cy="1164" r="5" fill="#059669"/>
-<text x="4146" y="1156" class="pinnum" text-anchor="start">MD1</text>
-<line x1="4105" y1="1210" x2="4105" y2="1656" stroke="#d97706" stroke-width="2.4"/>
-<line x1="3970" y1="1656" x2="4105" y2="1656" stroke="#d97706" stroke-width="2.4"/>
-<circle cx="3970" cy="1656" r="6" fill="#d97706"/>
-<circle cx="4105" cy="1656" r="5" fill="#d97706"/>
-<line x1="4570" y1="1210" x2="4105" y2="1210" stroke="#d97706" stroke-width="2.4"/>
-<circle cx="4570" cy="1210" r="6" fill="#d97706"/>
-<circle cx="4105" cy="1210" r="5" fill="#d97706"/>
-<text x="4111" y="1202" class="pinnum" text-anchor="start">MD2</text>
-<line x1="4112" y1="1072" x2="4112" y2="1518" stroke="#2563eb" stroke-width="2.4"/>
-<line x1="3970" y1="1518" x2="4112" y2="1518" stroke="#2563eb" stroke-width="2.4"/>
-<circle cx="3970" cy="1518" r="6" fill="#2563eb"/>
-<circle cx="4112" cy="1518" r="5" fill="#2563eb"/>
-<line x1="4570" y1="1072" x2="4112" y2="1072" stroke="#2563eb" stroke-width="2.4"/>
-<circle cx="4570" cy="1072" r="6" fill="#2563eb"/>
-<circle cx="4112" cy="1072" r="5" fill="#2563eb"/>
-<text x="4118" y="1064" class="pinnum" text-anchor="start">MD3</text>
-<line x1="4119" y1="1072" x2="4119" y2="2010" stroke="#db2777" stroke-width="2.4"/>
-<line x1="4260" y1="1072" x2="4119" y2="1072" stroke="#db2777" stroke-width="2.4"/>
-<circle cx="4260" cy="1072" r="6" fill="#db2777"/>
-<circle cx="4119" cy="1072" r="5" fill="#db2777"/>
-<line x1="4260" y1="2010" x2="4119" y2="2010" stroke="#db2777" stroke-width="2.4"/>
-<circle cx="4260" cy="2010" r="6" fill="#db2777"/>
-<circle cx="4119" cy="2010" r="5" fill="#db2777"/>
-<text x="4125" y="1064" class="pinnum" text-anchor="start">R0</text>
-<line x1="4126" y1="1210" x2="4126" y2="1734" stroke="#16a34a" stroke-width="2.4"/>
-<line x1="4260" y1="1210" x2="4126" y2="1210" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="4260" cy="1210" r="6" fill="#16a34a"/>
-<circle cx="4126" cy="1210" r="5" fill="#16a34a"/>
-<line x1="4260" y1="1734" x2="4126" y2="1734" stroke="#16a34a" stroke-width="2.4"/>
-<circle cx="4260" cy="1734" r="6" fill="#16a34a"/>
-<circle cx="4126" cy="1734" r="5" fill="#16a34a"/>
-<text x="4132" y="1202" class="pinnum" text-anchor="start">R1</text>
-<line x1="4133" y1="1256" x2="4133" y2="1780" stroke="#0ea5e9" stroke-width="2.4"/>
-<line x1="4260" y1="1780" x2="4133" y2="1780" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="4260" cy="1780" r="6" fill="#0ea5e9"/>
-<circle cx="4133" cy="1780" r="5" fill="#0ea5e9"/>
-<line x1="4570" y1="1256" x2="4133" y2="1256" stroke="#0ea5e9" stroke-width="2.4"/>
-<circle cx="4570" cy="1256" r="6" fill="#0ea5e9"/>
-<circle cx="4133" cy="1256" r="5" fill="#0ea5e9"/>
-<text x="4139" y="1248" class="pinnum" text-anchor="start">R2</text>
-<line x1="4140" y1="1118" x2="4140" y2="1964" stroke="#9333ea" stroke-width="2.4"/>
-<line x1="4260" y1="1964" x2="4140" y2="1964" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="4260" cy="1964" r="6" fill="#9333ea"/>
-<circle cx="4140" cy="1964" r="5" fill="#9333ea"/>
-<line x1="4570" y1="1118" x2="4140" y2="1118" stroke="#9333ea" stroke-width="2.4"/>
-<circle cx="4570" cy="1118" r="6" fill="#9333ea"/>
-<circle cx="4140" cy="1118" r="5" fill="#9333ea"/>
-<text x="4146" y="1110" class="pinnum" text-anchor="start">R3</text>
+<rect x="0" y="0" width="4200" height="3200" class="bg"/>
+<rect x="20" y="20" width="4160" height="3160" class="frame"/>
+<text x="60" y="80" class="ttl">HOJA MAESTRA POR PROTOBOARDS — Calculadora 2 bits (74LS)</text>
+<text x="60" y="118" class="sub">Cada recuadro = una protoboard. Lineas de colores = conexiones internas (cables cortos). En azul, los PUERTOS: senales que saltan a otra protoboard.</text>
+<text x="60" y="146" class="sub">VCC(+5V) y GND de cada chip van a los rieles de su protoboard. Rieles de +5V y GND se puentean entre las 5 protoboards (GND comun).</text>
+<rect x="80" y="250" width="1180" height="1500" fill="#fde68a" opacity="0.25" stroke="#334155" stroke-width="2" rx="14"/>
+<text x="96" y="282" class="boardlbl" text-anchor="start">PROTOBOARD 1 — RESTA</text>
+<rect x="1340" y="250" width="1180" height="1500" fill="#bfdbfe" opacity="0.25" stroke="#334155" stroke-width="2" rx="14"/>
+<text x="1356" y="282" class="boardlbl" text-anchor="start">PROTOBOARD 2 — SUMA + MULTIPLICACION</text>
+<rect x="80" y="1850" width="1180" height="1200" fill="#bbf7d0" opacity="0.25" stroke="#334155" stroke-width="2" rx="14"/>
+<text x="96" y="1882" class="boardlbl" text-anchor="start">PROTOBOARD 3 — DIVISION</text>
+<rect x="1340" y="1850" width="760" height="1200" fill="#e9d5ff" opacity="0.25" stroke="#334155" stroke-width="2" rx="14"/>
+<text x="1356" y="1882" class="boardlbl" text-anchor="start">PROTOBOARD 4 — MULTIPLEXORES</text>
+<rect x="2200" y="1850" width="680" height="1200" fill="#fecaca" opacity="0.25" stroke="#334155" stroke-width="2" rx="14"/>
+<text x="2216" y="1882" class="boardlbl" text-anchor="start">PROTOBOARD 5 — DISPLAY</text>
+<rect x="1480" y="320" width="250" height="372" class="chip"/>
+<text x="1605.0" y="308" class="chiplbl" text-anchor="middle">U1 — 283 SUMA</text>
+<path d="M1592.0 320 a13 13 0 0 0 26 0" class="notch"/>
+<line x1="1446" y1="350" x2="1480" y2="350" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1450" y="345" class="pinnum" text-anchor="start">1</text>
+<text x="1487" y="355" class="pinname" text-anchor="start">B4</text>
+<line x1="1446" y1="392" x2="1480" y2="392" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1450" y="387" class="pinnum" text-anchor="start">2</text>
+<text x="1487" y="397" class="pinname" text-anchor="start">Σ3</text>
+<line x1="1446" y1="434" x2="1480" y2="434" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1450" y="429" class="pinnum" text-anchor="start">3</text>
+<text x="1487" y="439" class="pinname" text-anchor="start">A4</text>
+<line x1="1446" y1="476" x2="1480" y2="476" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1450" y="471" class="pinnum" text-anchor="start">4</text>
+<text x="1487" y="481" class="pinname" text-anchor="start">Σ4</text>
+<line x1="1446" y1="518" x2="1480" y2="518" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1450" y="513" class="pinnum" text-anchor="start">5</text>
+<text x="1487" y="523" class="pinname" text-anchor="start">C4</text>
+<line x1="1446" y1="560" x2="1480" y2="560" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1450" y="555" class="pinnum" text-anchor="start">6</text>
+<text x="1487" y="565" class="pinname" text-anchor="start">C0</text>
+<line x1="1446" y1="602" x2="1480" y2="602" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1450" y="597" class="pinnum" text-anchor="start">7</text>
+<text x="1487" y="607" class="pinname" text-anchor="start">B1=B0</text>
+<line x1="1446" y1="644" x2="1480" y2="644" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1450" y="639" class="pinnum" text-anchor="start">8</text>
+<text x="1487" y="649" class="pinname" text-anchor="start">GND</text>
+<line x1="1730" y1="350" x2="1764" y2="350" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1760" y="345" class="pinnum" text-anchor="end">16</text>
+<text x="1723" y="355" class="pinname" text-anchor="end">VCC</text>
+<line x1="1730" y1="392" x2="1764" y2="392" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1760" y="387" class="pinnum" text-anchor="end">15</text>
+<text x="1723" y="397" class="pinname" text-anchor="end">B3</text>
+<line x1="1730" y1="434" x2="1764" y2="434" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1760" y="429" class="pinnum" text-anchor="end">14</text>
+<text x="1723" y="439" class="pinname" text-anchor="end">A3</text>
+<line x1="1730" y1="476" x2="1764" y2="476" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1760" y="471" class="pinnum" text-anchor="end">13</text>
+<text x="1723" y="481" class="pinname" text-anchor="end">Σ2=SUM1</text>
+<line x1="1730" y1="518" x2="1764" y2="518" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1760" y="513" class="pinnum" text-anchor="end">12</text>
+<text x="1723" y="523" class="pinname" text-anchor="end">A2=A1</text>
+<line x1="1730" y1="560" x2="1764" y2="560" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1760" y="555" class="pinnum" text-anchor="end">11</text>
+<text x="1723" y="565" class="pinname" text-anchor="end">B2=B1</text>
+<line x1="1730" y1="602" x2="1764" y2="602" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1760" y="597" class="pinnum" text-anchor="end">10</text>
+<text x="1723" y="607" class="pinname" text-anchor="end">Σ1=SUM0</text>
+<line x1="1730" y1="644" x2="1764" y2="644" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1760" y="639" class="pinnum" text-anchor="end">9</text>
+<text x="1723" y="649" class="pinname" text-anchor="end">A1=A0</text>
+<rect x="1480" y="1000" width="250" height="372" class="chip"/>
+<text x="1605.0" y="988" class="chiplbl" text-anchor="middle">U6 — 08 MUL</text>
+<path d="M1592.0 1000 a13 13 0 0 0 26 0" class="notch"/>
+<line x1="1446" y1="1030" x2="1480" y2="1030" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1450" y="1025" class="pinnum" text-anchor="start">1</text>
+<text x="1487" y="1035" class="pinname" text-anchor="start">A0</text>
+<line x1="1446" y1="1072" x2="1480" y2="1072" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1450" y="1067" class="pinnum" text-anchor="start">2</text>
+<text x="1487" y="1077" class="pinname" text-anchor="start">B0</text>
+<line x1="1446" y1="1114" x2="1480" y2="1114" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1450" y="1109" class="pinnum" text-anchor="start">4</text>
+<text x="1487" y="1119" class="pinname" text-anchor="start">A1</text>
+<line x1="1446" y1="1156" x2="1480" y2="1156" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1450" y="1151" class="pinnum" text-anchor="start">5</text>
+<text x="1487" y="1161" class="pinname" text-anchor="start">B0</text>
+<line x1="1446" y1="1198" x2="1480" y2="1198" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1450" y="1193" class="pinnum" text-anchor="start">9</text>
+<text x="1487" y="1203" class="pinname" text-anchor="start">A0</text>
+<line x1="1446" y1="1240" x2="1480" y2="1240" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1450" y="1235" class="pinnum" text-anchor="start">10</text>
+<text x="1487" y="1245" class="pinname" text-anchor="start">B1</text>
+<line x1="1446" y1="1282" x2="1480" y2="1282" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1450" y="1277" class="pinnum" text-anchor="start">12</text>
+<text x="1487" y="1287" class="pinname" text-anchor="start">A1</text>
+<line x1="1446" y1="1324" x2="1480" y2="1324" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1450" y="1319" class="pinnum" text-anchor="start">13</text>
+<text x="1487" y="1329" class="pinname" text-anchor="start">B1</text>
+<line x1="1730" y1="1030" x2="1764" y2="1030" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1760" y="1025" class="pinnum" text-anchor="end">3</text>
+<text x="1723" y="1035" class="pinname" text-anchor="end">T0=P0</text>
+<line x1="1730" y1="1072" x2="1764" y2="1072" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1760" y="1067" class="pinnum" text-anchor="end">6</text>
+<text x="1723" y="1077" class="pinname" text-anchor="end">X</text>
+<line x1="1730" y1="1114" x2="1764" y2="1114" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1760" y="1109" class="pinnum" text-anchor="end">8</text>
+<text x="1723" y="1119" class="pinname" text-anchor="end">Y</text>
+<line x1="1730" y1="1156" x2="1764" y2="1156" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1760" y="1151" class="pinnum" text-anchor="end">11</text>
+<text x="1723" y="1161" class="pinname" text-anchor="end">Z</text>
+<line x1="1730" y1="1198" x2="1764" y2="1198" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1760" y="1193" class="pinnum" text-anchor="end">14</text>
+<text x="1723" y="1203" class="pinname" text-anchor="end">VCC</text>
+<line x1="1730" y1="1240" x2="1764" y2="1240" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1760" y="1235" class="pinnum" text-anchor="end">7</text>
+<text x="1723" y="1245" class="pinname" text-anchor="end">GND</text>
+<rect x="2050" y="900" width="250" height="372" class="chip"/>
+<text x="2175.0" y="888" class="chiplbl" text-anchor="middle">U5 — 86 MUL</text>
+<path d="M2162.0 900 a13 13 0 0 0 26 0" class="notch"/>
+<line x1="2016" y1="930" x2="2050" y2="930" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2020" y="925" class="pinnum" text-anchor="start">1</text>
+<text x="2057" y="935" class="pinname" text-anchor="start">X</text>
+<line x1="2016" y1="972" x2="2050" y2="972" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2020" y="967" class="pinnum" text-anchor="start">2</text>
+<text x="2057" y="977" class="pinname" text-anchor="start">Y</text>
+<line x1="2016" y1="1014" x2="2050" y2="1014" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2020" y="1009" class="pinnum" text-anchor="start">4</text>
+<text x="2057" y="1019" class="pinname" text-anchor="start">Z</text>
+<line x1="2016" y1="1056" x2="2050" y2="1056" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2020" y="1051" class="pinnum" text-anchor="start">5</text>
+<text x="2057" y="1061" class="pinname" text-anchor="start">C1</text>
+<line x1="2016" y1="1098" x2="2050" y2="1098" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2020" y="1093" class="pinnum" text-anchor="start">9</text>
+<text x="2057" y="1103" class="pinname" text-anchor="start">3A</text>
+<line x1="2016" y1="1140" x2="2050" y2="1140" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2020" y="1135" class="pinnum" text-anchor="start">10</text>
+<text x="2057" y="1145" class="pinname" text-anchor="start">3B</text>
+<line x1="2016" y1="1182" x2="2050" y2="1182" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2020" y="1177" class="pinnum" text-anchor="start">12</text>
+<text x="2057" y="1187" class="pinname" text-anchor="start">4A</text>
+<line x1="2016" y1="1224" x2="2050" y2="1224" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2020" y="1219" class="pinnum" text-anchor="start">13</text>
+<text x="2057" y="1229" class="pinname" text-anchor="start">4B</text>
+<line x1="2300" y1="930" x2="2334" y2="930" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2330" y="925" class="pinnum" text-anchor="end">3</text>
+<text x="2293" y="935" class="pinname" text-anchor="end">P1</text>
+<line x1="2300" y1="972" x2="2334" y2="972" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2330" y="967" class="pinnum" text-anchor="end">6</text>
+<text x="2293" y="977" class="pinname" text-anchor="end">P2</text>
+<line x1="2300" y1="1014" x2="2334" y2="1014" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2330" y="1009" class="pinnum" text-anchor="end">8</text>
+<text x="2293" y="1019" class="pinname" text-anchor="end">3Y</text>
+<line x1="2300" y1="1056" x2="2334" y2="1056" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2330" y="1051" class="pinnum" text-anchor="end">11</text>
+<text x="2293" y="1061" class="pinname" text-anchor="end">4Y</text>
+<line x1="2300" y1="1098" x2="2334" y2="1098" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2330" y="1093" class="pinnum" text-anchor="end">14</text>
+<text x="2293" y="1103" class="pinname" text-anchor="end">VCC</text>
+<line x1="2300" y1="1140" x2="2334" y2="1140" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2330" y="1135" class="pinnum" text-anchor="end">7</text>
+<text x="2293" y="1145" class="pinname" text-anchor="end">GND</text>
+<rect x="2050" y="1300" width="250" height="372" class="chip"/>
+<text x="2175.0" y="1288" class="chiplbl" text-anchor="middle">U7 — 08 MUL2</text>
+<path d="M2162.0 1300 a13 13 0 0 0 26 0" class="notch"/>
+<line x1="2016" y1="1330" x2="2050" y2="1330" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2020" y="1325" class="pinnum" text-anchor="start">1</text>
+<text x="2057" y="1335" class="pinname" text-anchor="start">X</text>
+<line x1="2016" y1="1372" x2="2050" y2="1372" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2020" y="1367" class="pinnum" text-anchor="start">2</text>
+<text x="2057" y="1377" class="pinname" text-anchor="start">Y</text>
+<line x1="2016" y1="1414" x2="2050" y2="1414" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2020" y="1409" class="pinnum" text-anchor="start">4</text>
+<text x="2057" y="1419" class="pinname" text-anchor="start">Z</text>
+<line x1="2016" y1="1456" x2="2050" y2="1456" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2020" y="1451" class="pinnum" text-anchor="start">5</text>
+<text x="2057" y="1461" class="pinname" text-anchor="start">C1</text>
+<line x1="2016" y1="1498" x2="2050" y2="1498" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2020" y="1493" class="pinnum" text-anchor="start">9</text>
+<text x="2057" y="1503" class="pinname" text-anchor="start">3A</text>
+<line x1="2016" y1="1540" x2="2050" y2="1540" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2020" y="1535" class="pinnum" text-anchor="start">10</text>
+<text x="2057" y="1545" class="pinname" text-anchor="start">3B</text>
+<line x1="2016" y1="1582" x2="2050" y2="1582" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2020" y="1577" class="pinnum" text-anchor="start">12</text>
+<text x="2057" y="1587" class="pinname" text-anchor="start">4A</text>
+<line x1="2016" y1="1624" x2="2050" y2="1624" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2020" y="1619" class="pinnum" text-anchor="start">13</text>
+<text x="2057" y="1629" class="pinname" text-anchor="start">4B</text>
+<line x1="2300" y1="1330" x2="2334" y2="1330" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2330" y="1325" class="pinnum" text-anchor="end">3</text>
+<text x="2293" y="1335" class="pinname" text-anchor="end">C1</text>
+<line x1="2300" y1="1372" x2="2334" y2="1372" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2330" y="1367" class="pinnum" text-anchor="end">6</text>
+<text x="2293" y="1377" class="pinname" text-anchor="end">P3</text>
+<line x1="2300" y1="1414" x2="2334" y2="1414" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2330" y="1409" class="pinnum" text-anchor="end">8</text>
+<text x="2293" y="1419" class="pinname" text-anchor="end">3Y</text>
+<line x1="2300" y1="1456" x2="2334" y2="1456" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2330" y="1451" class="pinnum" text-anchor="end">11</text>
+<text x="2293" y="1461" class="pinname" text-anchor="end">4Y</text>
+<line x1="2300" y1="1498" x2="2334" y2="1498" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2330" y="1493" class="pinnum" text-anchor="end">14</text>
+<text x="2293" y="1503" class="pinname" text-anchor="end">VCC</text>
+<line x1="2300" y1="1540" x2="2334" y2="1540" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2330" y="1535" class="pinnum" text-anchor="end">7</text>
+<text x="2293" y="1545" class="pinname" text-anchor="end">GND</text>
+<rect x="220" y="320" width="250" height="372" class="chip"/>
+<text x="345.0" y="308" class="chiplbl" text-anchor="middle">U2 — 283 RESTA1</text>
+<path d="M332.0 320 a13 13 0 0 0 26 0" class="notch"/>
+<line x1="186" y1="350" x2="220" y2="350" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="345" class="pinnum" text-anchor="start">1</text>
+<text x="227" y="355" class="pinname" text-anchor="start">B4</text>
+<line x1="186" y1="392" x2="220" y2="392" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="387" class="pinnum" text-anchor="start">2</text>
+<text x="227" y="397" class="pinname" text-anchor="start">Σ3</text>
+<line x1="186" y1="434" x2="220" y2="434" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="429" class="pinnum" text-anchor="start">3</text>
+<text x="227" y="439" class="pinname" text-anchor="start">A4</text>
+<line x1="186" y1="476" x2="220" y2="476" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="471" class="pinnum" text-anchor="start">4</text>
+<text x="227" y="481" class="pinname" text-anchor="start">Σ4</text>
+<line x1="186" y1="518" x2="220" y2="518" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="513" class="pinnum" text-anchor="start">5</text>
+<text x="227" y="523" class="pinname" text-anchor="start">C4</text>
+<line x1="186" y1="560" x2="220" y2="560" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="555" class="pinnum" text-anchor="start">6</text>
+<text x="227" y="565" class="pinname" text-anchor="start">C0</text>
+<line x1="186" y1="602" x2="220" y2="602" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="597" class="pinnum" text-anchor="start">7</text>
+<text x="227" y="607" class="pinname" text-anchor="start">B1=N0</text>
+<line x1="186" y1="644" x2="220" y2="644" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="639" class="pinnum" text-anchor="start">8</text>
+<text x="227" y="649" class="pinname" text-anchor="start">GND</text>
+<line x1="470" y1="350" x2="504" y2="350" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="345" class="pinnum" text-anchor="end">16</text>
+<text x="463" y="355" class="pinname" text-anchor="end">VCC</text>
+<line x1="470" y1="392" x2="504" y2="392" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="387" class="pinnum" text-anchor="end">15</text>
+<text x="463" y="397" class="pinname" text-anchor="end">B3</text>
+<line x1="470" y1="434" x2="504" y2="434" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="429" class="pinnum" text-anchor="end">14</text>
+<text x="463" y="439" class="pinname" text-anchor="end">A3</text>
+<line x1="470" y1="476" x2="504" y2="476" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="471" class="pinnum" text-anchor="end">13</text>
+<text x="463" y="481" class="pinname" text-anchor="end">Σ2=D1</text>
+<line x1="470" y1="518" x2="504" y2="518" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="513" class="pinnum" text-anchor="end">12</text>
+<text x="463" y="523" class="pinname" text-anchor="end">A2=A1</text>
+<line x1="470" y1="560" x2="504" y2="560" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="555" class="pinnum" text-anchor="end">11</text>
+<text x="463" y="565" class="pinname" text-anchor="end">B2=N1</text>
+<line x1="470" y1="602" x2="504" y2="602" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="597" class="pinnum" text-anchor="end">10</text>
+<text x="463" y="607" class="pinname" text-anchor="end">Σ1=D0</text>
+<line x1="470" y1="644" x2="504" y2="644" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="639" class="pinnum" text-anchor="end">9</text>
+<text x="463" y="649" class="pinname" text-anchor="end">A1=A0</text>
+<rect x="700" y="900" width="250" height="372" class="chip"/>
+<text x="825.0" y="888" class="chiplbl" text-anchor="middle">U4 — 86 RESTA</text>
+<path d="M812.0 900 a13 13 0 0 0 26 0" class="notch"/>
+<line x1="666" y1="930" x2="700" y2="930" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="925" class="pinnum" text-anchor="start">1</text>
+<text x="707" y="935" class="pinname" text-anchor="start">D0</text>
+<line x1="666" y1="972" x2="700" y2="972" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="967" class="pinnum" text-anchor="start">2</text>
+<text x="707" y="977" class="pinname" text-anchor="start">NEG</text>
+<line x1="666" y1="1014" x2="700" y2="1014" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="1009" class="pinnum" text-anchor="start">4</text>
+<text x="707" y="1019" class="pinname" text-anchor="start">D1</text>
+<line x1="666" y1="1056" x2="700" y2="1056" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="1051" class="pinnum" text-anchor="start">5</text>
+<text x="707" y="1061" class="pinname" text-anchor="start">NEG</text>
+<line x1="666" y1="1098" x2="700" y2="1098" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="1093" class="pinnum" text-anchor="start">9</text>
+<text x="707" y="1103" class="pinname" text-anchor="start">D2</text>
+<line x1="666" y1="1140" x2="700" y2="1140" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="1135" class="pinnum" text-anchor="start">10</text>
+<text x="707" y="1145" class="pinname" text-anchor="start">NEG</text>
+<line x1="666" y1="1182" x2="700" y2="1182" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="1177" class="pinnum" text-anchor="start">12</text>
+<text x="707" y="1187" class="pinname" text-anchor="start">D3</text>
+<line x1="666" y1="1224" x2="700" y2="1224" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="1219" class="pinnum" text-anchor="start">13</text>
+<text x="707" y="1229" class="pinname" text-anchor="start">NEG</text>
+<line x1="950" y1="930" x2="984" y2="930" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="925" class="pinnum" text-anchor="end">3</text>
+<text x="943" y="935" class="pinname" text-anchor="end">X0</text>
+<line x1="950" y1="972" x2="984" y2="972" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="967" class="pinnum" text-anchor="end">6</text>
+<text x="943" y="977" class="pinname" text-anchor="end">X1</text>
+<line x1="950" y1="1014" x2="984" y2="1014" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="1009" class="pinnum" text-anchor="end">8</text>
+<text x="943" y="1019" class="pinname" text-anchor="end">X2</text>
+<line x1="950" y1="1056" x2="984" y2="1056" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="1051" class="pinnum" text-anchor="end">11</text>
+<text x="943" y="1061" class="pinname" text-anchor="end">X3</text>
+<line x1="950" y1="1098" x2="984" y2="1098" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="1093" class="pinnum" text-anchor="end">14</text>
+<text x="943" y="1103" class="pinname" text-anchor="end">VCC</text>
+<line x1="950" y1="1140" x2="984" y2="1140" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="1135" class="pinnum" text-anchor="end">7</text>
+<text x="943" y="1145" class="pinname" text-anchor="end">GND</text>
+<rect x="220" y="1050" width="250" height="372" class="chip"/>
+<text x="345.0" y="1038" class="chiplbl" text-anchor="middle">U3 — 283 RESTA2</text>
+<path d="M332.0 1050 a13 13 0 0 0 26 0" class="notch"/>
+<line x1="186" y1="1080" x2="220" y2="1080" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="1075" class="pinnum" text-anchor="start">1</text>
+<text x="227" y="1085" class="pinname" text-anchor="start">B4</text>
+<line x1="186" y1="1122" x2="220" y2="1122" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="1117" class="pinnum" text-anchor="start">2</text>
+<text x="227" y="1127" class="pinname" text-anchor="start">Σ3</text>
+<line x1="186" y1="1164" x2="220" y2="1164" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="1159" class="pinnum" text-anchor="start">3</text>
+<text x="227" y="1169" class="pinname" text-anchor="start">A4</text>
+<line x1="186" y1="1206" x2="220" y2="1206" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="1201" class="pinnum" text-anchor="start">4</text>
+<text x="227" y="1211" class="pinname" text-anchor="start">Σ4</text>
+<line x1="186" y1="1248" x2="220" y2="1248" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="1243" class="pinnum" text-anchor="start">5</text>
+<text x="227" y="1253" class="pinname" text-anchor="start">C4</text>
+<line x1="186" y1="1290" x2="220" y2="1290" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="1285" class="pinnum" text-anchor="start">6</text>
+<text x="227" y="1295" class="pinname" text-anchor="start">C0=NEG</text>
+<line x1="186" y1="1332" x2="220" y2="1332" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="1327" class="pinnum" text-anchor="start">7</text>
+<text x="227" y="1337" class="pinname" text-anchor="start">B1</text>
+<line x1="186" y1="1374" x2="220" y2="1374" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="1369" class="pinnum" text-anchor="start">8</text>
+<text x="227" y="1379" class="pinname" text-anchor="start">GND</text>
+<line x1="470" y1="1080" x2="504" y2="1080" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="1075" class="pinnum" text-anchor="end">16</text>
+<text x="463" y="1085" class="pinname" text-anchor="end">VCC</text>
+<line x1="470" y1="1122" x2="504" y2="1122" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="1117" class="pinnum" text-anchor="end">15</text>
+<text x="463" y="1127" class="pinname" text-anchor="end">B3</text>
+<line x1="470" y1="1164" x2="504" y2="1164" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="1159" class="pinnum" text-anchor="end">14</text>
+<text x="463" y="1169" class="pinname" text-anchor="end">A3=X2</text>
+<line x1="470" y1="1206" x2="504" y2="1206" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="1201" class="pinnum" text-anchor="end">13</text>
+<text x="463" y="1211" class="pinname" text-anchor="end">Σ2=MAG1</text>
+<line x1="470" y1="1248" x2="504" y2="1248" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="1243" class="pinnum" text-anchor="end">12</text>
+<text x="463" y="1253" class="pinname" text-anchor="end">A2=X1</text>
+<line x1="470" y1="1290" x2="504" y2="1290" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="1285" class="pinnum" text-anchor="end">11</text>
+<text x="463" y="1295" class="pinname" text-anchor="end">B2</text>
+<line x1="470" y1="1332" x2="504" y2="1332" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="1327" class="pinnum" text-anchor="end">10</text>
+<text x="463" y="1337" class="pinname" text-anchor="end">Σ1=MAG0</text>
+<line x1="470" y1="1374" x2="504" y2="1374" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="1369" class="pinnum" text-anchor="end">9</text>
+<text x="463" y="1379" class="pinname" text-anchor="end">A1=X0</text>
+<rect x="700" y="320" width="250" height="356" class="chip"/>
+<text x="825.0" y="308" class="chiplbl" text-anchor="middle">U9 — 04 NOT</text>
+<path d="M812.0 320 a13 13 0 0 0 26 0" class="notch"/>
+<line x1="666" y1="350" x2="700" y2="350" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="345" class="pinnum" text-anchor="start">1</text>
+<text x="707" y="355" class="pinname" text-anchor="start">B0</text>
+<line x1="666" y1="390" x2="700" y2="390" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="385" class="pinnum" text-anchor="start">3</text>
+<text x="707" y="395" class="pinname" text-anchor="start">B1</text>
+<line x1="666" y1="430" x2="700" y2="430" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="425" class="pinnum" text-anchor="start">5</text>
+<text x="707" y="435" class="pinname" text-anchor="start">C4</text>
+<line x1="666" y1="470" x2="700" y2="470" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="465" class="pinnum" text-anchor="start">9</text>
+<text x="707" y="475" class="pinname" text-anchor="start">4A</text>
+<line x1="666" y1="510" x2="700" y2="510" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="505" class="pinnum" text-anchor="start">11</text>
+<text x="707" y="515" class="pinname" text-anchor="start">5A</text>
+<line x1="666" y1="550" x2="700" y2="550" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="545" class="pinnum" text-anchor="start">13</text>
+<text x="707" y="555" class="pinname" text-anchor="start">6A</text>
+<line x1="950" y1="350" x2="984" y2="350" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="345" class="pinnum" text-anchor="end">2</text>
+<text x="943" y="355" class="pinname" text-anchor="end">N0</text>
+<line x1="950" y1="390" x2="984" y2="390" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="385" class="pinnum" text-anchor="end">4</text>
+<text x="943" y="395" class="pinname" text-anchor="end">N1</text>
+<line x1="950" y1="430" x2="984" y2="430" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="425" class="pinnum" text-anchor="end">6</text>
+<text x="943" y="435" class="pinname" text-anchor="end">NEG</text>
+<line x1="950" y1="470" x2="984" y2="470" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="465" class="pinnum" text-anchor="end">8</text>
+<text x="943" y="475" class="pinname" text-anchor="end">4Y</text>
+<line x1="950" y1="510" x2="984" y2="510" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="505" class="pinnum" text-anchor="end">10</text>
+<text x="943" y="515" class="pinname" text-anchor="end">5Y</text>
+<line x1="950" y1="550" x2="984" y2="550" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="545" class="pinnum" text-anchor="end">12</text>
+<text x="943" y="555" class="pinname" text-anchor="end">6Y</text>
+<line x1="950" y1="590" x2="984" y2="590" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="585" class="pinnum" text-anchor="end">14</text>
+<text x="943" y="595" class="pinname" text-anchor="end">VCC</text>
+<line x1="950" y1="630" x2="984" y2="630" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="625" class="pinnum" text-anchor="end">7</text>
+<text x="943" y="635" class="pinname" text-anchor="end">GND</text>
+<rect x="220" y="1920" width="250" height="372" class="chip"/>
+<text x="345.0" y="1908" class="chiplbl" text-anchor="middle">U11 — 11 DIV</text>
+<path d="M332.0 1920 a13 13 0 0 0 26 0" class="notch"/>
+<line x1="186" y1="1950" x2="220" y2="1950" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="1945" class="pinnum" text-anchor="start">1</text>
+<text x="227" y="1955" class="pinname" text-anchor="start">A1</text>
+<line x1="186" y1="1992" x2="220" y2="1992" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="1987" class="pinnum" text-anchor="start">2</text>
+<text x="227" y="1997" class="pinname" text-anchor="start">N1</text>
+<line x1="186" y1="2034" x2="220" y2="2034" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="2029" class="pinnum" text-anchor="start">13</text>
+<text x="227" y="2039" class="pinname" text-anchor="start">B0</text>
+<line x1="186" y1="2076" x2="220" y2="2076" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="2071" class="pinnum" text-anchor="start">3</text>
+<text x="227" y="2081" class="pinname" text-anchor="start">A0</text>
+<line x1="186" y1="2118" x2="220" y2="2118" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="2113" class="pinnum" text-anchor="start">4</text>
+<text x="227" y="2123" class="pinname" text-anchor="start">B0</text>
+<line x1="186" y1="2160" x2="220" y2="2160" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="2155" class="pinnum" text-anchor="start">5</text>
+<text x="227" y="2165" class="pinname" text-anchor="start">T1</text>
+<line x1="470" y1="1950" x2="504" y2="1950" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="1945" class="pinnum" text-anchor="end">12</text>
+<text x="463" y="1955" class="pinname" text-anchor="end">Q1</text>
+<line x1="470" y1="1992" x2="504" y2="1992" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="1987" class="pinnum" text-anchor="end">6</text>
+<text x="463" y="1997" class="pinname" text-anchor="end">T2</text>
+<line x1="470" y1="2034" x2="504" y2="2034" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="2029" class="pinnum" text-anchor="end">8</text>
+<text x="463" y="2039" class="pinname" text-anchor="end">3Y</text>
+<line x1="470" y1="2076" x2="504" y2="2076" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="2071" class="pinnum" text-anchor="end">9</text>
+<text x="463" y="2081" class="pinname" text-anchor="end">3A</text>
+<line x1="470" y1="2118" x2="504" y2="2118" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="2113" class="pinnum" text-anchor="end">10</text>
+<text x="463" y="2123" class="pinname" text-anchor="end">3B</text>
+<line x1="470" y1="2160" x2="504" y2="2160" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="2155" class="pinnum" text-anchor="end">11</text>
+<text x="463" y="2165" class="pinname" text-anchor="end">3C</text>
+<line x1="470" y1="2202" x2="504" y2="2202" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="2197" class="pinnum" text-anchor="end">14</text>
+<text x="463" y="2207" class="pinname" text-anchor="end">VCC</text>
+<line x1="470" y1="2244" x2="504" y2="2244" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="2239" class="pinnum" text-anchor="end">7</text>
+<text x="463" y="2249" class="pinname" text-anchor="end">GND</text>
+<rect x="220" y="2480" width="250" height="372" class="chip"/>
+<text x="345.0" y="2468" class="chiplbl" text-anchor="middle">U12 — 11 DIV2</text>
+<path d="M332.0 2480 a13 13 0 0 0 26 0" class="notch"/>
+<line x1="186" y1="2510" x2="220" y2="2510" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="2505" class="pinnum" text-anchor="start">1</text>
+<text x="227" y="2515" class="pinname" text-anchor="start">A1</text>
+<line x1="186" y1="2552" x2="220" y2="2552" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="2547" class="pinnum" text-anchor="start">2</text>
+<text x="227" y="2557" class="pinname" text-anchor="start">B1</text>
+<line x1="186" y1="2594" x2="220" y2="2594" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="2589" class="pinnum" text-anchor="start">13</text>
+<text x="227" y="2599" class="pinname" text-anchor="start">N0</text>
+<line x1="186" y1="2636" x2="220" y2="2636" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="2631" class="pinnum" text-anchor="start">3</text>
+<text x="227" y="2641" class="pinname" text-anchor="start">S1</text>
+<line x1="186" y1="2678" x2="220" y2="2678" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="2673" class="pinnum" text-anchor="start">4</text>
+<text x="227" y="2683" class="pinname" text-anchor="start">S0</text>
+<line x1="186" y1="2720" x2="220" y2="2720" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="190" y="2715" class="pinnum" text-anchor="start">5</text>
+<text x="227" y="2725" class="pinname" text-anchor="start">BZERO</text>
+<line x1="470" y1="2510" x2="504" y2="2510" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="2505" class="pinnum" text-anchor="end">12</text>
+<text x="463" y="2515" class="pinname" text-anchor="end">T3</text>
+<line x1="470" y1="2552" x2="504" y2="2552" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="2547" class="pinnum" text-anchor="end">6</text>
+<text x="463" y="2557" class="pinname" text-anchor="end">ERROR</text>
+<line x1="470" y1="2594" x2="504" y2="2594" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="2589" class="pinnum" text-anchor="end">8</text>
+<text x="463" y="2599" class="pinname" text-anchor="end">3Y</text>
+<line x1="470" y1="2636" x2="504" y2="2636" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="2631" class="pinnum" text-anchor="end">9</text>
+<text x="463" y="2641" class="pinname" text-anchor="end">3A</text>
+<line x1="470" y1="2678" x2="504" y2="2678" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="2673" class="pinnum" text-anchor="end">10</text>
+<text x="463" y="2683" class="pinname" text-anchor="end">3B</text>
+<line x1="470" y1="2720" x2="504" y2="2720" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="2715" class="pinnum" text-anchor="end">11</text>
+<text x="463" y="2725" class="pinname" text-anchor="end">3C</text>
+<line x1="470" y1="2762" x2="504" y2="2762" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="2757" class="pinnum" text-anchor="end">14</text>
+<text x="463" y="2767" class="pinname" text-anchor="end">VCC</text>
+<line x1="470" y1="2804" x2="504" y2="2804" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="500" y="2799" class="pinnum" text-anchor="end">7</text>
+<text x="463" y="2809" class="pinname" text-anchor="end">GND</text>
+<rect x="700" y="1920" width="250" height="372" class="chip"/>
+<text x="825.0" y="1908" class="chiplbl" text-anchor="middle">U10 — 32 DIV</text>
+<path d="M812.0 1920 a13 13 0 0 0 26 0" class="notch"/>
+<line x1="666" y1="1950" x2="700" y2="1950" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="1945" class="pinnum" text-anchor="start">1</text>
+<text x="707" y="1955" class="pinname" text-anchor="start">N1</text>
+<line x1="666" y1="1992" x2="700" y2="1992" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="1987" class="pinnum" text-anchor="start">2</text>
+<text x="707" y="1997" class="pinname" text-anchor="start">A1</text>
+<line x1="666" y1="2034" x2="700" y2="2034" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="2029" class="pinnum" text-anchor="start">4</text>
+<text x="707" y="2039" class="pinname" text-anchor="start">T2</text>
+<line x1="666" y1="2076" x2="700" y2="2076" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="2071" class="pinnum" text-anchor="start">5</text>
+<text x="707" y="2081" class="pinname" text-anchor="start">T3</text>
+<line x1="666" y1="2118" x2="700" y2="2118" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="2113" class="pinnum" text-anchor="start">9</text>
+<text x="707" y="2123" class="pinname" text-anchor="start">3A</text>
+<line x1="666" y1="2160" x2="700" y2="2160" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="2155" class="pinnum" text-anchor="start">10</text>
+<text x="707" y="2165" class="pinname" text-anchor="start">3B</text>
+<line x1="666" y1="2202" x2="700" y2="2202" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="2197" class="pinnum" text-anchor="start">12</text>
+<text x="707" y="2207" class="pinname" text-anchor="start">4A</text>
+<line x1="666" y1="2244" x2="700" y2="2244" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="2239" class="pinnum" text-anchor="start">13</text>
+<text x="707" y="2249" class="pinname" text-anchor="start">4B</text>
+<line x1="950" y1="1950" x2="984" y2="1950" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="1945" class="pinnum" text-anchor="end">3</text>
+<text x="943" y="1955" class="pinname" text-anchor="end">T1</text>
+<line x1="950" y1="1992" x2="984" y2="1992" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="1987" class="pinnum" text-anchor="end">6</text>
+<text x="943" y="1997" class="pinname" text-anchor="end">Q0</text>
+<line x1="950" y1="2034" x2="984" y2="2034" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="2029" class="pinnum" text-anchor="end">8</text>
+<text x="943" y="2039" class="pinname" text-anchor="end">3Y</text>
+<line x1="950" y1="2076" x2="984" y2="2076" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="2071" class="pinnum" text-anchor="end">11</text>
+<text x="943" y="2081" class="pinname" text-anchor="end">4Y</text>
+<line x1="950" y1="2118" x2="984" y2="2118" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="2113" class="pinnum" text-anchor="end">14</text>
+<text x="943" y="2123" class="pinname" text-anchor="end">VCC</text>
+<line x1="950" y1="2160" x2="984" y2="2160" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="2155" class="pinnum" text-anchor="end">7</text>
+<text x="943" y="2165" class="pinname" text-anchor="end">GND</text>
+<rect x="700" y="2380" width="250" height="372" class="chip"/>
+<text x="825.0" y="2368" class="chiplbl" text-anchor="middle">U8 — 08 BZERO</text>
+<path d="M812.0 2380 a13 13 0 0 0 26 0" class="notch"/>
+<line x1="666" y1="2410" x2="700" y2="2410" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="2405" class="pinnum" text-anchor="start">1</text>
+<text x="707" y="2415" class="pinname" text-anchor="start">N1</text>
+<line x1="666" y1="2452" x2="700" y2="2452" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="2447" class="pinnum" text-anchor="start">2</text>
+<text x="707" y="2457" class="pinname" text-anchor="start">N0</text>
+<line x1="666" y1="2494" x2="700" y2="2494" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="2489" class="pinnum" text-anchor="start">4</text>
+<text x="707" y="2499" class="pinname" text-anchor="start">2A</text>
+<line x1="666" y1="2536" x2="700" y2="2536" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="2531" class="pinnum" text-anchor="start">5</text>
+<text x="707" y="2541" class="pinname" text-anchor="start">2B</text>
+<line x1="666" y1="2578" x2="700" y2="2578" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="2573" class="pinnum" text-anchor="start">9</text>
+<text x="707" y="2583" class="pinname" text-anchor="start">3A</text>
+<line x1="666" y1="2620" x2="700" y2="2620" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="2615" class="pinnum" text-anchor="start">10</text>
+<text x="707" y="2625" class="pinname" text-anchor="start">3B</text>
+<line x1="666" y1="2662" x2="700" y2="2662" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="2657" class="pinnum" text-anchor="start">12</text>
+<text x="707" y="2667" class="pinname" text-anchor="start">4A</text>
+<line x1="666" y1="2704" x2="700" y2="2704" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="670" y="2699" class="pinnum" text-anchor="start">13</text>
+<text x="707" y="2709" class="pinname" text-anchor="start">4B</text>
+<line x1="950" y1="2410" x2="984" y2="2410" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="2405" class="pinnum" text-anchor="end">3</text>
+<text x="943" y="2415" class="pinname" text-anchor="end">BZERO</text>
+<line x1="950" y1="2452" x2="984" y2="2452" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="2447" class="pinnum" text-anchor="end">6</text>
+<text x="943" y="2457" class="pinname" text-anchor="end">2Y</text>
+<line x1="950" y1="2494" x2="984" y2="2494" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="2489" class="pinnum" text-anchor="end">8</text>
+<text x="943" y="2499" class="pinname" text-anchor="end">3Y</text>
+<line x1="950" y1="2536" x2="984" y2="2536" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="2531" class="pinnum" text-anchor="end">11</text>
+<text x="943" y="2541" class="pinname" text-anchor="end">4Y</text>
+<line x1="950" y1="2578" x2="984" y2="2578" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="2573" class="pinnum" text-anchor="end">14</text>
+<text x="943" y="2583" class="pinname" text-anchor="end">VCC</text>
+<line x1="950" y1="2620" x2="984" y2="2620" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="980" y="2615" class="pinnum" text-anchor="end">7</text>
+<text x="943" y="2625" class="pinname" text-anchor="end">GND</text>
+<rect x="1400" y="1920" width="240" height="372" class="chip"/>
+<text x="1520.0" y="1908" class="chiplbl" text-anchor="middle">U13 — 157 S/R</text>
+<path d="M1507.0 1920 a13 13 0 0 0 26 0" class="notch"/>
+<line x1="1366" y1="1950" x2="1400" y2="1950" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1370" y="1945" class="pinnum" text-anchor="start">1</text>
+<text x="1407" y="1955" class="pinname" text-anchor="start">S=S0</text>
+<line x1="1366" y1="1992" x2="1400" y2="1992" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1370" y="1987" class="pinnum" text-anchor="start">2</text>
+<text x="1407" y="1997" class="pinname" text-anchor="start">SUM0</text>
+<line x1="1366" y1="2034" x2="1400" y2="2034" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1370" y="2029" class="pinnum" text-anchor="start">3</text>
+<text x="1407" y="2039" class="pinname" text-anchor="start">MAG0</text>
+<line x1="1366" y1="2076" x2="1400" y2="2076" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1370" y="2071" class="pinnum" text-anchor="start">4</text>
+<text x="1407" y="2081" class="pinname" text-anchor="start">SR0</text>
+<line x1="1366" y1="2118" x2="1400" y2="2118" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1370" y="2113" class="pinnum" text-anchor="start">5</text>
+<text x="1407" y="2123" class="pinname" text-anchor="start">SUM1</text>
+<line x1="1366" y1="2160" x2="1400" y2="2160" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1370" y="2155" class="pinnum" text-anchor="start">6</text>
+<text x="1407" y="2165" class="pinname" text-anchor="start">MAG1</text>
+<line x1="1366" y1="2202" x2="1400" y2="2202" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1370" y="2197" class="pinnum" text-anchor="start">7</text>
+<text x="1407" y="2207" class="pinname" text-anchor="start">SR1</text>
+<line x1="1366" y1="2244" x2="1400" y2="2244" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1370" y="2239" class="pinnum" text-anchor="start">8</text>
+<text x="1407" y="2249" class="pinname" text-anchor="start">GND</text>
+<line x1="1640" y1="1950" x2="1674" y2="1950" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1670" y="1945" class="pinnum" text-anchor="end">16</text>
+<text x="1633" y="1955" class="pinname" text-anchor="end">VCC</text>
+<line x1="1640" y1="1992" x2="1674" y2="1992" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1670" y="1987" class="pinnum" text-anchor="end">15</text>
+<text x="1633" y="1997" class="pinname" text-anchor="end">/G=G</text>
+<line x1="1640" y1="2034" x2="1674" y2="2034" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1670" y="2029" class="pinnum" text-anchor="end">14</text>
+<text x="1633" y="2039" class="pinname" text-anchor="end">0</text>
+<line x1="1640" y1="2076" x2="1674" y2="2076" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1670" y="2071" class="pinnum" text-anchor="end">13</text>
+<text x="1633" y="2081" class="pinname" text-anchor="end">MAG3</text>
+<line x1="1640" y1="2118" x2="1674" y2="2118" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1670" y="2113" class="pinnum" text-anchor="end">12</text>
+<text x="1633" y="2123" class="pinname" text-anchor="end">SR3</text>
+<line x1="1640" y1="2160" x2="1674" y2="2160" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1670" y="2155" class="pinnum" text-anchor="end">11</text>
+<text x="1633" y="2165" class="pinname" text-anchor="end">SUM2</text>
+<line x1="1640" y1="2202" x2="1674" y2="2202" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1670" y="2197" class="pinnum" text-anchor="end">10</text>
+<text x="1633" y="2207" class="pinname" text-anchor="end">MAG2</text>
+<line x1="1640" y1="2244" x2="1674" y2="2244" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1670" y="2239" class="pinnum" text-anchor="end">9</text>
+<text x="1633" y="2249" class="pinname" text-anchor="end">SR2</text>
+<rect x="1400" y="2500" width="240" height="324" class="chip"/>
+<text x="1520.0" y="2488" class="chiplbl" text-anchor="middle">U14 — 157 M/D</text>
+<path d="M1507.0 2500 a13 13 0 0 0 26 0" class="notch"/>
+<line x1="1366" y1="2530" x2="1400" y2="2530" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1370" y="2525" class="pinnum" text-anchor="start">1</text>
+<text x="1407" y="2535" class="pinname" text-anchor="start">S=S0</text>
+<line x1="1366" y1="2566" x2="1400" y2="2566" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1370" y="2561" class="pinnum" text-anchor="start">2</text>
+<text x="1407" y="2571" class="pinname" text-anchor="start">MUL0</text>
+<line x1="1366" y1="2602" x2="1400" y2="2602" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1370" y="2597" class="pinnum" text-anchor="start">3</text>
+<text x="1407" y="2607" class="pinname" text-anchor="start">Q0</text>
+<line x1="1366" y1="2638" x2="1400" y2="2638" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1370" y="2633" class="pinnum" text-anchor="start">4</text>
+<text x="1407" y="2643" class="pinname" text-anchor="start">MD0</text>
+<line x1="1366" y1="2674" x2="1400" y2="2674" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1370" y="2669" class="pinnum" text-anchor="start">5</text>
+<text x="1407" y="2679" class="pinname" text-anchor="start">MUL1</text>
+<line x1="1366" y1="2710" x2="1400" y2="2710" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1370" y="2705" class="pinnum" text-anchor="start">6</text>
+<text x="1407" y="2715" class="pinname" text-anchor="start">Q1</text>
+<line x1="1366" y1="2746" x2="1400" y2="2746" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1370" y="2741" class="pinnum" text-anchor="start">7</text>
+<text x="1407" y="2751" class="pinname" text-anchor="start">MD1</text>
+<line x1="1366" y1="2782" x2="1400" y2="2782" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1370" y="2777" class="pinnum" text-anchor="start">8</text>
+<text x="1407" y="2787" class="pinname" text-anchor="start">GND</text>
+<line x1="1640" y1="2530" x2="1674" y2="2530" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1670" y="2525" class="pinnum" text-anchor="end">16</text>
+<text x="1633" y="2535" class="pinname" text-anchor="end">VCC</text>
+<line x1="1640" y1="2566" x2="1674" y2="2566" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1670" y="2561" class="pinnum" text-anchor="end">15</text>
+<text x="1633" y="2571" class="pinname" text-anchor="end">/G=G</text>
+<line x1="1640" y1="2602" x2="1674" y2="2602" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1670" y="2597" class="pinnum" text-anchor="end">14</text>
+<text x="1633" y="2607" class="pinname" text-anchor="end">MUL3</text>
+<line x1="1640" y1="2638" x2="1674" y2="2638" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1670" y="2633" class="pinnum" text-anchor="end">13</text>
+<text x="1633" y="2643" class="pinname" text-anchor="end">0</text>
+<line x1="1640" y1="2674" x2="1674" y2="2674" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1670" y="2669" class="pinnum" text-anchor="end">12</text>
+<text x="1633" y="2679" class="pinname" text-anchor="end">MD3</text>
+<line x1="1640" y1="2710" x2="1674" y2="2710" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1670" y="2705" class="pinnum" text-anchor="end">11</text>
+<text x="1633" y="2715" class="pinname" text-anchor="end">MUL2</text>
+<line x1="1640" y1="2746" x2="1674" y2="2746" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1670" y="2741" class="pinnum" text-anchor="end">10</text>
+<text x="1633" y="2751" class="pinname" text-anchor="end">0</text>
+<line x1="1640" y1="2782" x2="1674" y2="2782" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1670" y="2777" class="pinnum" text-anchor="end">9</text>
+<text x="1633" y="2787" class="pinname" text-anchor="end">MD2</text>
+<rect x="1820" y="1920" width="240" height="372" class="chip"/>
+<text x="1940.0" y="1908" class="chiplbl" text-anchor="middle">U15 — 157 FINAL</text>
+<path d="M1927.0 1920 a13 13 0 0 0 26 0" class="notch"/>
+<line x1="1786" y1="1950" x2="1820" y2="1950" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1790" y="1945" class="pinnum" text-anchor="start">1</text>
+<text x="1827" y="1955" class="pinname" text-anchor="start">S=S1</text>
+<line x1="1786" y1="1992" x2="1820" y2="1992" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1790" y="1987" class="pinnum" text-anchor="start">2</text>
+<text x="1827" y="1997" class="pinname" text-anchor="start">SR0</text>
+<line x1="1786" y1="2034" x2="1820" y2="2034" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1790" y="2029" class="pinnum" text-anchor="start">3</text>
+<text x="1827" y="2039" class="pinname" text-anchor="start">MD0</text>
+<line x1="1786" y1="2076" x2="1820" y2="2076" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1790" y="2071" class="pinnum" text-anchor="start">4</text>
+<text x="1827" y="2081" class="pinname" text-anchor="start">R0</text>
+<line x1="1786" y1="2118" x2="1820" y2="2118" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1790" y="2113" class="pinnum" text-anchor="start">5</text>
+<text x="1827" y="2123" class="pinname" text-anchor="start">SR1</text>
+<line x1="1786" y1="2160" x2="1820" y2="2160" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1790" y="2155" class="pinnum" text-anchor="start">6</text>
+<text x="1827" y="2165" class="pinname" text-anchor="start">MD1</text>
+<line x1="1786" y1="2202" x2="1820" y2="2202" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1790" y="2197" class="pinnum" text-anchor="start">7</text>
+<text x="1827" y="2207" class="pinname" text-anchor="start">R1</text>
+<line x1="1786" y1="2244" x2="1820" y2="2244" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="1790" y="2239" class="pinnum" text-anchor="start">8</text>
+<text x="1827" y="2249" class="pinname" text-anchor="start">GND</text>
+<line x1="2060" y1="1950" x2="2094" y2="1950" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2090" y="1945" class="pinnum" text-anchor="end">16</text>
+<text x="2053" y="1955" class="pinname" text-anchor="end">VCC</text>
+<line x1="2060" y1="1992" x2="2094" y2="1992" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2090" y="1987" class="pinnum" text-anchor="end">15</text>
+<text x="2053" y="1997" class="pinname" text-anchor="end">/G=G</text>
+<line x1="2060" y1="2034" x2="2094" y2="2034" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2090" y="2029" class="pinnum" text-anchor="end">14</text>
+<text x="2053" y="2039" class="pinname" text-anchor="end">SR3</text>
+<line x1="2060" y1="2076" x2="2094" y2="2076" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2090" y="2071" class="pinnum" text-anchor="end">13</text>
+<text x="2053" y="2081" class="pinname" text-anchor="end">MD3</text>
+<line x1="2060" y1="2118" x2="2094" y2="2118" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2090" y="2113" class="pinnum" text-anchor="end">12</text>
+<text x="2053" y="2123" class="pinname" text-anchor="end">R3</text>
+<line x1="2060" y1="2160" x2="2094" y2="2160" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2090" y="2155" class="pinnum" text-anchor="end">11</text>
+<text x="2053" y="2165" class="pinname" text-anchor="end">SR2</text>
+<line x1="2060" y1="2202" x2="2094" y2="2202" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2090" y="2197" class="pinnum" text-anchor="end">10</text>
+<text x="2053" y="2207" class="pinname" text-anchor="end">MD2</text>
+<line x1="2060" y1="2244" x2="2094" y2="2244" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2090" y="2239" class="pinnum" text-anchor="end">9</text>
+<text x="2053" y="2249" class="pinname" text-anchor="end">R2</text>
+<rect x="2300" y="1920" width="250" height="372" class="chip"/>
+<text x="2425.0" y="1908" class="chiplbl" text-anchor="middle">U16 — 47 DISPLAY</text>
+<path d="M2412.0 1920 a13 13 0 0 0 26 0" class="notch"/>
+<line x1="2266" y1="1950" x2="2300" y2="1950" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2270" y="1945" class="pinnum" text-anchor="start">1</text>
+<text x="2307" y="1955" class="pinname" text-anchor="start">B=R1</text>
+<line x1="2266" y1="1992" x2="2300" y2="1992" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2270" y="1987" class="pinnum" text-anchor="start">2</text>
+<text x="2307" y="1997" class="pinname" text-anchor="start">C=R2</text>
+<line x1="2266" y1="2034" x2="2300" y2="2034" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2270" y="2029" class="pinnum" text-anchor="start">3</text>
+<text x="2307" y="2039" class="pinname" text-anchor="start">LT=+5</text>
+<line x1="2266" y1="2076" x2="2300" y2="2076" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2270" y="2071" class="pinnum" text-anchor="start">4</text>
+<text x="2307" y="2081" class="pinname" text-anchor="start">BI=ERR_N</text>
+<line x1="2266" y1="2118" x2="2300" y2="2118" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2270" y="2113" class="pinnum" text-anchor="start">5</text>
+<text x="2307" y="2123" class="pinname" text-anchor="start">RBI=+5</text>
+<line x1="2266" y1="2160" x2="2300" y2="2160" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2270" y="2155" class="pinnum" text-anchor="start">6</text>
+<text x="2307" y="2165" class="pinname" text-anchor="start">D=R3</text>
+<line x1="2266" y1="2202" x2="2300" y2="2202" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2270" y="2197" class="pinnum" text-anchor="start">7</text>
+<text x="2307" y="2207" class="pinname" text-anchor="start">A=R0</text>
+<line x1="2266" y1="2244" x2="2300" y2="2244" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2270" y="2239" class="pinnum" text-anchor="start">8</text>
+<text x="2307" y="2249" class="pinname" text-anchor="start">GND</text>
+<line x1="2550" y1="1950" x2="2584" y2="1950" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2580" y="1945" class="pinnum" text-anchor="end">16</text>
+<text x="2543" y="1955" class="pinname" text-anchor="end">VCC</text>
+<line x1="2550" y1="1992" x2="2584" y2="1992" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2580" y="1987" class="pinnum" text-anchor="end">15</text>
+<text x="2543" y="1997" class="pinname" text-anchor="end">a</text>
+<line x1="2550" y1="2034" x2="2584" y2="2034" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2580" y="2029" class="pinnum" text-anchor="end">14</text>
+<text x="2543" y="2039" class="pinname" text-anchor="end">b</text>
+<line x1="2550" y1="2076" x2="2584" y2="2076" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2580" y="2071" class="pinnum" text-anchor="end">13</text>
+<text x="2543" y="2081" class="pinname" text-anchor="end">c</text>
+<line x1="2550" y1="2118" x2="2584" y2="2118" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2580" y="2113" class="pinnum" text-anchor="end">12</text>
+<text x="2543" y="2123" class="pinname" text-anchor="end">d</text>
+<line x1="2550" y1="2160" x2="2584" y2="2160" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2580" y="2155" class="pinnum" text-anchor="end">11</text>
+<text x="2543" y="2165" class="pinname" text-anchor="end">e</text>
+<line x1="2550" y1="2202" x2="2584" y2="2202" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2580" y="2197" class="pinnum" text-anchor="end">10</text>
+<text x="2543" y="2207" class="pinname" text-anchor="end">f</text>
+<line x1="2550" y1="2244" x2="2584" y2="2244" stroke="#c0392b" stroke-width="2.4" fill="none"/>
+<text x="2580" y="2239" class="pinnum" text-anchor="end">9</text>
+<text x="2543" y="2249" class="pinname" text-anchor="end">g</text>
+<path d="M984 430 L783.0 430 L783.0 972 L666 972" stroke="#16a34a" stroke-width="2.4" fill="none"/>
+<circle cx="984" cy="430" r="5" fill="#16a34a"/>
+<circle cx="666" cy="972" r="5" fill="#16a34a"/>
+<path d="M984 430 L797.0 430 L797.0 1056 L666 1056" stroke="#0ea5e9" stroke-width="2.4" fill="none"/>
+<circle cx="984" cy="430" r="5" fill="#0ea5e9"/>
+<circle cx="666" cy="1056" r="5" fill="#0ea5e9"/>
+<path d="M984 430 L811.0 430 L811.0 1140 L666 1140" stroke="#9333ea" stroke-width="2.4" fill="none"/>
+<circle cx="984" cy="430" r="5" fill="#9333ea"/>
+<circle cx="666" cy="1140" r="5" fill="#9333ea"/>
+<path d="M984 430 L825.0 430 L825.0 1224 L666 1224" stroke="#dc2626" stroke-width="2.4" fill="none"/>
+<circle cx="984" cy="430" r="5" fill="#dc2626"/>
+<circle cx="666" cy="1224" r="5" fill="#dc2626"/>
+<path d="M984 430 L543.0 430 L543.0 1290 L186 1290" stroke="#d97706" stroke-width="2.4" fill="none"/>
+<circle cx="984" cy="430" r="5" fill="#d97706"/>
+<circle cx="186" cy="1290" r="5" fill="#d97706"/>
+<path d="M504 602 L557.0 602 L557.0 930 L666 930" stroke="#0891b2" stroke-width="2.4" fill="none"/>
+<circle cx="504" cy="602" r="5" fill="#0891b2"/>
+<circle cx="666" cy="930" r="5" fill="#0891b2"/>
+<path d="M504 476 L571.0 476 L571.0 1014 L666 1014" stroke="#be185d" stroke-width="2.4" fill="none"/>
+<circle cx="504" cy="476" r="5" fill="#be185d"/>
+<circle cx="666" cy="1014" r="5" fill="#be185d"/>
+<path d="M186 392 L384.0 392 L384.0 1098 L666 1098" stroke="#4d7c0f" stroke-width="2.4" fill="none"/>
+<circle cx="186" cy="392" r="5" fill="#4d7c0f"/>
+<circle cx="666" cy="1098" r="5" fill="#4d7c0f"/>
+<path d="M186 476 L398.0 476 L398.0 1182 L666 1182" stroke="#16a34a" stroke-width="2.4" fill="none"/>
+<circle cx="186" cy="476" r="5" fill="#16a34a"/>
+<circle cx="666" cy="1182" r="5" fill="#16a34a"/>
+<path d="M984 930 L702.0 930 L702.0 1374 L504 1374" stroke="#0ea5e9" stroke-width="2.4" fill="none"/>
+<circle cx="984" cy="930" r="5" fill="#0ea5e9"/>
+<circle cx="504" cy="1374" r="5" fill="#0ea5e9"/>
+<path d="M984 972 L716.0 972 L716.0 1248 L504 1248" stroke="#9333ea" stroke-width="2.4" fill="none"/>
+<circle cx="984" cy="972" r="5" fill="#9333ea"/>
+<circle cx="504" cy="1248" r="5" fill="#9333ea"/>
+<path d="M984 1014 L730.0 1014 L730.0 1164 L504 1164" stroke="#dc2626" stroke-width="2.4" fill="none"/>
+<circle cx="984" cy="1014" r="5" fill="#dc2626"/>
+<circle cx="504" cy="1164" r="5" fill="#dc2626"/>
+<path d="M984 1056 L585.0 1056 L585.0 1164 L186 1164" stroke="#d97706" stroke-width="2.4" fill="none"/>
+<circle cx="984" cy="1056" r="5" fill="#d97706"/>
+<circle cx="186" cy="1164" r="5" fill="#d97706"/>
+<path d="M186 518 L412.0 518 L412.0 430 L666 430" stroke="#0891b2" stroke-width="2.4" fill="none"/>
+<circle cx="186" cy="518" r="5" fill="#0891b2"/>
+<circle cx="666" cy="430" r="5" fill="#0891b2"/>
+<path d="M1764 1072 L1848.0 1072 L1848.0 930 L2016 930" stroke="#be185d" stroke-width="2.4" fill="none"/>
+<circle cx="1764" cy="1072" r="5" fill="#be185d"/>
+<circle cx="2016" cy="930" r="5" fill="#be185d"/>
+<path d="M1764 1114 L1862.0 1114 L1862.0 972 L2016 972" stroke="#4d7c0f" stroke-width="2.4" fill="none"/>
+<circle cx="1764" cy="1114" r="5" fill="#4d7c0f"/>
+<circle cx="2016" cy="972" r="5" fill="#4d7c0f"/>
+<path d="M1764 1156 L1876.0 1156 L1876.0 1014 L2016 1014" stroke="#16a34a" stroke-width="2.4" fill="none"/>
+<circle cx="1764" cy="1156" r="5" fill="#16a34a"/>
+<circle cx="2016" cy="1014" r="5" fill="#16a34a"/>
+<path d="M2334 1330 L2133.0 1330 L2133.0 1056 L2016 1056" stroke="#0ea5e9" stroke-width="2.4" fill="none"/>
+<circle cx="2334" cy="1330" r="5" fill="#0ea5e9"/>
+<circle cx="2016" cy="1056" r="5" fill="#0ea5e9"/>
+<path d="M1764 1072 L1890.0 1072 L1890.0 1330 L2016 1330" stroke="#9333ea" stroke-width="2.4" fill="none"/>
+<circle cx="1764" cy="1072" r="5" fill="#9333ea"/>
+<circle cx="2016" cy="1330" r="5" fill="#9333ea"/>
+<path d="M1764 1114 L1904.0 1114 L1904.0 1372 L2016 1372" stroke="#dc2626" stroke-width="2.4" fill="none"/>
+<circle cx="1764" cy="1114" r="5" fill="#dc2626"/>
+<circle cx="2016" cy="1372" r="5" fill="#dc2626"/>
+<path d="M1764 1156 L1918.0 1156 L1918.0 1414 L2016 1414" stroke="#d97706" stroke-width="2.4" fill="none"/>
+<circle cx="1764" cy="1156" r="5" fill="#d97706"/>
+<circle cx="2016" cy="1414" r="5" fill="#d97706"/>
+<path d="M2334 1330 L2147.0 1330 L2147.0 1456 L2016 1456" stroke="#0891b2" stroke-width="2.4" fill="none"/>
+<circle cx="2334" cy="1330" r="5" fill="#0891b2"/>
+<circle cx="2016" cy="1456" r="5" fill="#0891b2"/>
+<path d="M984 1950 L599.0 1950 L599.0 2160 L186 2160" stroke="#be185d" stroke-width="2.4" fill="none"/>
+<circle cx="984" cy="1950" r="5" fill="#be185d"/>
+<circle cx="186" cy="2160" r="5" fill="#be185d"/>
+<path d="M504 1992 L613.0 1992 L613.0 2034 L666 2034" stroke="#4d7c0f" stroke-width="2.4" fill="none"/>
+<circle cx="504" cy="1992" r="5" fill="#4d7c0f"/>
+<circle cx="666" cy="2034" r="5" fill="#4d7c0f"/>
+<path d="M504 2510 L627.0 2510 L627.0 2076 L666 2076" stroke="#16a34a" stroke-width="2.4" fill="none"/>
+<circle cx="504" cy="2510" r="5" fill="#16a34a"/>
+<circle cx="666" cy="2076" r="5" fill="#16a34a"/>
+<path d="M984 2410 L543.0 2410 L543.0 2720 L186 2720" stroke="#0ea5e9" stroke-width="2.4" fill="none"/>
+<circle cx="984" cy="2410" r="5" fill="#0ea5e9"/>
+<circle cx="186" cy="2720" r="5" fill="#0ea5e9"/>
+<path d="M1366 2076 L1534.0 2076 L1534.0 1992 L1786 1992" stroke="#9333ea" stroke-width="2.4" fill="none"/>
+<circle cx="1366" cy="2076" r="5" fill="#9333ea"/>
+<circle cx="1786" cy="1992" r="5" fill="#9333ea"/>
+<path d="M1366 2202 L1548.0 2202 L1548.0 2118 L1786 2118" stroke="#dc2626" stroke-width="2.4" fill="none"/>
+<circle cx="1366" cy="2202" r="5" fill="#dc2626"/>
+<circle cx="1786" cy="2118" r="5" fill="#dc2626"/>
+<path d="M1674 2244 L1842.0 2244 L1842.0 2160 L2094 2160" stroke="#d97706" stroke-width="2.4" fill="none"/>
+<circle cx="1674" cy="2244" r="5" fill="#d97706"/>
+<circle cx="2094" cy="2160" r="5" fill="#d97706"/>
+<path d="M1674 2118 L1856.0 2118 L1856.0 2034 L2094 2034" stroke="#0891b2" stroke-width="2.4" fill="none"/>
+<circle cx="1674" cy="2118" r="5" fill="#0891b2"/>
+<circle cx="2094" cy="2034" r="5" fill="#0891b2"/>
+<path d="M1366 2638 L1562.0 2638 L1562.0 2034 L1786 2034" stroke="#be185d" stroke-width="2.4" fill="none"/>
+<circle cx="1366" cy="2638" r="5" fill="#be185d"/>
+<circle cx="1786" cy="2034" r="5" fill="#be185d"/>
+<path d="M1366 2746 L1576.0 2746 L1576.0 2160 L1786 2160" stroke="#4d7c0f" stroke-width="2.4" fill="none"/>
+<circle cx="1366" cy="2746" r="5" fill="#4d7c0f"/>
+<circle cx="1786" cy="2160" r="5" fill="#4d7c0f"/>
+<path d="M1674 2782 L1870.0 2782 L1870.0 2202 L2094 2202" stroke="#16a34a" stroke-width="2.4" fill="none"/>
+<circle cx="1674" cy="2782" r="5" fill="#16a34a"/>
+<circle cx="2094" cy="2202" r="5" fill="#16a34a"/>
+<path d="M1674 2674 L1884.0 2674 L1884.0 2076 L2094 2076" stroke="#0ea5e9" stroke-width="2.4" fill="none"/>
+<circle cx="1674" cy="2674" r="5" fill="#0ea5e9"/>
+<circle cx="2094" cy="2076" r="5" fill="#0ea5e9"/>
+<path d="M1786 2076 L1984.0 2076 L1984.0 2202 L2266 2202" stroke="#9333ea" stroke-width="2.4" fill="none"/>
+<circle cx="1786" cy="2076" r="5" fill="#9333ea"/>
+<circle cx="2266" cy="2202" r="5" fill="#9333ea"/>
+<path d="M1786 2202 L1998.0 2202 L1998.0 1950 L2266 1950" stroke="#dc2626" stroke-width="2.4" fill="none"/>
+<circle cx="1786" cy="2202" r="5" fill="#dc2626"/>
+<circle cx="2266" cy="1950" r="5" fill="#dc2626"/>
+<path d="M2094 2244 L2166.0 2244 L2166.0 1992 L2266 1992" stroke="#d97706" stroke-width="2.4" fill="none"/>
+<circle cx="2094" cy="2244" r="5" fill="#d97706"/>
+<circle cx="2266" cy="1992" r="5" fill="#d97706"/>
+<path d="M2094 2118 L2180.0 2118 L2180.0 2160 L2266 2160" stroke="#0891b2" stroke-width="2.4" fill="none"/>
+<circle cx="2094" cy="2118" r="5" fill="#0891b2"/>
+<circle cx="2266" cy="2160" r="5" fill="#0891b2"/>
+<text x="96" y="1620" class="port" text-anchor="start">→ PB2: N0,N1 (de U9)   → PB3: N0,N1   → PB4: MAG0-3 (de U3)</text>
+<text x="96" y="1660" class="port" text-anchor="start">← PB2: A0,A1,B0,B1 (switches)   ← PB2: C4 interno</text>
+<text x="1356" y="1620" class="port" text-anchor="start">→ PB4: SUM0-2 (U1)   → PB4: P0-P3 (mult)</text>
+<text x="1356" y="1660" class="port" text-anchor="start">← switches A0,A1,B0,B1</text>
+<text x="96" y="2980" class="port" text-anchor="start">→ PB4: Q0 (U10), Q1 (U11)   → PB5: ERROR (U12)   ← switches A,B,S</text>
+<text x="1356" y="2980" class="port" text-anchor="start">← PB1: MAG · ← PB2: SUM,MULT · ← PB3: Q0,Q1 · → PB5: R0-R3</text>
+<text x="2216" y="2980" class="port" text-anchor="start">← PB4: R0-R3   ← PB3: ERROR→ERROR_N</text>
 </svg>
