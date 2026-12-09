@@ -8,9 +8,12 @@
      .pn{fill:#c0392b;font-size:11px;font-weight:700}
      .nm{fill:#111;font-size:11px;font-weight:600}
      .netlbl{fill:#334155;font-size:11px;font-weight:700}
-     .port{fill:#111;font-size:12px;font-weight:700}
+     .portin{fill:#047857;font-size:13px;font-weight:700}
+     .portout{fill:#b91c1c;font-size:13px;font-weight:700}
      .ttl{fill:#c0392b;font-size:19px;font-weight:700}
      .sub{fill:#111;font-size:12px}
+     .glos{fill:#334155;font-size:13px}
+     .glostt{fill:#0f172a;font-size:14px;font-weight:700}
      .frame{fill:none;stroke:#c0392b;stroke-width:2}
     </style>
     
@@ -69,27 +72,34 @@
 <line x1="410" y1="498" x2="444" y2="498" class="leg"/>
 <text x="440" y="493" class="pn" text-anchor="end">9</text>
 <text x="403" y="503" class="nm" text-anchor="end">g</text>
-<path d="M116 454 L-4 454" stroke="#047857" stroke-width="3.2" fill="none"/>
+<path d="M116 454 L76 454" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="116" cy="454" r="6" fill="#047857"/>
-<text x="-10" y="459" class="port" text-anchor="end">◄ R0 ← PB4 U15 p4</text>
-<path d="M116 190 L-4 190" stroke="#047857" stroke-width="3.2" fill="none"/>
+<rect x="-65" y="441" width="141" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="-57" y="459" class="portin" text-anchor="start">◄ R0 ← PB4 U15 p4</text>
+<path d="M116 190 L76 190" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="116" cy="190" r="6" fill="#047857"/>
-<text x="-10" y="195" class="port" text-anchor="end">◄ R1 ← PB4 U15 p7</text>
-<path d="M116 234 L-4 234" stroke="#047857" stroke-width="3.2" fill="none"/>
+<rect x="-65" y="177" width="141" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="-57" y="195" class="portin" text-anchor="start">◄ R1 ← PB4 U15 p7</text>
+<path d="M116 234 L76 234" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="116" cy="234" r="6" fill="#047857"/>
-<text x="-10" y="239" class="port" text-anchor="end">◄ R2 ← PB4 U15 p9</text>
-<path d="M116 410 L-4 410" stroke="#047857" stroke-width="3.2" fill="none"/>
+<rect x="-65" y="221" width="141" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="-57" y="239" class="portin" text-anchor="start">◄ R2 ← PB4 U15 p9</text>
+<path d="M116 410 L76 410" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="116" cy="410" r="6" fill="#047857"/>
-<text x="-10" y="415" class="port" text-anchor="end">◄ R3 ← PB4 U15 p12</text>
-<path d="M116 322 L-4 322" stroke="#047857" stroke-width="3.2" fill="none"/>
+<rect x="-73" y="397" width="149" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="-65" y="415" class="portin" text-anchor="start">◄ R3 ← PB4 U15 p12</text>
+<path d="M116 322 L76 322" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="116" cy="322" r="6" fill="#047857"/>
-<text x="-10" y="327" class="port" text-anchor="end">◄ ERR_N ← (NOT ERROR, de PB3)</text>
-<path d="M116 278 L-4 278" stroke="#047857" stroke-width="3.2" fill="none"/>
+<rect x="-154" y="309" width="230" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="-146" y="327" class="portin" text-anchor="start">◄ ERR_N ← (NOT ERROR, de PB3)</text>
+<path d="M116 278 L76 278" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="116" cy="278" r="6" fill="#047857"/>
-<text x="-10" y="283" class="port" text-anchor="end">◄ +5V</text>
-<path d="M116 366 L-4 366" stroke="#047857" stroke-width="3.2" fill="none"/>
+<rect x="23" y="265" width="53" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="31" y="283" class="portin" text-anchor="start">◄ +5V</text>
+<path d="M116 366 L76 366" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="116" cy="366" r="6" fill="#047857"/>
-<text x="-10" y="371" class="port" text-anchor="end">◄ +5V</text>
+<rect x="23" y="353" width="53" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="31" y="371" class="portin" text-anchor="start">◄ +5V</text>
 <path d="M444 234 L504 234" stroke="#16a34a" stroke-width="2.4" fill="none"/>
 <rect x="504" y="226" width="30" height="16" fill="#fff" stroke="#111"/>
 <path d="M534 234 L594 234" stroke="#16a34a" stroke-width="2.4" fill="none"/>
@@ -133,4 +143,7 @@
 <text x="900" y="680" class="sub" text-anchor="start">LED SIGNO −: +5V → R330 → LED → NEG_N</text>
 <circle cx="1180" cy="673" r="10" fill="#f59e0b"/>
 <text x="900" y="730" class="sub" text-anchor="start">Genera ERR_N y NEG_N con inversores libres del U9 (04, en PB1) o un 04 extra aqui.</text>
+<rect x="30" y="936" width="620" height="54" fill="#f8fafc" stroke="#94a3b8" rx="8"/>
+<text x="40" y="956" class="glostt" text-anchor="start">Que significa cada senal que entra/sale:</text>
+<text x="40" y="980" class="glos" text-anchor="start">• R0..R3 = resultado final (de los MUX, PB4)</text>
 </svg>

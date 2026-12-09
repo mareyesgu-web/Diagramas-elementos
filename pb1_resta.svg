@@ -8,9 +8,12 @@
      .pn{fill:#c0392b;font-size:11px;font-weight:700}
      .nm{fill:#111;font-size:11px;font-weight:600}
      .netlbl{fill:#334155;font-size:11px;font-weight:700}
-     .port{fill:#111;font-size:12px;font-weight:700}
+     .portin{fill:#047857;font-size:13px;font-weight:700}
+     .portout{fill:#b91c1c;font-size:13px;font-weight:700}
      .ttl{fill:#c0392b;font-size:19px;font-weight:700}
      .sub{fill:#111;font-size:12px}
+     .glos{fill:#334155;font-size:13px}
+     .glostt{fill:#0f172a;font-size:14px;font-weight:700}
      .frame{fill:none;stroke:#c0392b;stroke-width:2}
     </style>
     
@@ -318,37 +321,55 @@
 <circle cx="666" cy="674" r="5" fill="#db2777"/>
 <circle cx="545" cy="674" r="4" fill="#db2777"/>
 <text x="550" y="667" class="netlbl" text-anchor="start">X3</text>
-<path d="M116 190 L-4 190" stroke="#047857" stroke-width="3.2" fill="none"/>
+<path d="M116 190 L76 190" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="116" cy="190" r="6" fill="#047857"/>
-<text x="-10" y="195" class="port" text-anchor="end">◄ B0 (switch)</text>
-<path d="M116 230 L-4 230" stroke="#047857" stroke-width="3.2" fill="none"/>
+<rect x="-36" y="177" width="112" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="-28" y="195" class="portin" text-anchor="start">◄ B0 (switch)</text>
+<path d="M116 230 L76 230" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="116" cy="230" r="6" fill="#047857"/>
-<text x="-10" y="235" class="port" text-anchor="end">◄ B1 (switch)</text>
-<path d="M894 444 L1014 444" stroke="#047857" stroke-width="3.2" fill="none"/>
+<rect x="-36" y="217" width="112" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="-28" y="235" class="portin" text-anchor="start">◄ B1 (switch)</text>
+<path d="M894 444 L934 444" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="894" cy="444" r="6" fill="#047857"/>
-<text x="1020" y="449" class="port" text-anchor="start">► A0 (switch)</text>
-<path d="M894 318 L1014 318" stroke="#047857" stroke-width="3.2" fill="none"/>
+<rect x="934" y="431" width="112" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="942" y="449" class="portin" text-anchor="start">◄ A0 (switch)</text>
+<path d="M894 318 L934 318" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="894" cy="318" r="6" fill="#047857"/>
-<text x="1020" y="323" class="port" text-anchor="start">► A1 (switch)</text>
-<path d="M424 190 L304 190" stroke="#b91c1c" stroke-width="3.2" fill="none"/>
+<rect x="934" y="305" width="112" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="942" y="323" class="portin" text-anchor="start">◄ A1 (switch)</text>
+<path d="M424 190 L384 190" stroke="#b91c1c" stroke-width="3.4" fill="none"/>
 <circle cx="424" cy="190" r="6" fill="#b91c1c"/>
-<text x="298" y="195" class="port" text-anchor="end">◄ N0 → PB3</text>
-<path d="M424 230 L304 230" stroke="#b91c1c" stroke-width="3.2" fill="none"/>
+<rect x="294" y="177" width="90" height="26" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="5"/>
+<text x="302" y="195" class="portout" text-anchor="start">► N0 → PB3</text>
+<path d="M424 230 L384 230" stroke="#b91c1c" stroke-width="3.4" fill="none"/>
 <circle cx="424" cy="230" r="6" fill="#b91c1c"/>
-<text x="298" y="235" class="port" text-anchor="end">◄ N1 → PB3</text>
-<path d="M974 842 L1094 842" stroke="#b91c1c" stroke-width="3.2" fill="none"/>
+<rect x="294" y="217" width="90" height="26" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="5"/>
+<text x="302" y="235" class="portout" text-anchor="start">► N1 → PB3</text>
+<path d="M974 842 L1014 842" stroke="#b91c1c" stroke-width="3.4" fill="none"/>
 <circle cx="974" cy="842" r="6" fill="#b91c1c"/>
-<text x="1100" y="847" class="port" text-anchor="start">► MAG0 → PB4 U13 p3</text>
-<path d="M974 716 L1094 716" stroke="#b91c1c" stroke-width="3.2" fill="none"/>
+<rect x="1014" y="829" width="156" height="26" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="5"/>
+<text x="1022" y="847" class="portout" text-anchor="start">► MAG0 → PB4 U13 p3</text>
+<path d="M974 716 L1014 716" stroke="#b91c1c" stroke-width="3.4" fill="none"/>
 <circle cx="974" cy="716" r="6" fill="#b91c1c"/>
-<text x="1100" y="721" class="port" text-anchor="start">► MAG1 → PB4 U13 p6</text>
-<path d="M666 632 L546 632" stroke="#b91c1c" stroke-width="3.2" fill="none"/>
+<rect x="1014" y="703" width="156" height="26" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="5"/>
+<text x="1022" y="721" class="portout" text-anchor="start">► MAG1 → PB4 U13 p6</text>
+<path d="M666 632 L626 632" stroke="#b91c1c" stroke-width="3.4" fill="none"/>
 <circle cx="666" cy="632" r="6" fill="#b91c1c"/>
-<text x="540" y="637" class="port" text-anchor="end">◄ MAG2 → PB4 U13 p10</text>
-<path d="M666 716 L546 716" stroke="#b91c1c" stroke-width="3.2" fill="none"/>
+<rect x="462" y="619" width="164" height="26" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="5"/>
+<text x="470" y="637" class="portout" text-anchor="start">► MAG2 → PB4 U13 p10</text>
+<path d="M666 716 L626 716" stroke="#b91c1c" stroke-width="3.4" fill="none"/>
 <circle cx="666" cy="716" r="6" fill="#b91c1c"/>
-<text x="540" y="721" class="port" text-anchor="end">◄ MAG3 → PB4 U13 p13</text>
-<path d="M424 270 L304 270" stroke="#b91c1c" stroke-width="3.2" fill="none"/>
+<rect x="462" y="703" width="164" height="26" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="5"/>
+<text x="470" y="721" class="portout" text-anchor="start">► MAG3 → PB4 U13 p13</text>
+<path d="M424 270 L384 270" stroke="#b91c1c" stroke-width="3.4" fill="none"/>
 <circle cx="424" cy="270" r="6" fill="#b91c1c"/>
-<text x="298" y="275" class="port" text-anchor="end">◄ NEG → PB5 (LED signo)</text>
+<rect x="198" y="257" width="186" height="26" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="5"/>
+<text x="206" y="275" class="portout" text-anchor="start">► NEG → PB5 (LED signo)</text>
+<rect x="30" y="856" width="620" height="134" fill="#f8fafc" stroke="#94a3b8" rx="8"/>
+<text x="40" y="876" class="glostt" text-anchor="start">Que significa cada senal que entra/sale:</text>
+<text x="40" y="900" class="glos" text-anchor="start">• N0 = NOT B0 (viene del 74LS04 en PB1)</text>
+<text x="40" y="920" class="glos" text-anchor="start">• N1 = NOT B1 (viene del 74LS04 en PB1)</text>
+<text x="40" y="940" class="glos" text-anchor="start">• NEG = NOT C4 (signo de la resta, PB1)</text>
+<text x="40" y="960" class="glos" text-anchor="start">• MAG0..3 = magnitud |A-B| (de PB1)</text>
+<text x="40" y="980" class="glos" text-anchor="start">• A0,A1,B0,B1 = operandos (switches, pull-down 10k)</text>
 </svg>

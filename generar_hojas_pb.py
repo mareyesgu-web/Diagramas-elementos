@@ -70,22 +70,56 @@ def build(title, chips, int_nets, ports, extras=None, W=1500, H=1050):
         txt(lx+5,min(ys)-7,nm,"netlbl")
 
     # ports (etiquetas de salto) : (ref, pin, "texto", dir)  dir 'in'/'out'
+    # Entradas (in): etiqueta VERDE con caja, pegada al pin, texto completo.
+    # Salidas (out): etiqueta ROJA con caja. Se dibuja un stub corto + recuadro con el texto.
     for (ref,pin,label,d) in ports:
-        side,x,y=(coords[(ref,pin)][0],)+coords[(ref,pin)] if False else (None,)+coords[(ref,pin)]
         x,y=coords[(ref,pin)]
-        # draw a short stub + arrow box
-        isL = x < 400 or (ref,pin) and x<760  # heuristic not used
-        # place label to the nearest outer side: if pin is on left of its chip stub, go left
-        # We just extend horizontally away 120px toward empty side based on x position in sheet
         goleft = (x < 760)
-        ex = x-120 if goleft else x+120
-        col = "#b91c1c" if d=="out" else "#047857"
-        linep([(x,y),(ex,y)],col,3.2)
+        col = "#047857" if d=="in" else "#b91c1c"
+        stub = 40
+        ex = x-stub if goleft else x+stub
+        linep([(x,y),(ex,y)],col,3.4)
         dot(x,y,6,col)
-        arrow = "◄" if goleft else "►"
-        txt(ex-(6 if goleft else -6), y+5, f"{arrow} {label}", "port", "end" if goleft else "start")
+        arrow = "◄" if d=="in" else "►"
+        full = f"{arrow} {label}"
+        # background box sized to text (approx 7.2px/char at 13px font)
+        tw = int(len(full)*7.4)+16
+        bx = ex-tw if goleft else ex
+        rect(bx, y-13, tw, 26, fill="#ffffff", stroke=col, stroke_width="1.6", rx="5")
+        txt(bx+8, y+5, full, "portin" if d=="in" else "portout")
 
     if extras: extras(parts, rect, linep, dot, txt, coords)
+
+    # --- glosario de señales externas (abajo a la derecha) ---
+    glos = {
+      "N0":"N0 = NOT B0 (viene del 74LS04 en PB1)",
+      "N1":"N1 = NOT B1 (viene del 74LS04 en PB1)",
+      "NEG":"NEG = NOT C4 (signo de la resta, PB1)",
+      "MAG":"MAG0..3 = magnitud |A-B| (de PB1)",
+      "SUM":"SUM0..2 = resultado de la suma (PB2)",
+      "P0":"P0..P3 = resultado de la multiplicacion (PB2)",
+      "Q0":"Q0,Q1 = cociente de la division (PB3)",
+      "ERROR":"ERROR = division entre cero (PB3)",
+      "R0":"R0..R3 = resultado final (de los MUX, PB4)",
+      "S0":"S0,S1 = selectores de operacion (switches)",
+      "A0":"A0,A1,B0,B1 = operandos (switches, pull-down 10k)",
+    }
+    # decide which glossary lines to show, based on the first token of each port label
+    used=set()
+    for (ref,pin,label,d) in ports:
+        tok=label.split()[0]            # e.g. "N1", "MAG0", "A0", "+5V"
+        tokbase=tok.rstrip("0123456789")  # "N", "MAG", "A"
+        for k in glos:
+            kb=k.rstrip("0123456789")
+            if tok==k or tokbase==kb:
+                used.add(k)
+    show=[glos[k] for k in glos if k in used]
+    if show:
+        gx=40; gy=H-40-20*len(show)-30
+        rect(gx-10, gy-24, 620, 24+20*len(show)+10, fill="#f8fafc", stroke="#94a3b8", rx="8")
+        txt(gx, gy-4, "Que significa cada senal que entra/sale:", "glostt")
+        for i,ln in enumerate(show):
+            txt(gx, gy+20+i*20, "• "+ln, "glos")
 
     style="""
     <style>
@@ -96,9 +130,12 @@ def build(title, chips, int_nets, ports, extras=None, W=1500, H=1050):
      .pn{fill:#c0392b;font-size:11px;font-weight:700}
      .nm{fill:#111;font-size:11px;font-weight:600}
      .netlbl{fill:#334155;font-size:11px;font-weight:700}
-     .port{fill:#111;font-size:12px;font-weight:700}
+     .portin{fill:#047857;font-size:13px;font-weight:700}
+     .portout{fill:#b91c1c;font-size:13px;font-weight:700}
      .ttl{fill:#c0392b;font-size:19px;font-weight:700}
      .sub{fill:#111;font-size:12px}
+     .glos{fill:#334155;font-size:13px}
+     .glostt{fill:#0f172a;font-size:14px;font-weight:700}
      .frame{fill:none;stroke:#c0392b;stroke-width:2}
     </style>
     """
