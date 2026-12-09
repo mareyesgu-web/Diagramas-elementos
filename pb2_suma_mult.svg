@@ -8,6 +8,7 @@
      .pn{fill:#c0392b;font-size:11px;font-weight:700}
      .nm{fill:#111;font-size:11px;font-weight:600}
      .netlbl{fill:#334155;font-size:11px;font-weight:700}
+     .pinref{fill:#94a3b8;font-size:9px;font-weight:600}
      .portin{fill:#047857;font-size:13px;font-weight:700}
      .portout{fill:#b91c1c;font-size:13px;font-weight:700}
      .ttl{fill:#c0392b;font-size:19px;font-weight:700}
@@ -21,6 +22,7 @@
 <rect x="20" y="20" width="1460" height="1162" class="frame"/>
 <text x="40" y="52" class="ttl">PROTOBOARD 2 — SUMA + MULTIPLICACION</text>
 <text x="40" y="74" class="sub">Cables = conexiones internas (no se solapan). ◄/► con texto = señal que SALTA a/desde otra protoboard. Pinout fisico real.</text>
+<text x="40" y="92" class="sub">En cada patilla, el texto en NEGRO es la senal que debes conectar; el [texto gris] es el nombre interno de ese pin segun el datasheet.</text>
 <rect x="150" y="140" width="240" height="372" class="chip"/>
 <text x="270.0" y="128" class="chiplbl" text-anchor="middle">U1 283 SUMA</text>
 <path d="M258.0 140 a12 12 0 0 0 24 0" class="notch"/>
@@ -44,7 +46,8 @@
 <text x="157" y="385" class="nm" text-anchor="start">C0</text>
 <line x1="116" y1="422" x2="150" y2="422" class="leg"/>
 <text x="120" y="417" class="pn" text-anchor="start">7</text>
-<text x="157" y="427" class="nm" text-anchor="start">B1=B0</text>
+<text x="157" y="427" class="nm" text-anchor="start">B0</text>
+<text x="177" y="427" class="pinref" text-anchor="start">[B1]</text>
 <line x1="116" y1="464" x2="150" y2="464" class="leg"/>
 <text x="120" y="459" class="pn" text-anchor="start">8</text>
 <text x="157" y="469" class="nm" text-anchor="start">GND</text>
@@ -59,19 +62,24 @@
 <text x="383" y="259" class="nm" text-anchor="end">A3</text>
 <line x1="390" y1="296" x2="424" y2="296" class="leg"/>
 <text x="420" y="291" class="pn" text-anchor="end">13</text>
-<text x="383" y="301" class="nm" text-anchor="end">Σ2=SUM1</text>
+<text x="383" y="301" class="pinref" text-anchor="end">[Σ2]</text>
+<text x="357" y="301" class="nm" text-anchor="end">SUM1</text>
 <line x1="390" y1="338" x2="424" y2="338" class="leg"/>
 <text x="420" y="333" class="pn" text-anchor="end">12</text>
-<text x="383" y="343" class="nm" text-anchor="end">A2=A1</text>
+<text x="383" y="343" class="pinref" text-anchor="end">[A2]</text>
+<text x="357" y="343" class="nm" text-anchor="end">A1</text>
 <line x1="390" y1="380" x2="424" y2="380" class="leg"/>
 <text x="420" y="375" class="pn" text-anchor="end">11</text>
-<text x="383" y="385" class="nm" text-anchor="end">B2=B1</text>
+<text x="383" y="385" class="pinref" text-anchor="end">[B2]</text>
+<text x="357" y="385" class="nm" text-anchor="end">B1</text>
 <line x1="390" y1="422" x2="424" y2="422" class="leg"/>
 <text x="420" y="417" class="pn" text-anchor="end">10</text>
-<text x="383" y="427" class="nm" text-anchor="end">Σ1=SUM0</text>
+<text x="383" y="427" class="pinref" text-anchor="end">[Σ1]</text>
+<text x="357" y="427" class="nm" text-anchor="end">SUM0</text>
 <line x1="390" y1="464" x2="424" y2="464" class="leg"/>
 <text x="420" y="459" class="pn" text-anchor="end">9</text>
-<text x="383" y="469" class="nm" text-anchor="end">A1=A0</text>
+<text x="383" y="469" class="pinref" text-anchor="end">[A1]</text>
+<text x="357" y="469" class="nm" text-anchor="end">A0</text>
 <rect x="150" y="620" width="240" height="372" class="chip"/>
 <text x="270.0" y="608" class="chiplbl" text-anchor="middle">U6 08 M</text>
 <path d="M258.0 620 a12 12 0 0 0 24 0" class="notch"/>
@@ -101,7 +109,8 @@
 <text x="157" y="949" class="nm" text-anchor="start">B1</text>
 <line x1="390" y1="650" x2="424" y2="650" class="leg"/>
 <text x="420" y="645" class="pn" text-anchor="end">3</text>
-<text x="383" y="655" class="nm" text-anchor="end">T0=P0</text>
+<text x="383" y="655" class="pinref" text-anchor="end">[T0]</text>
+<text x="357" y="655" class="nm" text-anchor="end">P0</text>
 <line x1="390" y1="692" x2="424" y2="692" class="leg"/>
 <text x="420" y="687" class="pn" text-anchor="end">6</text>
 <text x="383" y="697" class="nm" text-anchor="end">X</text>

@@ -32,6 +32,20 @@ def build(title, chips, int_nets, ports, extras=None, W=1500, H=1050, content_fl
     def txt(x,y,s,cls,an="start"): parts.append(f'<text x="{x}" y="{y}" class="{cls}" text-anchor="{an}">{html.escape(s)}</text>')
 
     coords={}
+    def pinlabel(nm, x, py, align):
+        # nm like "B1=B0": left part = nombre fisico del pin del chip,
+        #                   right part = SEÑAL que conectas (destacada).
+        # Render: SEÑAL en negro + [pin] en gris pequeno. Sin "=".
+        if "=" in nm:
+            pinnm, sig = nm.split("=",1)
+            if align=="start":
+                txt(x, py+5, sig, "nm")
+                txt(x+len(sig)*7+6, py+5, f"[{pinnm}]", "pinref")
+            else:
+                txt(x, py+5, f"[{pinnm}]", "pinref", "end")
+                txt(x-len(pinnm)*6-14, py+5, sig, "nm", "end")
+        else:
+            txt(x, py+5, nm, "nm", align)
     def draw_chip(ref,name,x,y,left,right,ph=42,bw=240):
         h=max(len(left),len(right))*ph+36
         content_bottom[0]=max(content_bottom[0], y+h)
@@ -42,12 +56,12 @@ def build(title, chips, int_nets, ports, extras=None, W=1500, H=1050, content_fl
         for i,(n,nm) in enumerate(left):
             py=y+30+i*ph
             parts.append(f'<line x1="{x-34}" y1="{py}" x2="{x}" y2="{py}" class="leg"/>')
-            txt(x-30,py-5,str(n),"pn"); txt(x+7,py+5,nm,"nm")
+            txt(x-30,py-5,str(n),"pn"); pinlabel(nm, x+7, py, "start")
             coords[(ref,n)]=(x-34,py)
         for i,(n,nm) in enumerate(right):
             py=y+30+i*ph
             parts.append(f'<line x1="{x+bw}" y1="{py}" x2="{x+bw+34}" y2="{py}" class="leg"/>')
-            txt(x+bw+30,py-5,str(n),"pn","end"); txt(x+bw-7,py+5,nm,"nm","end")
+            txt(x+bw+30,py-5,str(n),"pn","end"); pinlabel(nm, x+bw-7, py, "end")
             coords[(ref,n)]=(x+bw+34,py)
 
     for c in chips: draw_chip(*c)
@@ -130,6 +144,7 @@ def build(title, chips, int_nets, ports, extras=None, W=1500, H=1050, content_fl
      .pn{fill:#c0392b;font-size:11px;font-weight:700}
      .nm{fill:#111;font-size:11px;font-weight:600}
      .netlbl{fill:#334155;font-size:11px;font-weight:700}
+     .pinref{fill:#94a3b8;font-size:9px;font-weight:600}
      .portin{fill:#047857;font-size:13px;font-weight:700}
      .portout{fill:#b91c1c;font-size:13px;font-weight:700}
      .ttl{fill:#c0392b;font-size:19px;font-weight:700}
@@ -155,7 +170,8 @@ def build(title, chips, int_nets, ports, extras=None, W=1500, H=1050, content_fl
           style, f'<rect x="0" y="0" width="{W}" height="{finalH}" fill="#fff"/>',
           f'<rect x="20" y="20" width="{W-40}" height="{finalH-40}" class="frame"/>',
           f'<text x="40" y="52" class="ttl">{html.escape(title)}</text>',
-          '<text x="40" y="74" class="sub">Cables = conexiones internas (no se solapan). ◄/► con texto = señal que SALTA a/desde otra protoboard. Pinout fisico real.</text>']
+          '<text x="40" y="74" class="sub">Cables = conexiones internas (no se solapan). ◄/► con texto = señal que SALTA a/desde otra protoboard. Pinout fisico real.</text>',
+          '<text x="40" y="92" class="sub">En cada patilla, el texto en NEGRO es la senal que debes conectar; el [texto gris] es el nombre interno de ese pin segun el datasheet.</text>']
     return "\n".join(head+parts+["</svg>"])
 
 # ---------- pinout name helpers ----------

@@ -8,6 +8,7 @@
      .pn{fill:#c0392b;font-size:11px;font-weight:700}
      .nm{fill:#111;font-size:11px;font-weight:600}
      .netlbl{fill:#334155;font-size:11px;font-weight:700}
+     .pinref{fill:#94a3b8;font-size:9px;font-weight:600}
      .portin{fill:#047857;font-size:13px;font-weight:700}
      .portout{fill:#b91c1c;font-size:13px;font-weight:700}
      .ttl{fill:#c0392b;font-size:19px;font-weight:700}
@@ -21,12 +22,14 @@
 <rect x="20" y="20" width="1460" height="1180" class="frame"/>
 <text x="40" y="52" class="ttl">PROTOBOARD 4 — MULTIPLEXORES (3× 74LS157)</text>
 <text x="40" y="74" class="sub">Cables = conexiones internas (no se solapan). ◄/► con texto = señal que SALTA a/desde otra protoboard. Pinout fisico real.</text>
+<text x="40" y="92" class="sub">En cada patilla, el texto en NEGRO es la senal que debes conectar; el [texto gris] es el nombre interno de ese pin segun el datasheet.</text>
 <rect x="150" y="150" width="240" height="372" class="chip"/>
 <text x="270.0" y="138" class="chiplbl" text-anchor="middle">U13 157 S/R</text>
 <path d="M258.0 150 a12 12 0 0 0 24 0" class="notch"/>
 <line x1="116" y1="180" x2="150" y2="180" class="leg"/>
 <text x="120" y="175" class="pn" text-anchor="start">1</text>
-<text x="157" y="185" class="nm" text-anchor="start">S=S0</text>
+<text x="157" y="185" class="nm" text-anchor="start">S0</text>
+<text x="177" y="185" class="pinref" text-anchor="start">[S]</text>
 <line x1="116" y1="222" x2="150" y2="222" class="leg"/>
 <text x="120" y="217" class="pn" text-anchor="start">2</text>
 <text x="157" y="227" class="nm" text-anchor="start">SUM0</text>
@@ -53,10 +56,12 @@
 <text x="383" y="185" class="nm" text-anchor="end">VCC</text>
 <line x1="390" y1="222" x2="424" y2="222" class="leg"/>
 <text x="420" y="217" class="pn" text-anchor="end">15</text>
-<text x="383" y="227" class="nm" text-anchor="end">/G=GND</text>
+<text x="383" y="227" class="pinref" text-anchor="end">[/G]</text>
+<text x="357" y="227" class="nm" text-anchor="end">GND</text>
 <line x1="390" y1="264" x2="424" y2="264" class="leg"/>
 <text x="420" y="259" class="pn" text-anchor="end">14</text>
-<text x="383" y="269" class="nm" text-anchor="end">0=GND</text>
+<text x="383" y="269" class="pinref" text-anchor="end">[0]</text>
+<text x="363" y="269" class="nm" text-anchor="end">GND</text>
 <line x1="390" y1="306" x2="424" y2="306" class="leg"/>
 <text x="420" y="301" class="pn" text-anchor="end">13</text>
 <text x="383" y="311" class="nm" text-anchor="end">MAG3</text>
@@ -77,7 +82,8 @@
 <path d="M258.0 620 a12 12 0 0 0 24 0" class="notch"/>
 <line x1="116" y1="650" x2="150" y2="650" class="leg"/>
 <text x="120" y="645" class="pn" text-anchor="start">1</text>
-<text x="157" y="655" class="nm" text-anchor="start">S=S0</text>
+<text x="157" y="655" class="nm" text-anchor="start">S0</text>
+<text x="177" y="655" class="pinref" text-anchor="start">[S]</text>
 <line x1="116" y1="686" x2="150" y2="686" class="leg"/>
 <text x="120" y="681" class="pn" text-anchor="start">2</text>
 <text x="157" y="691" class="nm" text-anchor="start">P0</text>
@@ -104,13 +110,15 @@
 <text x="383" y="655" class="nm" text-anchor="end">VCC</text>
 <line x1="390" y1="686" x2="424" y2="686" class="leg"/>
 <text x="420" y="681" class="pn" text-anchor="end">15</text>
-<text x="383" y="691" class="nm" text-anchor="end">/G=GND</text>
+<text x="383" y="691" class="pinref" text-anchor="end">[/G]</text>
+<text x="357" y="691" class="nm" text-anchor="end">GND</text>
 <line x1="390" y1="722" x2="424" y2="722" class="leg"/>
 <text x="420" y="717" class="pn" text-anchor="end">14</text>
 <text x="383" y="727" class="nm" text-anchor="end">P3</text>
 <line x1="390" y1="758" x2="424" y2="758" class="leg"/>
 <text x="420" y="753" class="pn" text-anchor="end">13</text>
-<text x="383" y="763" class="nm" text-anchor="end">0=GND</text>
+<text x="383" y="763" class="pinref" text-anchor="end">[0]</text>
+<text x="363" y="763" class="nm" text-anchor="end">GND</text>
 <line x1="390" y1="794" x2="424" y2="794" class="leg"/>
 <text x="420" y="789" class="pn" text-anchor="end">12</text>
 <text x="383" y="799" class="nm" text-anchor="end">MD3</text>
@@ -119,7 +127,8 @@
 <text x="383" y="835" class="nm" text-anchor="end">P2</text>
 <line x1="390" y1="866" x2="424" y2="866" class="leg"/>
 <text x="420" y="861" class="pn" text-anchor="end">10</text>
-<text x="383" y="871" class="nm" text-anchor="end">0=GND</text>
+<text x="383" y="871" class="pinref" text-anchor="end">[0]</text>
+<text x="363" y="871" class="nm" text-anchor="end">GND</text>
 <line x1="390" y1="902" x2="424" y2="902" class="leg"/>
 <text x="420" y="897" class="pn" text-anchor="end">9</text>
 <text x="383" y="907" class="nm" text-anchor="end">MD2</text>
@@ -128,7 +137,8 @@
 <path d="M868.0 360 a12 12 0 0 0 24 0" class="notch"/>
 <line x1="726" y1="390" x2="760" y2="390" class="leg"/>
 <text x="730" y="385" class="pn" text-anchor="start">1</text>
-<text x="767" y="395" class="nm" text-anchor="start">S=S1</text>
+<text x="767" y="395" class="nm" text-anchor="start">S1</text>
+<text x="787" y="395" class="pinref" text-anchor="start">[S]</text>
 <line x1="726" y1="432" x2="760" y2="432" class="leg"/>
 <text x="730" y="427" class="pn" text-anchor="start">2</text>
 <text x="767" y="437" class="nm" text-anchor="start">SR0</text>
@@ -155,7 +165,8 @@
 <text x="993" y="395" class="nm" text-anchor="end">VCC</text>
 <line x1="1000" y1="432" x2="1034" y2="432" class="leg"/>
 <text x="1030" y="427" class="pn" text-anchor="end">15</text>
-<text x="993" y="437" class="nm" text-anchor="end">/G=GND</text>
+<text x="993" y="437" class="pinref" text-anchor="end">[/G]</text>
+<text x="967" y="437" class="nm" text-anchor="end">GND</text>
 <line x1="1000" y1="474" x2="1034" y2="474" class="leg"/>
 <text x="1030" y="469" class="pn" text-anchor="end">14</text>
 <text x="993" y="479" class="nm" text-anchor="end">SR3</text>

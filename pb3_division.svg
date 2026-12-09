@@ -8,6 +8,7 @@
      .pn{fill:#c0392b;font-size:11px;font-weight:700}
      .nm{fill:#111;font-size:11px;font-weight:600}
      .netlbl{fill:#334155;font-size:11px;font-weight:700}
+     .pinref{fill:#94a3b8;font-size:9px;font-weight:600}
      .portin{fill:#047857;font-size:13px;font-weight:700}
      .portout{fill:#b91c1c;font-size:13px;font-weight:700}
      .ttl{fill:#c0392b;font-size:19px;font-weight:700}
@@ -21,6 +22,7 @@
 <rect x="20" y="20" width="1460" height="1228" class="frame"/>
 <text x="40" y="52" class="ttl">PROTOBOARD 3 — DIVISION A÷B (cociente)</text>
 <text x="40" y="74" class="sub">Cables = conexiones internas (no se solapan). ◄/► con texto = señal que SALTA a/desde otra protoboard. Pinout fisico real.</text>
+<text x="40" y="92" class="sub">En cada patilla, el texto en NEGRO es la senal que debes conectar; el [texto gris] es el nombre interno de ese pin segun el datasheet.</text>
 <rect x="150" y="150" width="240" height="330" class="chip"/>
 <text x="270.0" y="138" class="chiplbl" text-anchor="middle">U11 11 D</text>
 <path d="M258.0 150 a12 12 0 0 0 24 0" class="notch"/>
