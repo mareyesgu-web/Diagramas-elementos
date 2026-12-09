@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1050" viewBox="0 0 1500 1050" font-family="Arial, sans-serif">
+
+    <style>
+     .chip{fill:#fff;stroke:#c0392b;stroke-width:2.6}
+     .chiplbl{fill:#c0392b;font-size:15px;font-weight:700}
+     .notch{fill:none;stroke:#c0392b;stroke-width:2.2}
+     .leg{stroke:#c0392b;stroke-width:2.4}
+     .pn{fill:#c0392b;font-size:11px;font-weight:700}
+     .nm{fill:#111;font-size:11px;font-weight:600}
+     .netlbl{fill:#334155;font-size:11px;font-weight:700}
+     .port{fill:#111;font-size:12px;font-weight:700}
+     .ttl{fill:#c0392b;font-size:19px;font-weight:700}
+     .sub{fill:#111;font-size:12px}
+     .frame{fill:none;stroke:#c0392b;stroke-width:2}
+    </style>
+    
+<rect x="0" y="0" width="1500" height="1050" fill="#fff"/>
+<rect x="20" y="20" width="1460" height="1010" class="frame"/>
+<text x="40" y="52" class="ttl">PROTOBOARD 3 — DIVISION A÷B (cociente)</text>
+<text x="40" y="74" class="sub">Cables = conexiones internas (no se solapan). ◄/► con texto = señal que SALTA a/desde otra protoboard. Pinout fisico real.</text>
+<rect x="150" y="150" width="240" height="330" class="chip"/>
+<text x="270.0" y="138" class="chiplbl" text-anchor="middle">U11 11 D</text>
+<path d="M258.0 150 a12 12 0 0 0 24 0" class="notch"/>
+<line x1="116" y1="180" x2="150" y2="180" class="leg"/>
+<text x="120" y="175" class="pn" text-anchor="start">1</text>
+<text x="157" y="185" class="nm" text-anchor="start">A1</text>
+<line x1="116" y1="222" x2="150" y2="222" class="leg"/>
+<text x="120" y="217" class="pn" text-anchor="start">2</text>
+<text x="157" y="227" class="nm" text-anchor="start">N1</text>
+<line x1="116" y1="264" x2="150" y2="264" class="leg"/>
+<text x="120" y="259" class="pn" text-anchor="start">3</text>
+<text x="157" y="269" class="nm" text-anchor="start">A0</text>
+<line x1="116" y1="306" x2="150" y2="306" class="leg"/>
+<text x="120" y="301" class="pn" text-anchor="start">4</text>
+<text x="157" y="311" class="nm" text-anchor="start">B0</text>
+<line x1="116" y1="348" x2="150" y2="348" class="leg"/>
+<text x="120" y="343" class="pn" text-anchor="start">5</text>
+<text x="157" y="353" class="nm" text-anchor="start">T1</text>
+<line x1="116" y1="390" x2="150" y2="390" class="leg"/>
+<text x="120" y="385" class="pn" text-anchor="start">6</text>
+<text x="157" y="395" class="nm" text-anchor="start">T2</text>
+<line x1="116" y1="432" x2="150" y2="432" class="leg"/>
+<text x="120" y="427" class="pn" text-anchor="start">7</text>
+<text x="157" y="437" class="nm" text-anchor="start">GND</text>
+<line x1="390" y1="180" x2="424" y2="180" class="leg"/>
+<text x="420" y="175" class="pn" text-anchor="end">14</text>
+<text x="383" y="185" class="nm" text-anchor="end">VCC</text>
+<line x1="390" y1="222" x2="424" y2="222" class="leg"/>
+<text x="420" y="217" class="pn" text-anchor="end">13</text>
+<text x="383" y="227" class="nm" text-anchor="end">B0</text>
+<line x1="390" y1="264" x2="424" y2="264" class="leg"/>
+<text x="420" y="259" class="pn" text-anchor="end">12</text>
+<text x="383" y="269" class="nm" text-anchor="end">Q1</text>
+<line x1="390" y1="306" x2="424" y2="306" class="leg"/>
+<text x="420" y="301" class="pn" text-anchor="end">11</text>
+<text x="383" y="311" class="nm" text-anchor="end">3C</text>
+<line x1="390" y1="348" x2="424" y2="348" class="leg"/>
+<text x="420" y="343" class="pn" text-anchor="end">10</text>
+<text x="383" y="353" class="nm" text-anchor="end">3B</text>
+<line x1="390" y1="390" x2="424" y2="390" class="leg"/>
+<text x="420" y="385" class="pn" text-anchor="end">9</text>
+<text x="383" y="395" class="nm" text-anchor="end">3A</text>
+<line x1="390" y1="432" x2="424" y2="432" class="leg"/>
+<text x="420" y="427" class="pn" text-anchor="end">8</text>
+<text x="383" y="437" class="nm" text-anchor="end">3Y</text>
+<rect x="150" y="580" width="240" height="330" class="chip"/>
+<text x="270.0" y="568" class="chiplbl" text-anchor="middle">U12 11 D2</text>
+<path d="M258.0 580 a12 12 0 0 0 24 0" class="notch"/>
+<line x1="116" y1="610" x2="150" y2="610" class="leg"/>
+<text x="120" y="605" class="pn" text-anchor="start">1</text>
+<text x="157" y="615" class="nm" text-anchor="start">A1</text>
+<line x1="116" y1="652" x2="150" y2="652" class="leg"/>
+<text x="120" y="647" class="pn" text-anchor="start">2</text>
+<text x="157" y="657" class="nm" text-anchor="start">B1</text>
+<line x1="116" y1="694" x2="150" y2="694" class="leg"/>
+<text x="120" y="689" class="pn" text-anchor="start">3</text>
+<text x="157" y="699" class="nm" text-anchor="start">S1</text>
+<line x1="116" y1="736" x2="150" y2="736" class="leg"/>
+<text x="120" y="731" class="pn" text-anchor="start">4</text>
+<text x="157" y="741" class="nm" text-anchor="start">S0</text>
+<line x1="116" y1="778" x2="150" y2="778" class="leg"/>
+<text x="120" y="773" class="pn" text-anchor="start">5</text>
+<text x="157" y="783" class="nm" text-anchor="start">BZERO</text>
+<line x1="116" y1="820" x2="150" y2="820" class="leg"/>
+<text x="120" y="815" class="pn" text-anchor="start">6</text>
+<text x="157" y="825" class="nm" text-anchor="start">ERROR</text>
+<line x1="116" y1="862" x2="150" y2="862" class="leg"/>
+<text x="120" y="857" class="pn" text-anchor="start">7</text>
+<text x="157" y="867" class="nm" text-anchor="start">GND</text>
+<line x1="390" y1="610" x2="424" y2="610" class="leg"/>
+<text x="420" y="605" class="pn" text-anchor="end">14</text>
+<text x="383" y="615" class="nm" text-anchor="end">VCC</text>
+<line x1="390" y1="652" x2="424" y2="652" class="leg"/>
+<text x="420" y="647" class="pn" text-anchor="end">13</text>
+<text x="383" y="657" class="nm" text-anchor="end">N0</text>
+<line x1="390" y1="694" x2="424" y2="694" class="leg"/>
+<text x="420" y="689" class="pn" text-anchor="end">12</text>
+<text x="383" y="699" class="nm" text-anchor="end">T3</text>
+<line x1="390" y1="736" x2="424" y2="736" class="leg"/>
+<text x="420" y="731" class="pn" text-anchor="end">11</text>
+<text x="383" y="741" class="nm" text-anchor="end">3C</text>
+<line x1="390" y1="778" x2="424" y2="778" class="leg"/>
+<text x="420" y="773" class="pn" text-anchor="end">10</text>
+<text x="383" y="783" class="nm" text-anchor="end">3B</text>
+<line x1="390" y1="820" x2="424" y2="820" class="leg"/>
+<text x="420" y="815" class="pn" text-anchor="end">9</text>
+<text x="383" y="825" class="nm" text-anchor="end">3A</text>
+<line x1="390" y1="862" x2="424" y2="862" class="leg"/>
+<text x="420" y="857" class="pn" text-anchor="end">8</text>
+<text x="383" y="867" class="nm" text-anchor="end">3Y</text>
+<rect x="760" y="150" width="240" height="372" class="chip"/>
+<text x="880.0" y="138" class="chiplbl" text-anchor="middle">U10 32 D</text>
+<path d="M868.0 150 a12 12 0 0 0 24 0" class="notch"/>
+<line x1="726" y1="180" x2="760" y2="180" class="leg"/>
+<text x="730" y="175" class="pn" text-anchor="start">1</text>
+<text x="767" y="185" class="nm" text-anchor="start">N1</text>
+<line x1="726" y1="222" x2="760" y2="222" class="leg"/>
+<text x="730" y="217" class="pn" text-anchor="start">2</text>
+<text x="767" y="227" class="nm" text-anchor="start">A1</text>
+<line x1="726" y1="264" x2="760" y2="264" class="leg"/>
+<text x="730" y="259" class="pn" text-anchor="start">4</text>
+<text x="767" y="269" class="nm" text-anchor="start">T2</text>
+<line x1="726" y1="306" x2="760" y2="306" class="leg"/>
+<text x="730" y="301" class="pn" text-anchor="start">5</text>
+<text x="767" y="311" class="nm" text-anchor="start">T3</text>
+<line x1="726" y1="348" x2="760" y2="348" class="leg"/>
+<text x="730" y="343" class="pn" text-anchor="start">9</text>
+<text x="767" y="353" class="nm" text-anchor="start">3A</text>
+<line x1="726" y1="390" x2="760" y2="390" class="leg"/>
+<text x="730" y="385" class="pn" text-anchor="start">10</text>
+<text x="767" y="395" class="nm" text-anchor="start">3B</text>
+<line x1="726" y1="432" x2="760" y2="432" class="leg"/>
+<text x="730" y="427" class="pn" text-anchor="start">12</text>
+<text x="767" y="437" class="nm" text-anchor="start">4A</text>
+<line x1="726" y1="474" x2="760" y2="474" class="leg"/>
+<text x="730" y="469" class="pn" text-anchor="start">13</text>
+<text x="767" y="479" class="nm" text-anchor="start">4B</text>
+<line x1="1000" y1="180" x2="1034" y2="180" class="leg"/>
+<text x="1030" y="175" class="pn" text-anchor="end">3</text>
+<text x="993" y="185" class="nm" text-anchor="end">T1</text>
+<line x1="1000" y1="222" x2="1034" y2="222" class="leg"/>
+<text x="1030" y="217" class="pn" text-anchor="end">6</text>
+<text x="993" y="227" class="nm" text-anchor="end">Q0</text>
+<line x1="1000" y1="264" x2="1034" y2="264" class="leg"/>
+<text x="1030" y="259" class="pn" text-anchor="end">8</text>
+<text x="993" y="269" class="nm" text-anchor="end">3Y</text>
+<line x1="1000" y1="306" x2="1034" y2="306" class="leg"/>
+<text x="1030" y="301" class="pn" text-anchor="end">11</text>
+<text x="993" y="311" class="nm" text-anchor="end">4Y</text>
+<line x1="1000" y1="348" x2="1034" y2="348" class="leg"/>
+<text x="1030" y="343" class="pn" text-anchor="end">14</text>
+<text x="993" y="353" class="nm" text-anchor="end">VCC</text>
+<line x1="1000" y1="390" x2="1034" y2="390" class="leg"/>
+<text x="1030" y="385" class="pn" text-anchor="end">7</text>
+<text x="993" y="395" class="nm" text-anchor="end">GND</text>
+<rect x="760" y="620" width="240" height="372" class="chip"/>
+<text x="880.0" y="608" class="chiplbl" text-anchor="middle">U8 08 BZ</text>
+<path d="M868.0 620 a12 12 0 0 0 24 0" class="notch"/>
+<line x1="726" y1="650" x2="760" y2="650" class="leg"/>
+<text x="730" y="645" class="pn" text-anchor="start">1</text>
+<text x="767" y="655" class="nm" text-anchor="start">N1</text>
+<line x1="726" y1="692" x2="760" y2="692" class="leg"/>
+<text x="730" y="687" class="pn" text-anchor="start">2</text>
+<text x="767" y="697" class="nm" text-anchor="start">N0</text>
+<line x1="726" y1="734" x2="760" y2="734" class="leg"/>
+<text x="730" y="729" class="pn" text-anchor="start">4</text>
+<text x="767" y="739" class="nm" text-anchor="start">2A</text>
+<line x1="726" y1="776" x2="760" y2="776" class="leg"/>
+<text x="730" y="771" class="pn" text-anchor="start">5</text>
+<text x="767" y="781" class="nm" text-anchor="start">2B</text>
+<line x1="726" y1="818" x2="760" y2="818" class="leg"/>
+<text x="730" y="813" class="pn" text-anchor="start">9</text>
+<text x="767" y="823" class="nm" text-anchor="start">3A</text>
+<line x1="726" y1="860" x2="760" y2="860" class="leg"/>
+<text x="730" y="855" class="pn" text-anchor="start">10</text>
+<text x="767" y="865" class="nm" text-anchor="start">3B</text>
+<line x1="726" y1="902" x2="760" y2="902" class="leg"/>
+<text x="730" y="897" class="pn" text-anchor="start">12</text>
+<text x="767" y="907" class="nm" text-anchor="start">4A</text>
+<line x1="726" y1="944" x2="760" y2="944" class="leg"/>
+<text x="730" y="939" class="pn" text-anchor="start">13</text>
+<text x="767" y="949" class="nm" text-anchor="start">4B</text>
+<line x1="1000" y1="650" x2="1034" y2="650" class="leg"/>
+<text x="1030" y="645" class="pn" text-anchor="end">3</text>
+<text x="993" y="655" class="nm" text-anchor="end">BZERO</text>
+<line x1="1000" y1="692" x2="1034" y2="692" class="leg"/>
+<text x="1030" y="687" class="pn" text-anchor="end">6</text>
+<text x="993" y="697" class="nm" text-anchor="end">2Y</text>
+<line x1="1000" y1="734" x2="1034" y2="734" class="leg"/>
+<text x="1030" y="729" class="pn" text-anchor="end">8</text>
+<text x="993" y="739" class="nm" text-anchor="end">3Y</text>
+<line x1="1000" y1="776" x2="1034" y2="776" class="leg"/>
+<text x="1030" y="771" class="pn" text-anchor="end">11</text>
+<text x="993" y="781" class="nm" text-anchor="end">4Y</text>
+<line x1="1000" y1="818" x2="1034" y2="818" class="leg"/>
+<text x="1030" y="813" class="pn" text-anchor="end">14</text>
+<text x="993" y="823" class="nm" text-anchor="end">VCC</text>
+<line x1="1000" y1="860" x2="1034" y2="860" class="leg"/>
+<text x="1030" y="855" class="pn" text-anchor="end">7</text>
+<text x="993" y="865" class="nm" text-anchor="end">GND</text>
+<path d="M575 180 L575 348" stroke="#16a34a" stroke-width="2.6" fill="none"/>
+<path d="M1034 180 L575 180" stroke="#16a34a" stroke-width="2.6" fill="none"/>
+<circle cx="1034" cy="180" r="5" fill="#16a34a"/>
+<circle cx="575" cy="180" r="4" fill="#16a34a"/>
+<path d="M116 348 L575 348" stroke="#16a34a" stroke-width="2.6" fill="none"/>
+<circle cx="116" cy="348" r="5" fill="#16a34a"/>
+<circle cx="575" cy="348" r="4" fill="#16a34a"/>
+<text x="580" y="173" class="netlbl" text-anchor="start">T1</text>
+<path d="M421 264 L421 390" stroke="#0ea5e9" stroke-width="2.6" fill="none"/>
+<path d="M116 390 L421 390" stroke="#0ea5e9" stroke-width="2.6" fill="none"/>
+<circle cx="116" cy="390" r="5" fill="#0ea5e9"/>
+<circle cx="421" cy="390" r="4" fill="#0ea5e9"/>
+<path d="M726 264 L421 264" stroke="#0ea5e9" stroke-width="2.6" fill="none"/>
+<circle cx="726" cy="264" r="5" fill="#0ea5e9"/>
+<circle cx="421" cy="264" r="4" fill="#0ea5e9"/>
+<text x="426" y="257" class="netlbl" text-anchor="start">T2</text>
+<path d="M583 306 L583 694" stroke="#9333ea" stroke-width="2.6" fill="none"/>
+<path d="M424 694 L583 694" stroke="#9333ea" stroke-width="2.6" fill="none"/>
+<circle cx="424" cy="694" r="5" fill="#9333ea"/>
+<circle cx="583" cy="694" r="4" fill="#9333ea"/>
+<path d="M726 306 L583 306" stroke="#9333ea" stroke-width="2.6" fill="none"/>
+<circle cx="726" cy="306" r="5" fill="#9333ea"/>
+<circle cx="583" cy="306" r="4" fill="#9333ea"/>
+<text x="588" y="299" class="netlbl" text-anchor="start">T3</text>
+<path d="M567 650 L567 778" stroke="#dc2626" stroke-width="2.6" fill="none"/>
+<path d="M1034 650 L567 650" stroke="#dc2626" stroke-width="2.6" fill="none"/>
+<circle cx="1034" cy="650" r="5" fill="#dc2626"/>
+<circle cx="567" cy="650" r="4" fill="#dc2626"/>
+<path d="M116 778 L567 778" stroke="#dc2626" stroke-width="2.6" fill="none"/>
+<circle cx="116" cy="778" r="5" fill="#dc2626"/>
+<circle cx="567" cy="778" r="4" fill="#dc2626"/>
+<text x="572" y="643" class="netlbl" text-anchor="start">BZERO</text>
+<path d="M116 180 L-4 180" stroke="#047857" stroke-width="3.2" fill="none"/>
+<circle cx="116" cy="180" r="6" fill="#047857"/>
+<text x="-10" y="185" class="port" text-anchor="end">◄ A1</text>
+<path d="M116 222 L-4 222" stroke="#047857" stroke-width="3.2" fill="none"/>
+<circle cx="116" cy="222" r="6" fill="#047857"/>
+<text x="-10" y="227" class="port" text-anchor="end">◄ N1 ← PB1</text>
+<path d="M424 222 L304 222" stroke="#047857" stroke-width="3.2" fill="none"/>
+<circle cx="424" cy="222" r="6" fill="#047857"/>
+<text x="298" y="227" class="port" text-anchor="end">◄ B0</text>
+<path d="M116 264 L-4 264" stroke="#047857" stroke-width="3.2" fill="none"/>
+<circle cx="116" cy="264" r="6" fill="#047857"/>
+<text x="-10" y="269" class="port" text-anchor="end">◄ A0</text>
+<path d="M116 306 L-4 306" stroke="#047857" stroke-width="3.2" fill="none"/>
+<circle cx="116" cy="306" r="6" fill="#047857"/>
+<text x="-10" y="311" class="port" text-anchor="end">◄ B0</text>
+<path d="M116 610 L-4 610" stroke="#047857" stroke-width="3.2" fill="none"/>
+<circle cx="116" cy="610" r="6" fill="#047857"/>
+<text x="-10" y="615" class="port" text-anchor="end">◄ A1</text>
+<path d="M116 652 L-4 652" stroke="#047857" stroke-width="3.2" fill="none"/>
+<circle cx="116" cy="652" r="6" fill="#047857"/>
+<text x="-10" y="657" class="port" text-anchor="end">◄ B1</text>
+<path d="M424 652 L304 652" stroke="#047857" stroke-width="3.2" fill="none"/>
+<circle cx="424" cy="652" r="6" fill="#047857"/>
+<text x="298" y="657" class="port" text-anchor="end">◄ N0 ← PB1</text>
+<path d="M116 694 L-4 694" stroke="#047857" stroke-width="3.2" fill="none"/>
+<circle cx="116" cy="694" r="6" fill="#047857"/>
+<text x="-10" y="699" class="port" text-anchor="end">◄ S1 (switch)</text>
+<path d="M116 736 L-4 736" stroke="#047857" stroke-width="3.2" fill="none"/>
+<circle cx="116" cy="736" r="6" fill="#047857"/>
+<text x="-10" y="741" class="port" text-anchor="end">◄ S0 (switch)</text>
+<path d="M726 650 L606 650" stroke="#047857" stroke-width="3.2" fill="none"/>
+<circle cx="726" cy="650" r="6" fill="#047857"/>
+<text x="600" y="655" class="port" text-anchor="end">◄ N1 ← PB1</text>
+<path d="M726 692 L606 692" stroke="#047857" stroke-width="3.2" fill="none"/>
+<circle cx="726" cy="692" r="6" fill="#047857"/>
+<text x="600" y="697" class="port" text-anchor="end">◄ N0 ← PB1</text>
+<path d="M424 264 L304 264" stroke="#b91c1c" stroke-width="3.2" fill="none"/>
+<circle cx="424" cy="264" r="6" fill="#b91c1c"/>
+<text x="298" y="269" class="port" text-anchor="end">◄ Q1 → PB4 U14 p6</text>
+<path d="M1034 222 L1154 222" stroke="#b91c1c" stroke-width="3.2" fill="none"/>
+<circle cx="1034" cy="222" r="6" fill="#b91c1c"/>
+<text x="1160" y="227" class="port" text-anchor="start">► Q0 → PB4 U14 p3</text>
+<path d="M116 820 L-4 820" stroke="#b91c1c" stroke-width="3.2" fill="none"/>
+<circle cx="116" cy="820" r="6" fill="#b91c1c"/>
+<text x="-10" y="825" class="port" text-anchor="end">◄ ERROR → PB5</text>
+</svg>
