@@ -235,32 +235,32 @@
 <text x="572" y="643" class="netlbl" text-anchor="start">BZERO</text>
 <path d="M116 180 L76 180" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="116" cy="180" r="6" fill="#047857"/>
-<rect x="31" y="167" width="45" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
-<text x="39" y="185" class="portin" text-anchor="start">◄ A1</text>
+<rect x="-36" y="167" width="112" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="-28" y="185" class="portin" text-anchor="start">◄ A1 (switch)</text>
 <path d="M116 222 L76 222" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="116" cy="222" r="6" fill="#047857"/>
 <rect x="-14" y="209" width="90" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
 <text x="-6" y="227" class="portin" text-anchor="start">◄ N1 ← PB1</text>
 <path d="M424 222 L384 222" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="424" cy="222" r="6" fill="#047857"/>
-<rect x="339" y="209" width="45" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
-<text x="347" y="227" class="portin" text-anchor="start">◄ B0</text>
+<rect x="272" y="209" width="112" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="280" y="227" class="portin" text-anchor="start">◄ B0 (switch)</text>
 <path d="M116 264 L76 264" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="116" cy="264" r="6" fill="#047857"/>
-<rect x="31" y="251" width="45" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
-<text x="39" y="269" class="portin" text-anchor="start">◄ A0</text>
+<rect x="-36" y="251" width="112" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="-28" y="269" class="portin" text-anchor="start">◄ A0 (switch)</text>
 <path d="M116 306 L76 306" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="116" cy="306" r="6" fill="#047857"/>
-<rect x="31" y="293" width="45" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
-<text x="39" y="311" class="portin" text-anchor="start">◄ B0</text>
+<rect x="-36" y="293" width="112" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="-28" y="311" class="portin" text-anchor="start">◄ B0 (switch)</text>
 <path d="M116 610 L76 610" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="116" cy="610" r="6" fill="#047857"/>
-<rect x="31" y="597" width="45" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
-<text x="39" y="615" class="portin" text-anchor="start">◄ A1</text>
+<rect x="-36" y="597" width="112" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="-28" y="615" class="portin" text-anchor="start">◄ A1 (switch)</text>
 <path d="M116 652 L76 652" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="116" cy="652" r="6" fill="#047857"/>
-<rect x="31" y="639" width="45" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
-<text x="39" y="657" class="portin" text-anchor="start">◄ B1</text>
+<rect x="-36" y="639" width="112" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
+<text x="-28" y="657" class="portin" text-anchor="start">◄ B1 (switch)</text>
 <path d="M424 652 L384 652" stroke="#047857" stroke-width="3.4" fill="none"/>
 <circle cx="424" cy="652" r="6" fill="#047857"/>
 <rect x="294" y="639" width="90" height="26" fill="#ffffff" stroke="#047857" stroke-width="1.6" rx="5"/>
