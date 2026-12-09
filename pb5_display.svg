@@ -143,7 +143,7 @@
 <text x="900" y="680" class="sub" text-anchor="start">LED SIGNO −: +5V → R330 → LED → NEG_N</text>
 <circle cx="1180" cy="673" r="10" fill="#f59e0b"/>
 <text x="900" y="730" class="sub" text-anchor="start">Genera ERR_N y NEG_N con inversores libres del U9 (04, en PB1) o un 04 extra aqui.</text>
-<rect x="30" y="936" width="620" height="54" fill="#f8fafc" stroke="#94a3b8" rx="8"/>
-<text x="40" y="956" class="glostt" text-anchor="start">Que significa cada senal que entra/sale:</text>
-<text x="40" y="980" class="glos" text-anchor="start">• R0..R3 = resultado final (de los MUX, PB4)</text>
+<rect x="30" y="804" width="640" height="56" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" rx="8"/>
+<text x="46" y="826" class="glostt" text-anchor="start">Que significa cada senal que entra/sale:</text>
+<text x="46" y="852" class="glos" text-anchor="start">• R0..R3 = resultado final (de los MUX, PB4)</text>
 </svg>

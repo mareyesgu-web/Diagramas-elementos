@@ -18,8 +18,10 @@ Pinouts verificados:
 """
 import html
 
-def build(title, chips, int_nets, ports, extras=None, W=1500, H=1050):
+def build(title, chips, int_nets, ports, extras=None, W=1500, H=1050, content_floor=0):
     parts=[]
+    _glossary=[]            # filled in later with the lines to show
+    content_bottom=[max(320, content_floor)]  # lowest y used (incl. manual floor for extras)
     def rect(x,y,w,h,**k):
         a=" ".join(f'{kk.replace("_","-")}="{vv}"' for kk,vv in k.items())
         parts.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" {a}/>')
@@ -32,6 +34,7 @@ def build(title, chips, int_nets, ports, extras=None, W=1500, H=1050):
     coords={}
     def draw_chip(ref,name,x,y,left,right,ph=42,bw=240):
         h=max(len(left),len(right))*ph+36
+        content_bottom[0]=max(content_bottom[0], y+h)
         rect(x,y,bw,h,**{"class":"chip"})
         txt(x+bw/2,y-12,f"{ref} {name}","chiplbl","middle")
         cx=x+bw/2
@@ -114,12 +117,9 @@ def build(title, chips, int_nets, ports, extras=None, W=1500, H=1050):
             if tok==k or tokbase==kb:
                 used.add(k)
     show=[glos[k] for k in glos if k in used]
-    if show:
-        gx=40; gy=H-40-20*len(show)-30
-        rect(gx-10, gy-24, 620, 24+20*len(show)+10, fill="#f8fafc", stroke="#94a3b8", rx="8")
-        txt(gx, gy-4, "Que significa cada senal que entra/sale:", "glostt")
-        for i,ln in enumerate(show):
-            txt(gx, gy+20+i*20, "• "+ln, "glos")
+    # The glossary is drawn LATER (after we know the true content bottom), in its own
+    # reserved band below everything. We return the needed info via closure variables.
+    _glossary[:] = show
 
     style="""
     <style>
@@ -139,9 +139,21 @@ def build(title, chips, int_nets, ports, extras=None, W=1500, H=1050):
      .frame{fill:none;stroke:#c0392b;stroke-width:2}
     </style>
     """
-    head=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="Arial, sans-serif">',
-          style, f'<rect x="0" y="0" width="{W}" height="{H}" fill="#fff"/>',
-          f'<rect x="20" y="20" width="{W-40}" height="{H-40}" class="frame"/>',
+    # --- draw glossary in its OWN band, below all chips (no overlap) ---
+    show=_glossary
+    gloss_h = 34 + 22*len(show) if show else 0
+    gy = content_bottom[0] + 70          # clear gap under the lowest chip
+    finalH = max(H, gy + gloss_h + 40)   # grow canvas so nothing is cut off
+    if show:
+        boxw = 640
+        rect(30, gy-26, boxw, gloss_h, fill="#f8fafc", stroke="#94a3b8", stroke_width="1.5", rx="8")
+        txt(46, gy-4, "Que significa cada senal que entra/sale:", "glostt")
+        for i,ln in enumerate(show):
+            txt(46, gy+22+i*22, "• "+ln, "glos")
+
+    head=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{finalH}" viewBox="0 0 {W} {finalH}" font-family="Arial, sans-serif">',
+          style, f'<rect x="0" y="0" width="{W}" height="{finalH}" fill="#fff"/>',
+          f'<rect x="20" y="20" width="{W-40}" height="{finalH-40}" class="frame"/>',
           f'<text x="40" y="52" class="ttl">{html.escape(title)}</text>',
           '<text x="40" y="74" class="sub">Cables = conexiones internas (no se solapan). ◄/► con texto = señal que SALTA a/desde otra protoboard. Pinout fisico real.</text>']
     return "\n".join(head+parts+["</svg>"])
@@ -323,7 +335,7 @@ pb5=build("PROTOBOARD 5 — DISPLAY (74LS47) + LEDs",
     ("U16",4,"ERR_N ← (NOT ERROR, de PB3)","in"),
     ("U16",3,"+5V","in"),("U16",5,"+5V","in"),
   ],
-  extras=pb5_extras, W=1600)
+  extras=pb5_extras, W=1600, content_floor=760)
 
 for fn,svg in [("pb1_resta.svg",pb1),("pb2_suma_mult.svg",pb2),("pb3_division.svg",pb3),
                ("pb4_mux.svg",pb4),("pb5_display.svg",pb5)]:
